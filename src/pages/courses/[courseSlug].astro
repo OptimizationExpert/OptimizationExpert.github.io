@@ -10,6 +10,7 @@ import HubBacklink from '../../components/HubBacklink.astro';
 import { isOrtoolsHubMember, ORTOOLS_HUB_URL, ORTOOLS_HUB_TITLE } from '../../data/ortools-hub';
 import { isPyomoHubMember, PYOMO_HUB_URL, PYOMO_HUB_TITLE } from '../../data/pyomo-hub';
 import { imgSrc } from '../../utils/image';
+import { extractFaqs } from '../../utils/faq';
 
 export async function getStaticPaths() {
   const courses = await getCollection('courses', isPublished);
@@ -20,6 +21,15 @@ export async function getStaticPaths() {
 }
 
 const { course } = Astro.props;
+// FAQPage structured data generated from the course's «سوالات متداول» section.
+const courseFaqs = extractFaqs(course.body ?? '');
+const faqSchema = courseFaqs.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: courseFaqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    }
+  : null;
 const { Content } = await render(course);
 const courseSlug = entrySlug(course);
 const inOrtoolsHub = isOrtoolsHubMember('courses', courseSlug, course.data.tags);
@@ -65,6 +75,7 @@ import { sized, HERO } from '../../utils/image-sizes';
   ]}>
 
   <main class="max-w-3xl mx-auto px-4 sm:px-6 py-10 flex-grow w-full relative pb-20">
+    {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
      
     <div class="mb-6">
       <a href="/courses/" class="text-xs text-[var(--site-primary)] hover:opacity-80 inline-flex items-center gap-1.5 transition-all duration-200">
