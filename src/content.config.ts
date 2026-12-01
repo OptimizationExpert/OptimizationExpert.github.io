@@ -171,6 +171,14 @@ const instructorsCollection = defineCollection({
   }),
 });
 
+const servicesCollection = defineCollection({
+  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/services' }),
+  schema: ({ image }) => z.object({
+    ...commonContentFields(image),
+    pubDate: z.coerce.date(),
+  }),
+});
+
 export const collections = {
   notes: notesCollection,
   projects: projectsCollection,
@@ -178,4 +186,5 @@ export const collections = {
   books: booksCollection,
   softwares: softwaresCollection,
   instructors: instructorsCollection,
+  services: servicesCollection,
 };

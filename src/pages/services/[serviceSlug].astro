@@ -1,0 +1,101 @@
+---
+import { entrySlug, isPublished } from '../../utils/content';
+import { getCollection, render } from 'astro:content';
+import { Image } from 'astro:assets';
+import Layout from '../../layouts/Layout.astro';
+import RelatedContent from '../../components/RelatedContent.astro';
+import TelegramCTA from '../../components/TelegramCTA.astro';
+import { imgSrc } from '../../utils/image';
+import { sized, HERO } from '../../utils/image-sizes';
+
+export async function getStaticPaths() {
+  const services = await getCollection('services', isPublished);
+  return services.map((service) => ({
+    params: { serviceSlug: entrySlug(service) },
+    props: { service },
+  }));
+}
+
+const { service } = Astro.props;
+const { Content } = await render(service);
+const serviceSlug = entrySlug(service);
+const showUpdated = Boolean(service.data.updatedDate && service.data.pubDate && service.data.updatedDate > service.data.pubDate);
+const displayImage = service.data.image;
+---
+
+<Layout
+  title={service.data.title}
+  description={service.data.description}
+  image={imgSrc(displayImage)}
+  type="article"
+  pubDate={service.data.pubDate}
+  updatedDate={service.data.updatedDate}
+  author="دکتر علیرضا سرودی"
+  authorUrl="/instructors/dr-soroudi/"
+  breadcrumbs={[
+    { name: 'خانه', url: '/' },
+    { name: service.data.title },
+  ]}
+>
+
+  <main class="max-w-3xl mx-auto px-6 py-12 flex-grow w-full">
+
+    <article>
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-xs font-semibold text-[var(--site-primary)] bg-[var(--site-primary)]/10 px-3.5 py-1.5 rounded-full border border-[var(--site-primary)]/25 shadow-xs">
+            خدمات مشاوره
+          </span>
+        </div>
+
+        {showUpdated && (
+          <span class="text-xs text-[var(--site-muted)] flex items-center gap-1.5 bg-[var(--site-bg)] px-3.5 py-1.5 rounded-full border border-[var(--site-border)] shadow-xs self-start sm:self-auto shrink-0">
+            <i class="fa-solid fa-rotate text-[var(--site-primary)]" aria-hidden="true"></i>
+            <span>به‌روزرسانی: <time datetime={service.data.updatedDate!.toISOString()}>{service.data.updatedDate!.toLocaleDateString('fa-IR')}</time></span>
+          </span>
+        )}
+      </div>
+
+      <h1 class="text-3xl md:text-4xl font-extrabold text-[var(--site-heading)] mb-6 leading-tight">
+        {service.data.title}
+      </h1>
+
+      <p class="text-[var(--site-text)] text-base md:text-lg leading-relaxed mb-6 bg-[var(--site-card)] p-5 rounded-2xl border border-[var(--site-border)] shadow-xs">
+        {service.data.description}
+      </p>
+
+      {displayImage && (
+        <div class="w-full rounded-2xl overflow-hidden border border-[var(--site-border)] mb-8 bg-[var(--site-card)] flex items-center justify-center shadow-md">
+          {typeof displayImage === 'string' ? (
+            <img src={displayImage} alt={service.data.imageAlt || service.data.title} class="w-full h-auto object-contain" />
+          ) : (
+            <Image src={displayImage} alt={service.data.imageAlt || service.data.title} class="w-full h-auto object-contain" {...sized(displayImage, HERO)} />
+          )}
+        </div>
+      )}
+
+      <div class="prose max-w-none leading-loose text-[var(--site-text)] space-y-6 mb-10">
+        <Content />
+      </div>
+
+      <hr class="border-[var(--site-border)] mb-10" />
+
+      <TelegramCTA
+        icon="fa-comments"
+        heading="شروع همکاری"
+        description="برای مشاوره و انجام پروژه‌ی بهینه‌سازی، در تلگرام به آیدی"
+      />
+
+      <RelatedContent
+        currentSlug={serviceSlug}
+        tags={service.data.tags}
+        relatedCourses={[]}
+        relatedNotes={[]}
+        relatedProjects={[]}
+      />
+
+    </article>
+
+  </main>
+
+</Layout>
