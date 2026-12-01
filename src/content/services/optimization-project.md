@@ -2,7 +2,7 @@
 title: "انجام پروژه بهینه‌سازی | Pyomo، OR-Tools و CP-SAT"
 description: "مشاوره و انجام پروژه‌های بهینه‌سازی: مدل‌سازی ریاضی، پیاده‌سازی با پایتون، زمان‌بندی، مسیریابی و سیستم قدرت. نمونه پروژه‌ها و نحوه همکاری."
 pubDate: 2026-12-01
-image: "/images/services/optimization-project-featured.webp"
+image: "./optimization-project-featured.webp"
 imageAlt: "انجام پروژه بهینه‌سازی با Pyomo، OR-Tools و CP-SAT"
 tags: ["مشاوره بهینه‌سازی", "Pyomo", "OR-Tools", "CP-SAT"]
 draft: false
