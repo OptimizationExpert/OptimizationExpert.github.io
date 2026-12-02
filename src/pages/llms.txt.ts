@@ -52,6 +52,7 @@ export const GET: APIRoute = async () => {
     '',
     line(`Dr. ${founderName}`, founderUrl, founder?.data.descriptionEn),
     line('Consulting and project collaboration', `${SITE}/consultation/`, 'Optimization modeling, OR-Tools/CP-SAT, Pyomo and power system studies for academic and industrial projects.'),
+    line('Optimization projects (service page)', `${SITE}/services/optimization-project/`, 'Commissioned optimization modeling and Python implementation with Pyomo, OR-Tools and CP-SAT: scheduling, routing, supply chain and power systems.'),
     line('Contact', `${SITE}/contact/`),
     '',
     '## Guides',

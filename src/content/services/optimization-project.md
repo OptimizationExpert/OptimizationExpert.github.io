@@ -1,6 +1,6 @@
 ---
-title: "مشاوره پروژه بهینه‌سازی | Pyomo، OR-Tools و CP-SAT"
-description: "مشاوره پروژه‌های بهینه‌سازی: مدل‌سازی ریاضی، پیاده‌سازی با پایتون، زمان‌بندی، مسیریابی و سیستم قدرت. نمونه پروژه‌ها و نحوه همکاری."
+title: "انجام پروژه بهینه‌سازی با پایتون، Pyomo و OR-Tools"
+description: "انجام پروژه بهینه‌سازی با پایتون: مدل‌سازی ریاضی و پیاده‌سازی با Pyomo و OR-Tools برای زمان‌بندی، مسیریابی، زنجیره تأمین و سیستم قدرت."
 pubDate: 2026-12-01
 image: "./optimization-project-featured.webp"
 imageAlt: "انجام پروژه بهینه‌سازی با Pyomo، OR-Tools و CP-SAT"
@@ -83,22 +83,11 @@ draft: false
     "@type": "Service",
     "name": "انجام پروژه بهینه‌سازی",
     "serviceType": "مشاوره و انجام پروژه‌های بهینه‌سازی و مدل‌سازی ریاضی",
-    "description": "مشاوره و انجام پروژه‌های بهینه‌سازی: مدل‌سازی ریاضی، پیاده‌سازی با پایتون، زمان‌بندی، مسیریابی و سیستم قدرت. نمونه پروژه‌ها و نحوه همکاری.",
+    "description": "انجام پروژه بهینه‌سازی با پایتون: مدل‌سازی ریاضی و پیاده‌سازی با Pyomo و OR-Tools برای زمان‌بندی، مسیریابی، زنجیره تأمین و سیستم قدرت.",
     "url": "https://optexpert.org/services/optimization-project/",
     "inLanguage": "fa",
     "areaServed": "IR",
-    "provider": {
-      "@type": "Person",
-      "name": "دکتر علیرضا سرودی",
-      "alternateName": "Alireza Soroudi",
-      "url": "https://optexpert.org/instructors/dr-soroudi/",
-      "jobTitle": "مدرس و مشاور تحقیق در عملیات و بهینه‌سازی",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "optexpert.org",
-        "url": "https://optexpert.org/"
-      }
-    }
+    "provider": { "@id": "https://optexpert.org/instructors/dr-soroudi/#person" }
   },
   {
     "@context": "https://schema.org",
