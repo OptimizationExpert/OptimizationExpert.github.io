@@ -15,10 +15,34 @@ const faqs = [
     a: 'هزینه به حجم و پیچیدگی مسئله بستگی دارد و پس از بررسی اولیهٔ شرح مسئله اعلام می‌شود.',
   },
   {
+    q: 'آیا پایان‌نامه یا مقاله را به‌جای من می‌نویسید؟',
+    a: 'خیر. مدل‌سازی، پیاده‌سازی، بازبینی فنی و توضیح مدل انجام می‌شود، اما نگارش، تفسیر علمی و ارائهٔ نهایی با خود شماست. همین موضوع کیفیت کار و اعتبار شما را بالا نگه می‌دارد.',
+  },
+  {
+    q: 'در پایان پروژه چه چیزی تحویل می‌گیرم؟',
+    a: 'مدل ریاضی مستند، کد پایتون قابل اجرا، نتایج همراه با تحلیل حساسیت و توضیح روشن منطق مدل؛ طوری‌که بتوانید مدل را بفهمید، اجرا کنید و خودتان توسعه دهید.',
+  },
+  {
+    q: 'دربارهٔ محرمانگی داده‌ها چه می‌کنید؟',
+    a: 'اگر داده یا مسئلهٔ شما حساس است، محرمانگی پیش از شروع کار توافق می‌شود. برای شروع می‌توانید نمونه دادهٔ ناشناس‌شده یا ساختگی بفرستید.',
+  },
+  {
     q: 'مدل ما آماده است ولی جواب نمی‌دهد؛ می‌توانید بررسی کنید؟',
     a: 'بله. بررسی و عیب‌یابی مدل‌های موجود، از خطای MODEL_INVALID و INFEASIBLE تا کندی حل، یکی از خدمات اصلی است. کد و لاگ سالور را همراه پیام بفرستید.',
   },
 ];
+
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'مشاوره و انجام پروژه بهینه‌سازی',
+  serviceType: 'مدل‌سازی ریاضی و پیاده‌سازی مسائل بهینه‌سازی با پایتون',
+  description: 'مشاوره و انجام پروژه بهینه‌سازی با پایتون: مدل‌سازی ریاضی و پیاده‌سازی با Pyomo و OR-Tools برای زمان‌بندی، مسیریابی، زنجیره تأمین و سیستم قدرت.',
+  url: 'https://optexpert.org/consultation/',
+  inLanguage: 'fa',
+  areaServed: 'IR',
+  provider: { '@id': 'https://optexpert.org/instructors/dr-soroudi/#person' },
+};
 
 const faqSchema = {
   '@context': 'https://schema.org',
@@ -27,17 +51,18 @@ const faqSchema = {
 };
 ---
 
-<Layout title="مشاوره تخصصی بهینه‌سازی، پایتون و سیستم قدرت" description="مشاوره تخصصی بهینه‌سازی با پایتون: زمان‌بندی و مسیریابی با OR-Tools و CP-SAT، مدل‌سازی با Pyomo، سیستم‌های قدرت و عیب‌یابی مدل؛ برای پروژه‌های دانشگاهی و صنعتی." breadcrumbs={[{ name: 'خانه', url: '/' }, { name: 'مشاوره تخصصی' }]}>
+<Layout title="مشاوره و انجام پروژه بهینه‌سازی با پایتون" description="مشاوره و انجام پروژه بهینه‌سازی با پایتون: مدل‌سازی ریاضی و پیاده‌سازی با Pyomo و OR-Tools برای زمان‌بندی، مسیریابی، زنجیره تأمین و سیستم قدرت." breadcrumbs={[{ name: 'خانه', url: '/' }, { name: 'مشاوره و انجام پروژه' }]}>
 
   <main class="max-w-4xl mx-auto px-4 sm:px-6 py-12 flex-grow w-full">
     <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
     
     <div class="mb-10 border-b border-[var(--site-border)] pb-6">
       <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[var(--site-heading)] mb-3">
-        مشاوره تخصصی و همکاری در پروژه‌ها
+        مشاوره و انجام پروژه بهینه‌سازی
       </h1>
       <p class="text-[var(--site-muted)] text-xs sm:text-sm md:text-base leading-relaxed">
-        اگر در زمینهٔ مدل‌سازی ریاضی، زمان‌بندی و مسیریابی با OR-Tools، بهینه‌سازی با Pyomo، سیستم‌های قدرت یا پیاده‌سازی وب‌سایت‌های استاتیک نیاز به مشاوره یا هم‌فکری دارید، این صفحه نشان می‌دهد چه خدماتی ارائه می‌شود، همکاری چطور پیش می‌رود و پیش از تماس چه چیزهایی را آماده کنید.
+        اگر مسئلهٔ تصمیم‌گیری‌ای دارید که باید بهترین پاسخ آن پیدا شود، می‌توانید مدل‌سازی ریاضی و پیاده‌سازی آن با پایتون را به ما بسپارید، یا برای پیشبرد آن مشاوره بگیرید. اگر در زمینهٔ مدل‌سازی ریاضی، زمان‌بندی و مسیریابی با OR-Tools، بهینه‌سازی با Pyomo، سیستم‌های قدرت یا پیاده‌سازی وب‌سایت‌های استاتیک نیاز به مشاوره یا هم‌فکری دارید، این صفحه نشان می‌دهد چه خدماتی ارائه می‌شود، همکاری چطور پیش می‌رود و پیش از تماس چه چیزهایی را آماده کنید.
       </p>
     </div>
 
@@ -164,8 +189,20 @@ const faqSchema = {
         <li class="flex gap-3"><span class="w-8 h-8 shrink-0 rounded-full bg-[var(--site-primary)] text-white font-bold flex items-center justify-center">۱</span><span><strong class="text-[var(--site-heading)]">ارسال شرح مسئله:</strong> هدف، محدودیت‌ها و اندازهٔ تقریبی مسئله را از طریق تلگرام یا ایمیل بفرستید.</span></li>
         <li class="flex gap-3"><span class="w-8 h-8 shrink-0 rounded-full bg-[var(--site-primary)] text-white font-bold flex items-center justify-center">۲</span><span><strong class="text-[var(--site-heading)]">بررسی اولیه:</strong> مسئله بررسی می‌شود و رویکرد پیشنهادی، ابزار مناسب و برآورد زمان و هزینه اعلام می‌شود.</span></li>
         <li class="flex gap-3"><span class="w-8 h-8 shrink-0 rounded-full bg-[var(--site-primary)] text-white font-bold flex items-center justify-center">۳</span><span><strong class="text-[var(--site-heading)]">مدل‌سازی و پیاده‌سازی:</strong> مدل ریاضی ساخته، در پایتون پیاده‌سازی و روی دادهٔ شما آزمایش می‌شود.</span></li>
-        <li class="flex gap-3"><span class="w-8 h-8 shrink-0 rounded-full bg-[var(--site-primary)] text-white font-bold flex items-center justify-center">۴</span><span><strong class="text-[var(--site-heading)]">تحویل و توضیح:</strong> نتایج، کد و توضیح منطق مدل ارائه می‌شود تا بتوانید آن را ادامه دهید.</span></li>
+        <li class="flex gap-3"><span class="w-8 h-8 shrink-0 rounded-full bg-[var(--site-primary)] text-white font-bold flex items-center justify-center">۴</span><span><strong class="text-[var(--site-heading)]">اعتبارسنجی:</strong> نتایج با حالت‌های ساده و دادهٔ واقعی بررسی و تحلیل حساسیت انجام می‌شود.</span></li>
+        <li class="flex gap-3"><span class="w-8 h-8 shrink-0 rounded-full bg-[var(--site-primary)] text-white font-bold flex items-center justify-center">۵</span><span><strong class="text-[var(--site-heading)]">تحویل و توضیح:</strong> نتایج، کد و توضیح منطق مدل ارائه می‌شود تا بتوانید آن را ادامه دهید.</span></li>
       </ol>
+    </section>
+
+    <section class="bg-[var(--site-card)] border border-[var(--site-border)] p-6 md:p-8 rounded-2xl shadow-xs mb-10" aria-labelledby="deliver-title">
+      <h2 id="deliver-title" class="text-xl md:text-2xl font-bold text-[var(--site-heading)] mb-5">تحویل‌ها و نمونه کار</h2>
+      <ul class="space-y-2 text-sm leading-loose text-[var(--site-text)] list-disc pr-5 mb-5">
+        <li>مدل ریاضی مستند: متغیرها، پارامترها، تابع هدف و محدودیت‌ها</li>
+        <li>کد پایتون تمیز و قابل اجرا</li>
+        <li>نتایج، نمودارها و تحلیل حساسیت</li>
+        <li>راهنمای اجرا و توضیح منطق مدل</li>
+      </ul>
+      <p class="text-sm leading-loose text-[var(--site-text)]">نمونه‌ای از کار انجام‌شده را در پروژهٔ <a href="/projects/hospital-doctor-shift-scheduling/" class="text-[var(--site-primary)] font-bold hover:underline">زمان‌بندی شیفت پزشکان بیمارستان</a> و دیگر <a href="/projects/" class="text-[var(--site-primary)] font-bold hover:underline">پروژه‌های سایت</a> ببینید. برای آشنایی با رویکرد مدل‌سازی، <a href="/notes/pyomo-optimization-guide/" class="text-[var(--site-primary)] font-bold hover:underline">راهنمای بهینه‌سازی با Pyomo</a> و <a href="/notes/cpsat-scheduling-guide/" class="text-[var(--site-primary)] font-bold hover:underline">راهنمای زمان‌بندی با CP-SAT</a> را بخوانید.</p>
     </section>
 
     <section class="bg-[var(--site-card)] border border-[var(--site-border)] p-6 md:p-8 rounded-2xl shadow-xs mb-10" aria-labelledby="prepare-title">

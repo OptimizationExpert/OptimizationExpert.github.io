@@ -30,7 +30,7 @@ const navItems = [
 // دکمه‌ی جداگانه‌ی مشاوره در نوار بالا فقط از sm به بالا دیده می‌شود).
 const mobileNavItems = [
   ...navItems.slice(0, 8),
-  { title: 'مشاوره تخصصی', href: '/consultation/', icon: 'fa-headset' },
+  { title: 'مشاوره و انجام پروژه', href: '/consultation/', icon: 'fa-headset' },
   ...navItems.slice(8),
 ];
 import { switchTarget } from '../i18n/pairs';
@@ -99,7 +99,7 @@ const englishHref = switchTarget(Astro.url.pathname);
         <!-- دکمه مشاوره تخصصی -->
         <a href="/consultation/" class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-[var(--site-primary)] to-[var(--site-secondary)] text-white px-4 py-2.5 rounded-xl text-xs font-bold shadow-md shadow-[var(--site-primary)]/20 hover:shadow-lg hover:shadow-[var(--site-primary)]/40 hover:brightness-110 transition-all duration-300 hover:-translate-y-0.5 whitespace-nowrap overflow-hidden group">
           <i class="fa-solid fa-headset text-sm group-hover:animate-bounce" aria-hidden="true"></i>
-          <span>مشاوره تخصصی</span>
+          <span>مشاوره و انجام پروژه</span>
         </a>
 
         <!-- تغییر کلاس lg:hidden به md:hidden -->
