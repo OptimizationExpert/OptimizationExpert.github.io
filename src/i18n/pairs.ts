@@ -82,6 +82,19 @@ const TRANSLATED_NOTE_SLUGS: string[] = [
   'ambulance-dispatch-location-optimization',
   'ambulance-location-mclp',
   'ambulance-relocation-problem',
+  'battery-storage-scheduling-milp',
+  'capacitor-placement-distribution-milp',
+  'carbon-cap-and-trade-supply-chain',
+  'carbon-constrained-lot-sizing',
+  'dc-opf',
+  'demand-response-scheduling-milp',
+  'dist-reconfiguration',
+  'economic-emission-dispatch',
+  'energy-hub-optimization',
+  'ev-charging-station-siting-milp',
+  'p2p-energy-trading-optimization',
+  'smart-grid-optimization',
+  'ac-studies',
 ];
 
 const withSlash = (p: string) => (p.endsWith('/') ? p : `${p}/`);
