@@ -52,6 +52,12 @@ const TRANSLATED_NOTE_SLUGS: string[] = [
   'paper-data-myth',
   'puzzle-calendar-cp',
   'tiling-puzzle-cp',
+  'tsp-add-circuit',
+  'linkedin-patches-cp',
+  'large-neighborhood-search-guide',
+  'gams-to-python-why-switch',
+  'gams-good-coding-practices',
+  'excel-python-io',
 ];
 
 const withSlash = (p: string) => (p.endsWith('/') ? p : `${p}/`);
