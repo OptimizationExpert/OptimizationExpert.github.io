@@ -40,6 +40,18 @@ const TRANSLATED_NOTE_SLUGS: string[] = [
   'kkt-conditions-examples',
   'job-shop-scheduling-cp-sat',
   'cutting-stock-problem',
+  'domino-fit-cp',
+  'cp-debug',
+  'cpsat-only-enforce-if-vs-big-m',
+  'linearizing-binary-products',
+  'sequential-solving-constraintlist-pyomo',
+  'cpsat-scheduling-guide',
+  'three-traits-good-optimization-model',
+  'ten-lessons-optimization',
+  'optimization-production-lessons',
+  'paper-data-myth',
+  'puzzle-calendar-cp',
+  'tiling-puzzle-cp',
 ];
 
 const withSlash = (p: string) => (p.endsWith('/') ? p : `${p}/`);

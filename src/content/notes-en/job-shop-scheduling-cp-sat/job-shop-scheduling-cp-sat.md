@@ -80,7 +80,7 @@ $$
 
 Then put all the operations that share one machine into a single `AddNoOverlap` constraint. Finally, define the objective function as minimizing the maximum completion time (makespan). For medium-sized problems, CP-SAT usually reaches the optimal or near-optimal solution within a few seconds to a few minutes.
 
-If you're not yet familiar with the basics of constraint programming in OR-Tools, the note on [finding all solutions with OR-Tools](/en/notes/cp-intro/) is a good starting point. The note on [solving the Domino Fit puzzle](/notes/domino-fit-cp/) (in Persian) also shows another example of this same style of constraint modeling.
+If you're not yet familiar with the basics of constraint programming in OR-Tools, the note on [finding all solutions with OR-Tools](/en/notes/cp-intro/) is a good starting point. The note on [solving the Domino Fit puzzle](/en/notes/domino-fit-cp/) also shows another example of this same style of constraint modeling.
 
 If your problem is larger and more network-like (for example, when the sequence of material transport between stations also matters), the [NetworkX](https://networkx.org/) library is a good tool for modeling and analyzing the structure of workflow between machines. This combination of completely free, open-source tools lets even small and medium workshops benefit from real mathematical optimization without heavy licensing costs. To understand the importance of this step before writing code, the note on [mathematical modeling and why it matters](/en/notes/mathematical-modeling-art/) is also useful.
 
