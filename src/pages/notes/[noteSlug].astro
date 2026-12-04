@@ -10,6 +10,7 @@ import { extractFaqs } from '../../utils/faq';
 import { isOrtoolsHubMember, ORTOOLS_HUB_URL, ORTOOLS_HUB_TITLE } from '../../data/ortools-hub';
 import { isPyomoHubMember, PYOMO_HUB_URL, PYOMO_HUB_TITLE } from '../../data/pyomo-hub';
 import { imgSrc } from '../../utils/image';
+import { counterpart } from '../../i18n/pairs';
 
 export async function getStaticPaths() {
   const notes = await getCollection('notes', isPublished);
@@ -43,6 +44,7 @@ const hubLinks = [
 ];
 
 const displayImage = note.data.image || note.data.minimalImage;
+const enPair = counterpart(Astro.url.pathname);
 
 // تشخیص خودکار اینکه author یک مدرس شناخته‌شده است (با اسلاگ یا نام کامل او نوشته شده)
 // یا صرفاً یک نام آزاد (نویسنده مهمان بدون پروفایل مستقل) است.
@@ -128,6 +130,17 @@ import { sized, HERO } from '../../utils/image-sizes';
                 <span>{authorDisplayName}</span>
               </span>
             )
+          )}
+          {enPair && (
+            <a
+              href={enPair.path}
+              hreflang="en"
+              lang="en"
+              class="text-xs font-medium text-[var(--site-primary)] flex items-center gap-1.5 bg-[var(--site-primary)]/10 hover:bg-[var(--site-primary)]/20 px-3.5 py-1.5 rounded-full border border-[var(--site-primary)]/25 shadow-xs transition"
+            >
+              <i class="fa-solid fa-language" aria-hidden="true"></i>
+              <span>Read in English</span>
+            </a>
           )}
         </div>
       </div>

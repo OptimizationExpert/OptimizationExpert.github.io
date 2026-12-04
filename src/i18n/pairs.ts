@@ -14,7 +14,48 @@ export const LANG_PAIRS: Array<{ fa: string; en: string }> = [
   { fa: '/contact/', en: '/en/contact/' },
 ];
 
+/**
+ * Notes that have an English companion under /en/notes/<slug>/ (the
+ * `notesEn` collection, src/content/notes-en/<slug>/). A note's slug is
+ * listed here only once its English version is actually published —
+ * adding a translation is as simple as dropping the slug in below.
+ */
+const TRANSLATED_NOTE_SLUGS: string[] = [
+  'last-time-buy-spare-parts-problem',
+  'pyomo-solvers',
+  'google-colab',
+  'facility-location-problem',
+  'knapsack-project-selection',
+  'vendor-managed-inventory',
+  'risk-pooling-safety-stock',
+  'mathematical-modeling-art',
+  'time-dependent-vrp',
+  'bin-packing-truck-loading',
+  'epsilon-constraint-bi-objective',
+  'stochastic-supply-chain-design',
+  'uncertainty-modeling-note',
+  'pyomo-optimization-guide',
+  'cp-intro',
+  'infeasible-model-diagnosis',
+  'kkt-conditions-examples',
+  'job-shop-scheduling-cp-sat',
+  'cutting-stock-problem',
+];
+
 const withSlash = (p: string) => (p.endsWith('/') ? p : `${p}/`);
+
+/** Counterpart of a /notes/<slug>/ <-> /en/notes/<slug>/ pair, if the note is translated. */
+function noteCounterpart(p: string): { lang: 'fa' | 'en'; path: string } | undefined {
+  const faMatch = p.match(/^\/notes\/([^/]+)\/$/);
+  if (faMatch && TRANSLATED_NOTE_SLUGS.includes(faMatch[1])) {
+    return { lang: 'en', path: `/en/notes/${faMatch[1]}/` };
+  }
+  const enMatch = p.match(/^\/en\/notes\/([^/]+)\/$/);
+  if (enMatch && TRANSLATED_NOTE_SLUGS.includes(enMatch[1])) {
+    return { lang: 'fa', path: `/notes/${enMatch[1]}/` };
+  }
+  return undefined;
+}
 
 /** Counterpart of a path in the other language, or undefined if it has none. */
 export function counterpart(pathname: string): { lang: 'fa' | 'en'; path: string } | undefined {
@@ -23,7 +64,7 @@ export function counterpart(pathname: string): { lang: 'fa' | 'en'; path: string
     if (pair.fa === p) return { lang: 'en', path: pair.en };
     if (pair.en === p) return { lang: 'fa', path: pair.fa };
   }
-  return undefined;
+  return noteCounterpart(p);
 }
 
 /** Where the language button should go from this page. */

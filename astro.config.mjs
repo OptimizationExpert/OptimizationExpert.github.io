@@ -23,6 +23,7 @@ const siteUrl = 'https://optexpert.org';
 // جدید، sitemap خودش لحظه‌ی build بعدی به‌روز می‌شود، بدون هیچ کار دستی.
 const CONTENT_ROUTES = {
     notes: 'notes',
+    'notes-en': 'en/notes',
     projects: 'projects',
     courses: 'courses',
     books: 'books',

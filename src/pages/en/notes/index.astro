@@ -1,0 +1,55 @@
+---
+import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
+import LayoutEn from '../../../layouts/LayoutEn.astro';
+import { entrySlug, isPublished } from '../../../utils/content';
+import { sized, CARD } from '../../../utils/image-sizes';
+
+const notes = (await getCollection('notesEn', isPublished)).sort(
+  (a, b) => (b.data.pubDate?.valueOf() ?? 0) - (a.data.pubDate?.valueOf() ?? 0)
+);
+---
+
+<LayoutEn
+  title="Notes"
+  description="Translated technical notes on mathematical optimization: modeling, Python implementation (Pyomo, OR-Tools) and worked examples."
+>
+  <main class="flex-grow w-full max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <header class="max-w-3xl mb-12">
+      <h1 class="text-4xl sm:text-5xl font-black text-[var(--site-heading)] tracking-tight mb-5">Notes</h1>
+      <p class="text-lg text-[var(--site-text)] leading-relaxed">
+        A small, hand-picked selection of technical notes, translated from my
+        Persian-language optimization blog. The full archive — 180+ notes — is
+        published in Persian at <a href="/notes/" hreflang="fa" class="text-[var(--site-primary)] font-bold hover:underline">optexpert.org/notes</a>.
+      </p>
+    </header>
+
+    <div class="grid gap-6 md:grid-cols-2">
+      {notes.map((note) => {
+        const slug = entrySlug(note);
+        const image = note.data.image || note.data.minimalImage;
+        return (
+          <article class="rounded-2xl bg-[var(--site-card)] border border-[var(--site-border)] overflow-hidden flex flex-col">
+            {image && (
+              <a href={`/en/notes/${slug}/`}>
+                <Image
+                  src={image}
+                  alt={note.data.title}
+                  class="w-full aspect-[16/9] object-cover border-b border-[var(--site-border)]"
+                  {...sized(image, CARD)}
+                />
+              </a>
+            )}
+            <div class="p-6 flex flex-col flex-1">
+              <h2 class="text-lg font-bold text-[var(--site-heading)] mb-2">
+                <a href={`/en/notes/${slug}/`} class="hover:text-[var(--site-primary)] transition-colors">{note.data.title}</a>
+              </h2>
+              <p class="text-sm text-[var(--site-muted)] leading-relaxed mb-4 flex-1">{note.data.description}</p>
+              <a href={`/en/notes/${slug}/`} class="text-xs font-bold text-[var(--site-primary)] hover:underline self-start">Read note →</a>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </main>
+</LayoutEn>

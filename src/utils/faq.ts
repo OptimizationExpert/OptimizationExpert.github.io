@@ -8,7 +8,7 @@ export interface Faq {
   a: string;
 }
 
-const FAQ_TITLES = 'سوالات متداول|سؤالات متداول|سوال‌های متداول|سؤال‌های متداول|پرسش‌های متداول|پرسش‌های رایج|پرسش و پاسخ';
+const FAQ_TITLES = 'سوالات متداول|سؤالات متداول|سوال‌های متداول|سؤال‌های متداول|پرسش‌های متداول|پرسش‌های رایج|پرسش و پاسخ|Frequently Asked Questions|FAQ';
 // Markdown heading (## / ###) or HTML heading (<h2> / <h3>).
 const FAQ_HEADING = new RegExp(`^(?:(#{2,3})\\s*(?:${FAQ_TITLES})[^\\n]*|<h([23])[^>]*>\\s*(?:${FAQ_TITLES})[^<]*</h[23]>\\s*)$`, 'm');
 

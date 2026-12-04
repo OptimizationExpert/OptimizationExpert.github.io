@@ -64,6 +64,20 @@ const notesCollection = defineCollection({
   }),
 });
 
+// English notes are a small, hand-picked subset of the Persian `notes` collection
+// (translated companions for the consulting-focused /en/ site, not a full mirror).
+// See src/i18n/pairs.ts for how a translated slug gets wired into the language switch.
+const notesEnCollection = defineCollection({
+  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/notes-en' }),
+  schema: ({ image }) => z.object({
+    ...commonContentFields(image),
+    pubDate: z.coerce.date(),
+    author: z.string().default('Alireza Soroudi'),
+    minimalImage: imageField(image),
+    minimalImageAlt: z.string().optional(),
+  }),
+});
+
 const projectsCollection = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/projects' }),
   schema: ({ image }) => z.object({
@@ -181,6 +195,7 @@ const servicesCollection = defineCollection({
 
 export const collections = {
   notes: notesCollection,
+  notesEn: notesEnCollection,
   projects: projectsCollection,
   courses: coursesCollection,
   books: booksCollection,
