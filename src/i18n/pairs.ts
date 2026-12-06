@@ -127,6 +127,22 @@ const TRANSLATED_NOTE_SLUGS: string[] = [
   'search-rescue-team-routing',
   'truck-drone-relief-delivery',
   'wildfire-suppression-resource-allocation',
+  'container-loading-optimization',
+  'container-relocation-problem',
+  'container-stowage-planning',
+  'cross-docking-truck-scheduling',
+  'empty-container-repositioning',
+  'berth-allocation-problem',
+  'green-intermodal-mode-selection',
+  'omnichannel-order-fulfillment-allocation',
+  'returnable-packaging-pooling-network',
+  'transportation-economies-of-scale',
+  'warehouse-slotting-optimization',
+  'bike-sharing-rebalancing-problem',
+  'green-fleet-size-mix-vrp',
+  'milk-collection-routing-problem',
+  'closed-loop-supply-chain',
+  'green-fleet-replacement-planning',
 ];
 
 const withSlash = (p: string) => (p.endsWith('/') ? p : `${p}/`);
