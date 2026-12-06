@@ -46,7 +46,7 @@ export const GET: APIRoute = async () => {
     '> Google OR-Tools and CP-SAT, Pyomo, scheduling, vehicle routing, supply chain, and power system optimization.',
     `> Founded and taught by Dr. ${founderName} (${founderUrl}).`,
     '',
-    'All courses and notes are written in Persian. Code, model names and solver names are in English.',
+    'Courses are primarily in Persian; technical notes are available in Persian and English. Code, model names and solver names are generally in English.',
     'The site offers paid video courses, free tutorial notes, worked engineering projects, and consulting.',
     '',
     '## About',

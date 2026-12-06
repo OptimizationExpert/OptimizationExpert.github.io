@@ -33,16 +33,18 @@ const faqSchema = faqs.length
 
 const showUpdated = Boolean(note.data.updatedDate && note.data.pubDate && note.data.updatedDate > note.data.pubDate);
 const displayImage = note.data.image || note.data.minimalImage;
+const displayImageAlt = (note.data.image ? note.data.imageAlt : note.data.minimalImageAlt) || note.data.title;
 const faPair = counterpart(Astro.url.pathname);
 
 const siteUrl = new URL(Astro.site || Astro.url.origin).origin;
 const articleSchema = {
   '@type': 'Article',
+  '@id': `${new URL(Astro.url.pathname, siteUrl).href}#article`,
   headline: note.data.title,
   description: note.data.description,
   datePublished: note.data.pubDate?.toISOString(),
   dateModified: (note.data.updatedDate ?? note.data.pubDate)?.toISOString(),
-  author: { '@id': `${siteUrl}/instructors/dr-soroudi/#person` },
+  author: { '@type': 'Person', '@id': `${siteUrl}/instructors/dr-soroudi/#person`, name: 'Alireza Soroudi', url: `${siteUrl}/en/about/` },
   publisher: { '@id': `${siteUrl}/#organization` },
   url: new URL(Astro.url.pathname, siteUrl).href,
   mainEntityOfPage: { '@id': `${new URL(Astro.url.pathname, siteUrl).href}#webpage` },
@@ -55,6 +57,8 @@ const articleSchema = {
   title={note.data.title}
   description={note.data.description}
   image={imgSrc(displayImage)}
+  imageAlt={displayImageAlt}
+  article={true}
   schema={[articleSchema, ...(faqSchema ? [faqSchema] : [])]}
 >
   <main class="max-w-3xl mx-auto px-6 py-12 flex-grow w-full">
@@ -81,7 +85,7 @@ const articleSchema = {
         )}
         <span class="text-xs font-medium text-[var(--site-primary)] flex items-center gap-1.5 bg-[var(--site-primary)]/10 px-3.5 py-1.5 rounded-full border border-[var(--site-primary)]/25 shadow-xs">
           <i class="fa-regular fa-user" aria-hidden="true"></i>
-          <span>{note.data.author}</span>
+          <a href="/en/about/" rel="author" class="hover:underline">Alireza Soroudi</a>
         </span>
         {faPair && (
           <a
@@ -109,9 +113,9 @@ const articleSchema = {
       {displayImage && (
         <div class="w-full rounded-2xl overflow-hidden border border-[var(--site-border)] mb-6 bg-[var(--site-card)] flex items-center justify-center shadow-md">
           {typeof displayImage === 'string' ? (
-            <img src={displayImage} alt={note.data.title} class="w-full h-auto object-contain" />
+            <img src={displayImage} alt={displayImageAlt} class="w-full h-auto object-contain" />
           ) : (
-            <Image src={displayImage} alt={note.data.title} class="w-full h-auto object-contain" {...sized(displayImage, HERO)} />
+            <Image src={displayImage} alt={displayImageAlt} class="w-full h-auto object-contain" {...sized(displayImage, HERO)} />
           )}
         </div>
       )}

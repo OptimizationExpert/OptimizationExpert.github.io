@@ -10,11 +10,13 @@ interface Props {
   title: string;
   description: string;
   image?: string;
+  imageAlt?: string;
+  article?: boolean;
   /** Extra JSON-LD nodes for this page (merged into one @graph). */
   schema?: Record<string, unknown>[];
 }
 
-const { title, description, image = '/images/hero.webp', schema = [] } = Astro.props;
+const { title, description, image = '/images/hero.webp', imageAlt = title, article = false, schema = [] } = Astro.props;
 
 const siteUrl = new URL(Astro.site || Astro.url.origin).origin;
 const canonical = new URL(Astro.url.pathname, siteUrl).href;
@@ -39,6 +41,14 @@ const graph = {
       inLanguage: 'en',
       isPartOf: { '@id': `${siteUrl}/#website` },
       about: { '@id': personId },
+      ...(article ? { mainEntity: { '@id': `${canonical}#article` } } : {}),
+    },
+    {
+      '@type': 'Organization', '@id': organizationId, name: 'Optimization Expert', url: `${siteUrl}/`,
+    },
+    {
+      '@type': 'WebSite', '@id': `${siteUrl}/#website`, name: 'Optimization Expert', url: `${siteUrl}/`,
+      inLanguage: ['fa', 'en'], publisher: { '@id': organizationId },
     },
     ...schema,
   ],
@@ -64,22 +74,24 @@ const graph = {
       </>
     )}
 
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={article ? 'article' : 'website'} />
     <meta property="og:locale" content="en_US" />
     <meta property="og:site_name" content="Alireza Soroudi — Optimization Consulting" />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:alt" content={imageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
+    <meta name="twitter:image:alt" content={imageAlt} />
 
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <script type="application/ld+json" set:html={JSON.stringify(graph)} />
+    <script type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-JP6BHLE013"></script>

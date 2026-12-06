@@ -44,6 +44,7 @@ const hubLinks = [
 ];
 
 const displayImage = note.data.image || note.data.minimalImage;
+const displayImageAlt = (note.data.image ? note.data.imageAlt : note.data.minimalImageAlt) || note.data.title;
 const enPair = counterpart(Astro.url.pathname);
 
 // تشخیص خودکار اینکه author یک مدرس شناخته‌شده است (با اسلاگ یا نام کامل او نوشته شده)
@@ -160,9 +161,9 @@ import { sized, HERO } from '../../utils/image-sizes';
       {displayImage && (
         <div class="w-full rounded-2xl overflow-hidden border border-[var(--site-border)] mb-6 bg-[var(--site-card)] flex items-center justify-center shadow-md">
           {typeof displayImage === 'string' ? (
-            <img src={displayImage} alt={note.data.title} class="w-full h-auto object-contain" />
+            <img src={displayImage} alt={displayImageAlt} class="w-full h-auto object-contain" />
           ) : (
-            <Image src={displayImage} alt={note.data.title} class="w-full h-auto object-contain" {...sized(displayImage, HERO)} />
+            <Image src={displayImage} alt={displayImageAlt} class="w-full h-auto object-contain" {...sized(displayImage, HERO)} />
           )}
         </div>
       )}

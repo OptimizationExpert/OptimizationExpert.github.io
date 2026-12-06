@@ -49,6 +49,22 @@ for (const [collection, routeSegment] of Object.entries(CONTENT_ROUTES)) {
     }
 }
 
+const redirects = {
+        '/services/optimization-project': '/consultation/',
+        '/posts/2026/06/20/Advanced-Power-System-Course': '/courses/advanced-power-system/',
+        '/posts/2026/06/24/vrp-python-course': '/courses/vrp-python/',
+        '/projects/load_hosting': '/projects/load-hosting/',
+        '/notes/cp_intro': '/notes/cp-intro/',
+        '/notes/acstudies': '/notes/ac-studies/',
+        // Health tag variants were merged into one canonical tag.
+        '/tags/بهینهسازی-سلامت': '/tags/بهینهسازی-در-حوزه-سلامت/',
+        '/posts/2026/06/21/optimization-modeling-course': '/courses/optimization-modeling/',
+        '/posts/2026/06/22/intro-power-system-course': '/courses/intro-power-system/',
+        '/posts/2026/06/23/uncertainty-modeling-course': '/courses/uncertainty-modeling/',
+        '/blog': '/notes/',
+};
+const redirectPaths = new Set(Object.keys(redirects).map(p => decodeURI(p).replace(/\/$/, '')));
+
 export default defineConfig({
     site: siteUrl,
     output: 'static',
@@ -65,7 +81,8 @@ export default defineConfig({
         sitemap({
             filter: (page) => {
                 const url = new URL(page);
-                return !url.pathname.startsWith('/admin/') && !['/search/', '/404/'].includes(url.pathname);
+                const pathname = decodeURI(url.pathname).replace(/\/$/, '');
+                return pathname !== '/admin' && !pathname.startsWith('/admin/') && !['/search', '/404', '/404.html'].includes(pathname) && !redirectPaths.has(pathname);
             },
             serialize: (item) => {
                 const url = new URL(item.url);
@@ -76,20 +93,7 @@ export default defineConfig({
         optimizeCss(),
     ],
 
-    redirects: {
-        '/services/optimization-project': '/consultation/',
-        '/posts/2026/06/20/Advanced-Power-System-Course': '/courses/advanced-power-system/',
-        '/posts/2026/06/24/vrp-python-course': '/courses/vrp-python/',
-        '/projects/load_hosting': '/projects/load-hosting/',
-        '/notes/cp_intro': '/notes/cp-intro/',
-        '/notes/acstudies': '/notes/ac-studies/',
-        // Health tag variants were merged into one canonical tag.
-        '/tags/بهینهسازی-سلامت': '/tags/بهینهسازی-در-حوزه-سلامت/',
-        '/posts/2026/06/21/optimization-modeling-course': '/courses/optimization-modeling/',
-        '/posts/2026/06/22/intro-power-system-course': '/courses/intro-power-system/',
-        '/posts/2026/06/23/uncertainty-modeling-course': '/courses/uncertainty-modeling/',
-        '/blog': '/notes/',
-    },
+    redirects,
 
     vite: {
         plugins: [tailwindcss()],

@@ -78,7 +78,6 @@ const socialImageType = /\.jpe?g(?:$|[?#])/i.test(socialImageURL)
     : /\.svg(?:$|[?#])/i.test(socialImageURL)
       ? 'image/svg+xml'
       : 'image/webp';
-const isHomePage = Astro.url.pathname === '/';
 // dateModified falls back to the publish date, as recommended for Article markup.
 const modifiedDate = updatedDate && pubDate && updatedDate > pubDate ? updatedDate : pubDate;
 const resolvedAuthorUrl = authorUrl ? new URL(authorUrl, siteUrl).href : undefined;
@@ -140,7 +139,7 @@ const website = {
   url: `${siteUrl}/`,
   description: defaultDescription,
   publisher: { '@id': organizationId },
-  inLanguage: 'fa-IR',
+  inLanguage: ['fa', 'en'],
 };
 
 // A named author with a profile on this site gets a stable @id; an external author
@@ -166,7 +165,7 @@ const breadcrumbSchema = breadcrumbs && breadcrumbs.length > 1
   : undefined;
 
 const webpage = {
-  '@type': isHomePage ? 'WebPage' : 'WebPage',
+  '@type': 'WebPage',
   '@id': `${canonicalURL}#webpage`,
   url: canonicalURL,
   name: title || siteName,
@@ -333,4 +332,4 @@ import { parsePrice } from '../utils/price';
 <meta name="twitter:image" content={socialImageURL} />
 <meta name="twitter:image:alt" content={title || siteName} />
 
-<script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })} />
+<script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')} />
