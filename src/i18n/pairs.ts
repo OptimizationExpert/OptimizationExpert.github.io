@@ -143,6 +143,22 @@ const TRANSLATED_NOTE_SLUGS: string[] = [
   'milk-collection-routing-problem',
   'closed-loop-supply-chain',
   'green-fleet-replacement-planning',
+  "airline-crew-planning",
+  "crew-pairing-problem",
+  "employee-shift-scheduling-cp-sat",
+  "retail-staff-scheduling-cp-sat",
+  "brick-factory-scheduling",
+  "sales-territory-design-districting",
+  "vaccination-center-location-allocation",
+  "dial-a-ride-patient-transport",
+  "pandemic-vaccine-dose-allocation",
+  "consignment-inventory-medical-devices",
+  "emergency-department-discrete-event-simulation",
+  "freight-procurement-combinatorial-auction",
+  "industrial-symbiosis-network-design",
+  "multi-item-inventory-budget-allocation",
+  "parcel-locker-location-allocation",
+  "health-systems-thesis-topics",
 ];
 
 const withSlash = (p: string) => (p.endsWith('/') ? p : `${p}/`);
