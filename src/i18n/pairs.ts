@@ -159,6 +159,7 @@ const TRANSLATED_NOTE_SLUGS: string[] = [
   "multi-item-inventory-budget-allocation",
   "parcel-locker-location-allocation",
   "health-systems-thesis-topics",
+  'optimization-model-types-taxonomy',
 ];
 
 const withSlash = (p: string) => (p.endsWith('/') ? p : `${p}/`);
