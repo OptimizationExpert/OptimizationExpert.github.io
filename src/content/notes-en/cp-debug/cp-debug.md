@@ -288,7 +288,7 @@ Without running the code, say what data it fails on, exactly what message the lo
 
 ## Continuing From Here
 
-This note is part of the [comprehensive OR-Tools guide](/notes/ortools/) (in Persian). If you're just getting started with CP-SAT, the note [solving all solutions with OR-Tools](/en/notes/cp-intro/) is a good starting point, and the note [delivery scheduling with CP-SAT](/en/notes/job-shop-scheduling-cp-sat/) shows this same kind of scheduling model at a larger scale.
+This note is part of the [comprehensive OR-Tools guide](/ortools/) (in Persian). If you're just getting started with CP-SAT, the note [solving all solutions with OR-Tools](/en/notes/cp-intro/) is a good starting point, and the note [delivery scheduling with CP-SAT](/en/notes/job-shop-scheduling-cp-sat/) shows this same kind of scheduling model at a larger scale.
 
 If your organization's CP-SAT model is throwing errors or solving too slowly and you'd like an expert to take a look, get in touch through the [consultation page](/en/services/).
 

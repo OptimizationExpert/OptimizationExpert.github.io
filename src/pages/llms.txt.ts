@@ -16,11 +16,12 @@ const line = (title: string, url: string, description?: string) =>
   `- [${title}](${url})${description ? `: ${description.replace(/\s+/g, ' ').trim()}` : ''}`;
 
 export const GET: APIRoute = async () => {
-  const [courses, notes, projects, instructors] = await Promise.all([
+  const [courses, notes, projects, instructors, notesEn] = await Promise.all([
     getCollection('courses', isPublished),
     getCollection('notes', isPublished),
     getCollection('projects', isPublished),
     getCollection('instructors', isPublished),
+    getCollection('notesEn', isPublished),
   ]);
 
   const founder = instructors[0];
@@ -75,6 +76,10 @@ export const GET: APIRoute = async () => {
     '## Pyomo tutorials',
     '',
     ...pyomoNotes.map((n) => line(n.data.title, `${SITE}/notes/${entrySlug(n)}/`, n.data.description)),
+    '',
+    '## English tutorials and case studies',
+    '',
+    ...[...notesEn].sort(byDateDesc).map((n) => line(n.data.title, `${SITE}/en/notes/${entrySlug(n)}/`, n.data.description)),
     '',
     '## Engineering projects',
     '',

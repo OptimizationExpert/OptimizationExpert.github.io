@@ -43,6 +43,10 @@ const articleSchema = {
   datePublished: note.data.pubDate?.toISOString(),
   dateModified: (note.data.updatedDate ?? note.data.pubDate)?.toISOString(),
   author: { '@id': `${siteUrl}/instructors/dr-soroudi/#person` },
+  publisher: { '@id': `${siteUrl}/#organization` },
+  url: new URL(Astro.url.pathname, siteUrl).href,
+  mainEntityOfPage: { '@id': `${new URL(Astro.url.pathname, siteUrl).href}#webpage` },
+  ...(displayImage ? { image: [new URL(imgSrc(displayImage), siteUrl).href] } : {}),
   inLanguage: 'en',
 };
 ---

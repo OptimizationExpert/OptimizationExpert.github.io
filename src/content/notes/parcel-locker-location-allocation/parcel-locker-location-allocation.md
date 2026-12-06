@@ -7,6 +7,7 @@ minimalImage: "./parcel-locker-location-allocation_mini.webp"
 minimalImageAlt: "نماد مینیمال یک لاکر تحویل بسته با چند خانه و یک بسته در حال تحویل"
 image: "./parcel-locker-location-allocation.webp"
 imageAlt: "نقشه‌ی مفهومی چند لاکر تحویل بسته در سطح شهر و نواحی مشتریان پوشش‌داده‌شده"
+pyomoCluster: milp
 tags: ["زنجیره تأمین", "مکان‌یابی تسهیلات", "لجستیک", "تجارت الکترونیک", "Pyomo", "MILP"]
 relatedCourses: ["vrp-python"]
 relatedNotes: ["facility-location-problem", "omnichannel-order-fulfillment-allocation", "warehouse-slotting-optimization"]

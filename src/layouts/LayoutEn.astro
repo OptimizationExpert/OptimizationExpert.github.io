@@ -18,7 +18,8 @@ const { title, description, image = '/images/hero.webp', schema = [] } = Astro.p
 
 const siteUrl = new URL(Astro.site || Astro.url.origin).origin;
 const canonical = new URL(Astro.url.pathname, siteUrl).href;
-const fullTitle = title.includes('Alireza Soroudi') ? title : `${title} | Alireza Soroudi`;
+// Add the name suffix only when the full title still fits in search results (~60 chars).
+const fullTitle = title.includes('Alireza Soroudi') || title.length + 18 > 60 ? title : `${title} | Alireza Soroudi`;
 const imageUrl = new URL(image, siteUrl).href;
 const pair = counterpart(Astro.url.pathname);
 const faUrl = pair ? new URL(pair.path, siteUrl).href : undefined;
