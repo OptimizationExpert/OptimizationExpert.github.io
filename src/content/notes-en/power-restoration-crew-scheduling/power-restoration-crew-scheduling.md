@@ -42,7 +42,7 @@ This precedence constraint is exactly the special feature of power distribution 
 
 Fast power restoration after a disaster has a direct impact on human life. Hospitals need power for life-critical equipment. Water treatment plants stop working without electricity. The faster power comes back, the lower the loss of life and economic damage. A company like Florida Power & Light, in the United States, grapples with this every tropical-storm season. Such a company has to coordinate thousands of repair crews within a few days, across an entire state.
 
-Sometimes, before a repair crew can even reach a site, the road itself is blocked. In that case, [blocked roads need to be cleared of debris first](/notes/debris-clearance-arc-routing/) (in Persian). These two problems — debris clearance and power restoration — are often executed simultaneously and in coordination. Poor coordination between teams can delay power restoration by days. On the other hand, misallocating crews to the wrong priorities carries a real human cost.
+Sometimes, before a repair crew can even reach a site, the road itself is blocked. In that case, [blocked roads need to be cleared of debris first](/en/notes/debris-clearance-arc-routing/) (in Persian). These two problems — debris clearance and power restoration — are often executed simultaneously and in coordination. Poor coordination between teams can delay power restoration by days. On the other hand, misallocating crews to the wrong priorities carries a real human cost.
 
 ## Research and Academic Potential
 

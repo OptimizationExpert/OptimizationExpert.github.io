@@ -48,7 +48,7 @@ The network interdiction problem has been part of the operations research litera
 
 One research direction is generalizing the model to several critical destinations at once — say, several hospitals with different importance weights. Another is modeling uncertainty in arc length or in the disruptive actor's actual capacity. The problem can also be formulated as a two-stage game between a defender and an attacker, where the defender first allocates a reinforcement budget and the attacker then chooses the best attack. This version appears in the literature as the "network protection problem," or defender-attacker-defender.
 
-This model can also be combined with the [post-disaster debris clearance and route-reopening problem](/notes/debris-clearance-arc-routing/) (in Persian) — in that combination, the vulnerability analysis's output becomes direct input to the repair schedule. This combination is still rarely studied in the literature and has good publication potential.
+This model can also be combined with the [post-disaster debris clearance and route-reopening problem](/en/notes/debris-clearance-arc-routing/) (in Persian) — in that combination, the vulnerability analysis's output becomes direct input to the repair schedule. This combination is still rarely studied in the literature and has good publication potential.
 
 ## Implementation in Python
 

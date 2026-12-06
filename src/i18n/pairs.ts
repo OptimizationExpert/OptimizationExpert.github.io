@@ -114,6 +114,19 @@ const TRANSLATED_NOTE_SLUGS: string[] = [
   'p2p-energy-trading-optimization',
   'smart-grid-optimization',
   'ac-studies',
+  'contraflow-lane-reversal-evacuation',
+  'debris-clearance-arc-routing',
+  'disaster-debris-management-network',
+  'disaster-relief-donation-sorting',
+  'disaster-volunteer-scheduling',
+  'food-rescue-network-optimization',
+  'max-flow-evacuation-planning',
+  'post-disaster-damage-assessment-routing',
+  'post-disaster-reconstruction-scheduling',
+  'refugee-camp-location-planning',
+  'search-rescue-team-routing',
+  'truck-drone-relief-delivery',
+  'wildfire-suppression-resource-allocation',
 ];
 
 const withSlash = (p: string) => (p.endsWith('/') ? p : `${p}/`);
