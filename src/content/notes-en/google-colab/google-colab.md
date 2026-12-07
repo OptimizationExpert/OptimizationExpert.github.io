@@ -5,7 +5,7 @@ pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./colab-mini.webp"
 minimalImageAlt: "Minimal icon of Colab logo surrounded by Python, cloud, GPU, and collaboration icons"
-image: "./Colab-en.webp"
+image: "./Colab.webp"
 imageAlt: "Overview of Google Colab: cloud notebook environment, running Python code, free GPU and TPU, easy collaboration"
 tags: ["Python", "Optimization", "Pyomo"]
 ---

@@ -5,7 +5,7 @@ pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./knapsack-project-selection_mini.webp"
 minimalImageAlt: "A backpack with project boxes and a budget tag"
-image: "./knapsack-project-selection-en.webp"
+image: "./knapsack-project-selection.webp"
 imageAlt: "A backpack filling up with project boxes of different value and cost"
 tags: ["Optimization", "Python", "OR-Tools", "CP-SAT", "Knapsack Problem", "Integer Programming"]
 ---
@@ -42,7 +42,7 @@ The knapsack problem is one of the best-known NP-hard problems in computer scien
 
 Several active research directions exist in this area. One is the **Quadratic Knapsack**, which also accounts for synergy between pairs of projects. Another is the **stochastic knapsack**, where a project's true value stays unknown until it's finished. A bi-objective version also exists, which simultaneously maximizes value and minimizes portfolio risk; for this class of problem, the [epsilon-constraint method](/en/notes/epsilon-constraint-bi-objective/) is a standard tool for tracing out the Pareto frontier. For very large instances, combining knapsack formulations with large neighborhood search (LNS) has also been a focus of recent research in project-portfolio scheduling.
 
-![A multi-resource knapsack model: budget, person-hours, and risk](./knapsack-project-selection-mid-en.webp)
+![A multi-resource knapsack model: budget, person-hours, and risk](./knapsack-project-selection-mid.webp)
 
 ## Implementation in Python
 

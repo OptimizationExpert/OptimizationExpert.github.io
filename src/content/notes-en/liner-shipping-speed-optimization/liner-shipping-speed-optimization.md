@@ -5,7 +5,7 @@ pubDate: 2026-12-06
 author: "dr-soroudi"
 minimalImage: "./liner-shipping-speed-optimization-en_mini.webp"
 minimalImageAlt: "Container ship icon with speed gauge and fuel-drop symbols"
-image: "./liner-shipping-speed-optimization-en.webp"
+image: "./liner-shipping-speed-optimization.webp"
 imageAlt: "A cyclic liner shipping route with four ports, a container ship, and speed/fuel badges"
 tags: ["Maritime Transportation", "Ship Speed Optimization", "Port Logistics", "Supply Chain", "Pyomo", "Nonlinear Programming"]
 ---

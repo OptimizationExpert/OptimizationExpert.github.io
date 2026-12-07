@@ -5,7 +5,7 @@ pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./risk-pooling-safety-stock_mini.webp"
 minimalImageAlt: "Minimal icon of several warehouses pooling into one central warehouse"
-image: "./risk-pooling-safety-stock-en.webp"
+image: "./risk-pooling-safety-stock.webp"
 imageAlt: "Comparison of scattered regional warehouses versus one pooled central warehouse"
 tags: ["Inventory Control", "Supply Chain", "Risk Pooling", "Uncertainty", "Pyomo"]
 ---
@@ -56,7 +56,7 @@ Suppose a company has 100 stores. Each store's daily demand has a standard devia
 
 Plugging these into the formula above and trying values of $k$ from 1 to 100, total cost first decreases, then increases. In this hypothetical example, the minimum typically lands at a handful of regional warehouses — neither one warehouse nor a hundred separate ones. The exact number depends on the ratio of transportation cost to inventory holding cost.
 
-![Comparison of safety stock before and after pooling](./risk-pooling-safety-stock-mid-en.webp)
+![Comparison of safety stock before and after pooling](./risk-pooling-safety-stock-mid.webp)
 
 It's worth noting that correlation between stores' demand changes the result significantly. If two stores' demand is perfectly correlated, pooling offers no benefit at all. Stores with similar consumption patterns usually correlate more than stores far apart. Because of this, pooling in practice is usually more beneficial than the fully independent theoretical case, but never less beneficial than the fully correlated case.
 

@@ -5,7 +5,7 @@ pubDate: 2026-12-06
 author: "dr-soroudi"
 minimalImage: "./augmecon-multi-objective-optimization-en_mini.webp"
 minimalImageAlt: "Minimal Pareto frontier chart with a weakly efficient point next to its corrected solution"
-image: "./augmecon-multi-objective-optimization-en.webp"
+image: "./augmecon-multi-objective-optimization.webp"
 imageAlt: "Conceptual chart of a three-objective Pareto frontier showing a weakly efficient point next to the AUGMECON-corrected solution"
 tags: ["Multi-Objective Optimization", "Pareto Frontier", "AUGMECON", "Epsilon-Constraint", "Pyomo"]
 ---

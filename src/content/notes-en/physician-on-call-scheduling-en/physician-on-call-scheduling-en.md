@@ -5,7 +5,7 @@ pubDate: 2026-12-06
 author: "dr-soroudi"
 minimalImage: "./physician-on-call-scheduling-en_mini.webp"
 minimalImageAlt: "Minimal icon of an on-call physician calendar with a rest-clock symbol"
-image: "./physician-on-call-scheduling-en.webp"
+image: "./physician-on-call-scheduling.webp"
 imageAlt: "Weekly on-call schedule for emergency department physicians, showing a mandatory rest-clock symbol between two shifts"
 tags: ["Health Care Optimization", "Physician Scheduling", "On-Call Scheduling", "CP-SAT", "OR-Tools"]
 ---

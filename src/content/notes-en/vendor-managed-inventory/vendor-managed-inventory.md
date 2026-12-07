@@ -5,7 +5,7 @@ pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./vendor-managed-inventory_mini.webp"
 minimalImageAlt: "Simple icon of automatic shipment from a supplier to a customer's warehouse under VMI"
-image: "./vendor-managed-inventory-en.webp"
+image: "./vendor-managed-inventory.webp"
 imageAlt: "Conceptual diagram of a vendor-managed inventory model between a supplier and several customers"
 tags: ["Supply Chain", "Inventory Control", "Supply Chain Management", "VMI", "Mixed-Integer Programming", "PuLP"]
 ---
@@ -54,7 +54,7 @@ VMI is one of the most successful supply-chain management innovations of recent 
 
 The result of this collaboration was a sharp drop in shelf stockouts. At the same time, excess inventory sitting in Walmart's warehouses also decreased. Today, industries like grocery retail, auto parts, and pharmaceuticals use similar VMI models. Across all of them, coordinating orders from many scattered customers carries real economic value.
 
-![Flow of data and goods in a VMI model between a supplier and several customers](./vendor-managed-inventory-mid-en.webp)
+![Flow of data and goods in a VMI model between a supplier and several customers](./vendor-managed-inventory-mid.webp)
 
 ## Room for Academic and Research Work
 
