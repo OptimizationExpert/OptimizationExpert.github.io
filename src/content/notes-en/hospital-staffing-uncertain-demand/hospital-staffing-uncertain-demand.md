@@ -3,9 +3,9 @@ title: "Nurse Staffing Under Uncertain Patient Demand: A Model"
 description: "How two-stage stochastic programming sets nurse staffing before tomorrow patient volume is known, balancing overtime cost against understaffing risk."
 pubDate: 2026-12-06
 author: "dr-soroudi"
-minimalImage: "./hospital-staffing-uncertain-demand-en_mini.webp"
+minimalImage: "./hospital-staffing-uncertain-demand_mini.webp"
 minimalImageAlt: "Minimal icon of a nurse with three branches for low, medium, and high patient demand"
-image: "./hospital-staffing-uncertain-demand-en.webp"
+image: "./hospital-staffing-uncertain-demand.webp"
 imageAlt: "Hospital ward with today's nurse staffing decision and three scenarios for tomorrow's patient volume"
 tags: ["Health Care Optimization", "Nurse Scheduling", "Stochastic Programming", "Uncertainty", "CP-SAT", "OR-Tools"]
 relatedCourses: ["health-opt", "uncertainty-modeling"]
@@ -47,7 +47,7 @@ $$ o_{d,s} \leq O^{max}_{d} \qquad \forall d \in D,\ s \in S $$
 
 All variables are nonnegative integers: $x_d, o_{d,s}, u_{d,s} \in \mathbb{Z}_{\geq 0}$. The coefficient $c_u$ is normally set far above $c_o$. Shortfall carries patient-safety risk, not just a financial cost.
 
-![Two-stage decision structure: today fixes the nurse count, tomorrow's scenario reveals demand and triggers recourse](./hospital-staffing-uncertain-demand-en-mid.webp)
+![Two-stage decision structure: today fixes the nurse count, tomorrow's scenario reveals demand and triggers recourse](./hospital-staffing-uncertain-demand-mid.webp)
 
 ## A Numerical Example
 

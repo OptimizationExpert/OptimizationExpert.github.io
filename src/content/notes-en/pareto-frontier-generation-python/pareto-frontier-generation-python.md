@@ -3,9 +3,9 @@ title: "Generating the Pareto Frontier in Python"
 description: "A step-by-step guide to generating the full Pareto frontier for a two-objective problem in Python, with dominance filtering and a worked example."
 pubDate: 2026-12-06
 author: "dr-soroudi"
-minimalImage: "./pareto-frontier-generation-python-en_mini.webp"
+minimalImage: "./pareto-frontier-generation-python_mini.webp"
 minimalImageAlt: "Minimal chart of a few dominated points and a downward-sloping Pareto frontier"
-image: "./pareto-frontier-generation-python-en.webp"
+image: "./pareto-frontier-generation-python.webp"
 imageAlt: "Scatter plot of cost versus carbon emissions showing the Pareto frontier and dominated solutions"
 tags: ["Multi-Objective Optimization", "Pareto Frontier", "Supply Chain", "Green Supply Chain", "OR-Tools", "CP-SAT"]
 ---
@@ -46,7 +46,7 @@ $$ x \text{ dominates } y \iff Z_1(x) \le Z_1(y) \text{ and } Z_2(x) \le Z_2(y) 
 
 Only solutions with no dominance against them survive into the final Pareto frontier.
 
-![The dominance concept on a Pareto frontier: a better solution eliminates its entire upper-right region](./pareto-frontier-generation-python-en-mid.webp)
+![The dominance concept on a Pareto frontier: a better solution eliminates its entire upper-right region](./pareto-frontier-generation-python-mid.webp)
 
 ## A Numerical Example
 

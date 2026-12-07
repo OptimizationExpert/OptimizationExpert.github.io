@@ -3,9 +3,9 @@ title: "Nurse Rescheduling After an Unexpected Absence"
 description: "When a nurse suddenly calls in sick, how can you rebuild shift coverage fast while changing as little as possible in the existing schedule?"
 pubDate: 2026-12-06
 author: "dr-soroudi"
-minimalImage: "./nurse-rescheduling-optimization-en_mini.webp"
+minimalImage: "./nurse-rescheduling-optimization_mini.webp"
 minimalImageAlt: "Nurse icon with an absence mark and a replacement badge"
-image: "./nurse-rescheduling-optimization-en.webp"
+image: "./nurse-rescheduling-optimization.webp"
 imageAlt: "A nurse shift schedule before and after an unexpected absence, with minimal reassignment"
 tags: ["Health Care Optimization", "Nurse Scheduling", "CP-SAT", "OR-Tools", "Rescheduling"]
 ---
@@ -34,7 +34,7 @@ Now one or more nurses suddenly become unavailable. Their shifts must be reassig
 
 The goal is to find a new schedule that covers every required shift, while staying as close as possible to the original one. In the research literature, this approach is called "minimal-disruption rescheduling."
 
-![Nurse shift schedule before and after minimal-disruption rescheduling](./nurse-rescheduling-optimization-en-mid.webp)
+![Nurse shift schedule before and after minimal-disruption rescheduling](./nurse-rescheduling-optimization-mid.webp)
 
 ## Mathematical formulation
 

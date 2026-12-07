@@ -3,9 +3,9 @@ title: "Conflicting Constraints in CP-SAT: How to Find Them"
 description: "When CP-SAT returns INFEASIBLE, assumption literals let you pinpoint the exact small subset of conflicting constraints in seconds, not hours."
 pubDate: 2026-12-07
 author: "dr-soroudi"
-minimalImage: "./cp-sat-conflicting-constraints-en_mini.webp"
+minimalImage: "./cp-sat-conflicting-constraints_mini.webp"
 minimalImageAlt: "Minimal icon of tangled constraints with one highlighted in red"
-image: "./cp-sat-conflicting-constraints-en.webp"
+image: "./cp-sat-conflicting-constraints.webp"
 imageAlt: "Diagram of several scheduling constraints where two conflict and are highlighted in red"
 tags: ["CP-SAT", "OR-Tools", "Constraint Programming", "Model Debugging", "Scheduling"]
 relatedCourses: ["vrp-python"]
@@ -47,7 +47,7 @@ A fulfillment center has two operators and two working days. Three simple constr
 
 With these three constraints, day one needs two operators, but neither is available. The model becomes infeasible. We hand all three as indicators to the solver. It returns exactly these three as the conflicting subset, not the day-two constraints, since they played no role in the contradiction.
 
-![Schematic of a scheduling model with several constraints, two of which are linked together and shown in red as a conflict](./cp-sat-conflicting-constraints-en-mid.webp)
+![Schematic of a scheduling model with several constraints, two of which are linked together and shown in red as a conflict](./cp-sat-conflicting-constraints-mid.webp)
 
 ## Room for Academic and Research Work
 
@@ -98,4 +98,3 @@ When the solver reports infeasibility, there is no need to guess. Tying each con
 <h3>My model is much bigger than this example. Where should I start?</h3>
 <p>For real models with hundreds of constraints, it helps to group them by source first: labor law, staff requests, client commitments. Then attach one indicator per group rather than per individual constraint. If you want us to implement this for your specific business model, you can reach out through <a href="/consultation/" style="color:#2563EB; font-weight:bold;">consultation</a>.</p>
 
-<!-- Paired with the Persian version: potential/cp-sat-conflicting-constraints/cp-sat-conflicting-constraints.md (same slug minus "-en"). This English file is a courtesy translation, not part of the site's publishing schema. -->

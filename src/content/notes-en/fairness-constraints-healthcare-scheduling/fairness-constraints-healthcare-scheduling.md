@@ -3,9 +3,9 @@ title: "Fairness Constraints in Healthcare Staff Scheduling"
 description: "Covering every shift is not enough: nurse and physician rosters need fairness constraints so night and weekend workload is shared equitably across staff."
 pubDate: 2026-12-06
 author: "dr-soroudi"
-minimalImage: "./fairness-constraints-healthcare-scheduling-en_mini.webp"
+minimalImage: "./fairness-constraints-healthcare-scheduling_mini.webp"
 minimalImageAlt: "Minimal icon of a balanced scale with two equal pans for night shifts"
-image: "./fairness-constraints-healthcare-scheduling-en.webp"
+image: "./fairness-constraints-healthcare-scheduling.webp"
 imageAlt: "A fairness scale for night shifts above, and five nurses with equal workload bars below"
 tags: ["Health Care Optimization", "Nurse Scheduling", "Fairness in Scheduling", "CP-SAT", "OR-Tools", "Workforce Planning"]
 relatedCourses: ["health-opt"]
@@ -49,7 +49,7 @@ $$ \sum_{i \in N} x_{i,t} = R_t \qquad \forall t \in T $$
 
 The objective function can take a few forms. One option directly minimizes $z_{max} - z_{min}$, shrinking the inequality as far as possible. A second option keeps cost or staff reassignment as the primary objective, with fairness held fixed at a bound $\Delta$. The choice between these two depends on hospital management policy.
 
-![Comparing night-shift workload across five nurses, before and after a fairness constraint](./fairness-constraints-healthcare-scheduling-en-mid.webp)
+![Comparing night-shift workload across five nurses, before and after a fairness constraint](./fairness-constraints-healthcare-scheduling-mid.webp)
 
 ## A Numerical Example
 

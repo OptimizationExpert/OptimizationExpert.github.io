@@ -3,9 +3,9 @@ title: "Scheduling Multi-Specialty Physicians: Smart Shifts"
 description: "How can hospitals assign physicians who hold two specialties at once, across departments and shifts, without wasting their flexibility?"
 pubDate: 2026-12-07
 author: "dr-soroudi"
-minimalImage: "./physician-multi-specialty-scheduling-en_mini.webp"
+minimalImage: "./physician-multi-specialty-scheduling_mini.webp"
 minimalImageAlt: "A physician icon linked to two hospital department badges"
-image: "./physician-multi-specialty-scheduling-en.webp"
+image: "./physician-multi-specialty-scheduling.webp"
 imageAlt: "Shift schedule across three hospital departments, with one dual-specialty physician shared between two"
 tags: ["Healthcare Optimization", "Physician Scheduling", "Multi-Skill Allocation", "CP-SAT", "OR-Tools"]
 relatedCourses: ["health-opt"]
@@ -33,7 +33,7 @@ The model's goal is to assign each physician to one department and shift. That a
 
 There is one more detail worth capturing. When a dual-specialty physician covers their second specialty, they are usually somewhat less efficient there than in their primary one. A good model should account for this, not just for raw shift coverage.
 
-![A staffing shortfall in one specialty is covered by the spare capacity of a dual-specialty physician from another](./physician-multi-specialty-scheduling-en-mid.webp)
+![A staffing shortfall in one specialty is covered by the spare capacity of a dual-specialty physician from another](./physician-multi-specialty-scheduling-mid.webp)
 
 ## Mathematical Formulation
 

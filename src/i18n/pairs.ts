@@ -160,6 +160,15 @@ const TRANSLATED_NOTE_SLUGS: string[] = [
   "parcel-locker-location-allocation",
   "health-systems-thesis-topics",
   'liner-shipping-speed-optimization',
+  'optimization-model-types-taxonomy',
+  'nurse-rescheduling-optimization',
+  'physician-multi-specialty-scheduling',
+  'hospital-staffing-uncertain-demand',
+  'fairness-constraints-healthcare-scheduling',
+  'pareto-frontier-generation-python',
+  'augmecon-multi-objective-optimization',
+  'lexicographic-optimization-or-tools',
+  'cp-sat-conflicting-constraints',
 ];
 
 const withSlash = (p: string) => (p.endsWith('/') ? p : `${p}/`);

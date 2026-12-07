@@ -3,9 +3,9 @@ title: "Lexicographic Optimization: Ordering Objectives in OR-Tools"
 description: "A practical guide to lexicographic optimization for prioritized objectives using Google OR-Tools and CP-SAT, with a fleet-dispatch example and Python code."
 pubDate: 2026-12-07
 author: "dr-soroudi"
-minimalImage: "./lexicographic-optimization-or-tools-en_mini.webp"
+minimalImage: "./lexicographic-optimization-or-tools_mini.webp"
 minimalImageAlt: "Minimal icon of a two-step ladder of priority objectives in lexicographic optimization"
-image: "./lexicographic-optimization-or-tools-en.webp"
+image: "./lexicographic-optimization-or-tools.webp"
 imageAlt: "A ladder of priority objectives in lexicographic optimization next to a fleet of delivery vehicles"
 tags: ["Multi-Objective Optimization", "OR-Tools", "CP-SAT", "Lexicographic Optimization"]
 relatedCourses: ["vrp-python"]
@@ -51,7 +51,7 @@ $$ f_j(x) \le z_j^{*} + \delta_j $$
 
 where $\delta_j$ is a very small number close to zero.
 
-![A two-step ladder of priority objectives in lexicographic optimization: each step only opens once the step above stays untouched](./lexicographic-optimization-or-tools-en-mid.webp)
+![A two-step ladder of priority objectives in lexicographic optimization: each step only opens once the step above stays untouched](./lexicographic-optimization-or-tools-mid.webp)
 
 ## A Worked Example
 
