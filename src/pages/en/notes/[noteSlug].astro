@@ -54,7 +54,7 @@ const articleSchema = {
 ---
 
 <LayoutEn
-  title={note.data.title}
+  title={note.data.seoTitle ?? note.data.title}
   description={note.data.description}
   image={imgSrc(displayImage)}
   imageAlt={displayImageAlt}
