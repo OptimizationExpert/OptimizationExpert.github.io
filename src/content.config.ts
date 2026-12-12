@@ -51,6 +51,7 @@ const notesCollection = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/notes' }),
   schema: ({ image }) => z.object({
     ...commonContentFields(image),
+    seoTitle: z.string().optional(),
     pubDate: z.coerce.date(),
     author: z.string().default('Optimization Expert'),
     category: z.string().optional(),
@@ -71,6 +72,7 @@ const notesEnCollection = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/notes-en' }),
   schema: ({ image }) => z.object({
     ...commonContentFields(image),
+    seoTitle: z.string().optional(),
     pubDate: z.coerce.date(),
     author: z.string().default('Alireza Soroudi'),
     minimalImage: imageField(image),

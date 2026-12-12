@@ -1,6 +1,7 @@
 ---
 interface Props {
   title?: string;
+  seoTitle?: string;
   description?: string;
   image?: string;
   article?: boolean;
@@ -49,6 +50,7 @@ const organizationSameAs = [
 
 const {
   title,
+  seoTitle,
   description = defaultDescription,
   image = defaultImage,
   article = false,
@@ -302,7 +304,7 @@ webpage.primaryImageOfPage = { '@type': 'ImageObject', contentUrl: socialImageUR
 const graph = [organization, website, webpage, ...(contentEntity ? [contentEntity] : []), ...(breadcrumbSchema ? [breadcrumbSchema] : [])];
 import { parsePrice } from '../utils/price';
 ---
-<title>{pageTitle}</title>
+<title>{seoTitle ?? pageTitle}</title>
 <meta name="description" content={description} />
 <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'} />
 <link rel="canonical" href={canonicalURL} />

@@ -8,6 +8,7 @@ import { counterpart } from '../i18n/pairs';
 
 interface Props {
   title?: string;
+  seoTitle?: string;
   description?: string;
   image?: string;
   article?: boolean;
@@ -44,6 +45,7 @@ interface Props {
 
 const {
   title,
+  seoTitle,
   description,
   image,
   article = false,
@@ -86,6 +88,7 @@ const enHref = langPair ? new URL(langPair.path, siteOrigin).href : undefined;
 
     <SEO
       title={resolvedTitle}
+      seoTitle={seoTitle}
       description={description}
       image={resolvedImage}
       article={article}
