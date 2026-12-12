@@ -38,7 +38,9 @@ const enRaw = import.meta.glob('../content/notes-en/**/*.{md,mdx}', {
 function slugOf(file: string): string {
   const parts = file.split('/');
   const name = (parts.pop() ?? '').replace(/\.(?:md|mdx)$/i, '');
-  return name === 'index' ? (parts.pop() ?? '') : name;
+  // Astro lowercases entry ids when building routes, so compare lowercase too
+  // (a file named CP-debug.md is served at /notes/cp-debug/).
+  return (name === 'index' ? (parts.pop() ?? '') : name).toLowerCase();
 }
 
 function publishedSlugs(files: Record<string, string>): Set<string> {

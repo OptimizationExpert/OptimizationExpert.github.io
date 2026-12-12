@@ -23,11 +23,11 @@ function load(base) {
   const warnings = [];
   for (const file of walk(base)) {
     const name = basename(file).replace(/\.(md|mdx)$/i, '');
-    const slug = name === 'index' ? basename(dirname(file)) : name;
+    const slug = (name === 'index' ? basename(dirname(file)) : name).toLowerCase();
     const raw = readFileSync(file, 'utf8');
     const fm = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
     const draft = /^draft:\s*true\s*$/m.test(fm);
-    if (name !== 'index' && basename(dirname(file)) !== slug) {
+    if (name !== 'index' && basename(dirname(file)).toLowerCase() !== slug) {
       warnings.push(`folder name differs from file name: ${file}`);
     }
     if (!bySlug.has(slug)) bySlug.set(slug, []);
