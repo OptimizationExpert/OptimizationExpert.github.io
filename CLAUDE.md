@@ -20,3 +20,9 @@ Consult these guides before working on related tasks:
 - [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
 - [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
 - [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+
+## Persian / English note pairing (language switch)
+
+- Every English note in `src/content/notes-en/` must have a Persian note in `src/content/notes/` with the **exact same file name** (slug), e.g. `notes/foo/foo.md` and `notes-en/foo/foo.md`. Never add an `-en` suffix or rename the slug.
+- No manual list to maintain: `src/i18n/pairs.ts` pairs notes automatically from the content folders (language switch + hreflang).
+- `npm run pairs:check` (also runs in `prebuild`) fails the build on duplicate slugs or an English note with no matching Persian note.
