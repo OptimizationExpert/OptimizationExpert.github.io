@@ -24,7 +24,7 @@ Manually generating a handful of scattered solutions is not enough. If only a fe
 
 Suppose there are two objective functions, $Z_1$ and $Z_2$, both to be minimized. A solution is Pareto-optimal if no other solution can improve both objectives at once. Such a solution is also called non-dominated.
 
-The set of all these solutions is the Pareto frontier. This article's goal isn't proving that definition — it's building a Python routine that finds this entire set. The core method is an epsilon-constraint sweep. One objective becomes the objective function, and the other becomes a constraint with a variable cap. The theory behind this method is covered in [this note on the epsilon-constraint technique](/notes/epsilon-constraint-bi-objective/). The focus here is its practical implementation in Python.
+The set of all these solutions is the Pareto frontier. This article's goal isn't proving that definition — it's building a Python routine that finds this entire set. The core method is an epsilon-constraint sweep. One objective becomes the objective function, and the other becomes a constraint with a variable cap. The theory behind this method is covered in [this note on the epsilon-constraint technique](/en/notes/epsilon-constraint-bi-objective/). The focus here is its practical implementation in Python.
 
 ## Mathematical Formulation
 

@@ -69,7 +69,7 @@ Without the fairness constraint, the gap between the highest and lowest workload
 
 This problem carries considerable research potential. One active direction compares fairness metrics against each other. Range-bounding, the Jain fairness index, and the Rawlsian max-min criterion each behave quite differently. Another direction traces the trade-off frontier between total cost and the degree of inequality. That lets a hospital manager pick their own preferred point on that curve.
 
-Dynamic fairness over rolling horizons is also an appealing area. It requires keeping memory of each nurse's past workload, not just the current horizon. Combining fairness constraints with individual nurse preferences, and extending the model to multi-department or multi-hospital scheduling, are both active research threads. Pairing this idea with [hospital-wide staff scheduling at scale via LNS](/notes/hospital-staff-scheduling-lns/) could turn into an applied paper of its own.
+Dynamic fairness over rolling horizons is also an appealing area. It requires keeping memory of each nurse's past workload, not just the current horizon. Combining fairness constraints with individual nurse preferences, and extending the model to multi-department or multi-hospital scheduling, are both active research threads. Pairing this idea with [hospital-wide staff scheduling at scale via LNS](/en/notes/hospital-staff-scheduling-lns/) could turn into an applied paper of its own.
 
 ## Python Implementation
 

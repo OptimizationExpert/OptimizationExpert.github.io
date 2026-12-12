@@ -23,7 +23,7 @@ These physicians create a valuable opportunity for a hospital. They can work acr
 
 A hospital with many multi-specialty physicians holds a flexible workforce in reserve. If that workforce is not scheduled well, part of its value is lost. A group like Kaiser Permanente, a large multi-specialty physician organization in the US, faces exactly this challenge. Hundreds of physicians, each with a different mix of specialties, must be assigned across dozens of departments and clinics every week.
 
-When one department falls temporarily short of staff, a dual-specialty physician can fill that gap. Finding this match automatically is exactly what an optimization model should do. Solving it by hand becomes nearly impossible once more than a few physicians are involved. The note on [on-call physician scheduling](/notes/physician-on-call-scheduling/) looks at a related angle of the same challenge: rest constraints.
+When one department falls temporarily short of staff, a dual-specialty physician can fill that gap. Finding this match automatically is exactly what an optimization model should do. Solving it by hand becomes nearly impossible once more than a few physicians are involved. The note on [on-call physician scheduling](/en/notes/physician-on-call-scheduling/) looks at a related angle of the same challenge: rest constraints.
 
 ## Problem Framework
 
@@ -109,7 +109,7 @@ for p in physicians:
 # (qualified[p, k] is set in advance from each physician's credentials)
 ```
 
-The one-assignment-per-shift constraint, the coverage constraint with its shortfall variable, and the objective are defined the same way. For complementary techniques on large-scale health-workforce scheduling, [this note](/notes/hospital-staff-scheduling-lns/) is also useful.
+The one-assignment-per-shift constraint, the coverage constraint with its shortfall variable, and the objective are defined the same way. For complementary techniques on large-scale health-workforce scheduling, [this note](/en/notes/hospital-staff-scheduling-lns/) is also useful.
 
 The course [Healthcare Optimization and Decision-Making with Python](/courses/health-opt/) covers this kind of assignment model alongside hands-on projects.
 

@@ -22,7 +22,7 @@ Once the number of objectives passes two, a plain epsilon sweep turns into a mul
 
 ## Framing the Problem
 
-Suppose there are $p$ objective functions: $z_1, z_2, \dots, z_p$. One of them, say $z_1$, is maximized. Every other objective becomes a capped constraint with a variable bound $\varepsilon_k$. This is the core idea behind the [epsilon-constraint technique](/notes/epsilon-constraint-bi-objective/).
+Suppose there are $p$ objective functions: $z_1, z_2, \dots, z_p$. One of them, say $z_1$, is maximized. Every other objective becomes a capped constraint with a variable bound $\varepsilon_k$. This is the core idea behind the [epsilon-constraint technique](/en/notes/epsilon-constraint-bi-objective/).
 
 The plain version of this method has two weaknesses. First, some solutions only satisfy a constraint as a tight equality. But they aren't truly the best possible solution at that point; these are called weakly efficient solutions. Second, many of the tried $\varepsilon$ combinations reproduce the exact same solution as before. Those repeats are pure waste.
 

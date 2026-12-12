@@ -17,7 +17,7 @@ The CP-SAT solver hands back a single word instead of a solution: `INFEASIBLE`. 
 
 Fortunately, Google's [CP-SAT](https://developers.google.com/optimization/cp) ships a precise built-in tool for exactly this: assumption literals. This note shows how a few extra lines of code pinpoint the exact small subset of constraints that cannot be satisfied together. No guessing, no removing constraints one by one.
 
-This technique is fundamentally different from the structural bug we debugged in [the MODEL_INVALID note](/notes/cp-debug/). There, the model was syntactically broken and never even got built. Here, the model builds fine and the solver accepts it, but its constraints logically contradict each other.
+This technique is fundamentally different from the structural bug we debugged in [the MODEL_INVALID note](/en/notes/cp-debug/). There, the model was syntactically broken and never even got built. Here, the model builds fine and the solver accepts it, but its constraints logically contradict each other.
 
 ## Why This Matters
 

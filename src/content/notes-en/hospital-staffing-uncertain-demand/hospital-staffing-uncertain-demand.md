@@ -66,7 +66,7 @@ The result is telling. The solver picks 5 nurses as the optimal first-stage answ
 
 This problem offers rich research ground. One direction replaces the expected-value objective with risk-averse measures such as CVaR. That version controls not just average cost, but the tail of the worst scenarios too. Another direction is robust optimization, useful when even the scenario probabilities are not reliably known.
 
-Extending the model to a rolling, multi-stage horizon is a further path. Combining it with fairness constraints across nurses, and generating scenarios from real hospital admission data via bootstrapping, are both active research threads. Pairing this model with [hospital-wide staff scheduling at scale via LNS](/notes/hospital-staff-scheduling-lns/) could make a paper of its own. That pairing matters most when both scale and demand uncertainty are large.
+Extending the model to a rolling, multi-stage horizon is a further path. Combining it with fairness constraints across nurses, and generating scenarios from real hospital admission data via bootstrapping, are both active research threads. Pairing this model with [hospital-wide staff scheduling at scale via LNS](/en/notes/hospital-staff-scheduling-lns/) could make a paper of its own. That pairing matters most when both scale and demand uncertainty are large.
 
 ## Python Implementation
 

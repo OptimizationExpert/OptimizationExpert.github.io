@@ -29,7 +29,7 @@ This pattern is not limited to transportation. In nurse scheduling, every critic
 
 The core idea resembles climbing a ladder one rung at a time. First, only the top objective is solved, and its optimal value becomes a new constraint. Then the second objective is solved, but now with one extra constraint: the first objective must keep that same optimal value. This process repeats all the way to the last objective.
 
-You can think of this as a stricter cousin of the [epsilon-constraint method](/notes/epsilon-constraint-bi-objective/). The key difference is that in epsilon-constraint, you choose the cap on each secondary objective yourself. In the lexicographic approach, that cap is set exactly equal to the previous stage's optimal value. Nothing more, nothing less.
+You can think of this as a stricter cousin of the [epsilon-constraint method](/en/notes/epsilon-constraint-bi-objective/). The key difference is that in epsilon-constraint, you choose the cap on each secondary objective yourself. In the lexicographic approach, that cap is set exactly equal to the previous stage's optimal value. Nothing more, nothing less.
 
 The order of objectives matters enormously. Swapping two priorities can change the final solution completely. That ordering should come from the real business logic, not from an analyst's personal guess.
 
