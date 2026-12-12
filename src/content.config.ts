@@ -71,6 +71,7 @@ const notesEnCollection = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/notes-en' }),
   schema: ({ image }) => z.object({
     ...commonContentFields(image),
+    seoTitle: z.string().optional(),
     pubDate: z.coerce.date(),
     author: z.string().default('Alireza Soroudi'),
     minimalImage: imageField(image),
