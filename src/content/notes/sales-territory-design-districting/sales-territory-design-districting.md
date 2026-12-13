@@ -80,7 +80,7 @@ $$
 
 $$
 
-(1-\alpha)\frac{W}{p} \le \sum_{i \in I} w_i x_{ij} \le (1+\alpha)\frac{W}{p} \qquad \forall j \in J
+(1-\alpha)\frac{W}{p}\, y_j \le \sum_{i \in I} w_i x_{ij} \le (1+\alpha)\frac{W}{p}\, y_j \qquad \forall j \in J
 
 $$
 

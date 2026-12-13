@@ -182,8 +182,8 @@ $$
 $$
 \begin{aligned}
 &
-L=2y_{SA}+3y_{AT}+7y_{ST}+\lambda_S(1-y_{SA}-y_{ST})+\lambda_A(y_{SA}-y_{AT})\\
-&+\,\lambda_T(y_{AT}+y_{ST}-1)-\mu_{SA}y_{SA}-\mu_{AT}y_{AT}-\mu_{ST}y_{ST}
+L=2y_{SA}+3y_{AT}+7y_{ST}+\lambda_S(y_{SA}+y_{ST}-1)+\lambda_A(y_{AT}-y_{SA})\\
+&+\,\lambda_T(1-y_{AT}-y_{ST})-\mu_{SA}y_{SA}-\mu_{AT}y_{AT}-\mu_{ST}y_{ST}
 
 \end{aligned}
 $$

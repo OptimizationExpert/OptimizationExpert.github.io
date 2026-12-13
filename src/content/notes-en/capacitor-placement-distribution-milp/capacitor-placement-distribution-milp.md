@@ -45,7 +45,7 @@ $$
 The voltage drop between each bus and its upstream bus is approximated linearly.
 
 $$
-V_j = V_i - \frac{r_{ij}\,P_i + x_{ij}\,Q_i}{V_0}
+V_j = V_i - \frac{r_{ij}\,P_j + x_{ij}\,Q_j}{V_0}
 $$
 
 $$
