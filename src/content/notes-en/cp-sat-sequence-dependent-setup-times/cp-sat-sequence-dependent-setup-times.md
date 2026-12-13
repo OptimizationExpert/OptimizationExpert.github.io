@@ -23,7 +23,7 @@ What sets this problem apart from plain scheduling is that cost depends on order
 
 ## Problem Framework
 
-Suppose n jobs must run on one machine. Each job i has a fixed processing time $p_i$. Between any two consecutive jobs i and j, there is a setup cost $s_{ij}$. This cost is usually asymmetric, meaning $s_{ij}$ does not equal $s_{ji}$.
+Suppose $n$ jobs must run on one machine. Each job $i$ has a fixed processing time $p_i$. Between any two consecutive jobs $i$ and $j$, there is a setup cost $s_{ij}$. This cost is usually asymmetric, meaning $s_{ij}$ does not equal $s_{ji}$.
 
 The goal is to find the job order that minimizes total setup time. Total processing time is fixed regardless of order. So minimizing makespan is exactly equivalent to minimizing the sum of setup costs along the chosen sequence.
 
@@ -31,17 +31,26 @@ Here is the interesting part: this has exactly the structure of the asymmetric t
 
 ## Mathematical Formulation
 
-By adding one virtual node called start (0), we turn the problem into a Hamiltonian circuit. The decision variable $x_{ij}$ equals one if job j runs immediately after job i.
+By adding one virtual node called start ($0$), we turn the problem into a Hamiltonian circuit. The decision variable $x_{ij}$ equals one if job $j$ runs immediately after job $i$.
 
-$$ \min \sum_{i=0}^{n} \sum_{j=0,\, j\neq i}^{n} s_{ij}\, x_{ij} $$
+$$
+\min \sum_{i=0}^{n} \sum_{j=0,\, j\neq i}^{n} s_{ij}\, x_{ij}
+$$
 
 Subject to:
 
-$$ \sum_{j \neq i} x_{ij} = 1 \quad \forall i \qquad \sum_{i \neq j} x_{ij} = 1 \quad \forall j $$
+$$
+\begin{aligned}
+\sum_{j \neq i} x_{ij} &= 1 \quad \forall i,\\
+\sum_{i \neq j} x_{ij} &= 1 \quad \forall j
+\end{aligned}
+$$
 
 These two constraints guarantee every node has exactly one successor and one predecessor. But they are not enough on their own. The solution could split into several disconnected subtours instead of one single path. To rule that out, a subtour elimination constraint is needed:
 
-$$ u_i - u_j + n\, x_{ij} \le n-1 \qquad \forall i,j \in \{1,\dots,n\},\ i \neq j $$
+$$
+u_i - u_j + n\, x_{ij} \le n-1 \qquad \forall i,j \in \{1,\dots,n\},\ i \neq j
+$$
 
 Here $u_i$ is an auxiliary rank variable. This is the classic MTZ formulation, usually written with a Big-M. CP-SAT's real strength is that it needs none of this algebra at all. The global `add_circuit` constraint, with no Big-M anywhere, guarantees the output is a single circuit with no subtours on its own.
 
@@ -49,7 +58,12 @@ Here $u_i$ is an auxiliary rank variable. This is the classic MTZ formulation, u
 
 Consider three jobs A, B and C with processing times 4, 3 and 5. The setup cost matrix is asymmetric, given below:
 
-$$ s_{AB}=3,\quad s_{AC}=6,\quad s_{BA}=4,\quad s_{BC}=2,\quad s_{CA}=5,\quad s_{CB}=3 $$
+$$
+\begin{aligned}
+s_{AB}&=3, & s_{AC}&=6, & s_{BA}&=4,\\
+s_{BC}&=2, & s_{CA}&=5, & s_{CB}&=3
+\end{aligned}
+$$
 
 With only three jobs, all six possible sequences can be checked by hand. For A→B→C, the total setup equals $s_{AB}+s_{BC}=3+2=5$. For A→C→B it equals $s_{AC}+s_{CB}=6+3=9$.
 

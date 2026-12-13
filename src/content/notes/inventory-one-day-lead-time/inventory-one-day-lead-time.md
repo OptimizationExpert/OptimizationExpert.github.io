@@ -22,13 +22,24 @@ relatedNotes: ["gams-to-python-production-inventory", "multi-item-inventory-budg
 
 $q_t$ تعداد واحد سفارش‌داده‌شده در روز $t$ و $y_t$ متغیر صفر و یکِ ثبت سفارش است. $I_t$ هم موجودی پایان روز $t$ است. در افق پنج‌روزه، فقط در روزهای ۱ تا ۴ می‌توان سفارشی ثبت کرد که به‌موقع برسد.
 
+تابع هدف، مجموع هزینهٔ ثابت سفارش، هزینهٔ خرید و هزینهٔ نگهداری است:
+
 $$
 \begin{aligned}
-\min\; &\sum_{t=1}^{4}(10y_t+2q_t)+0.5\sum_{t=1}^{5}I_t\\
-\text{s.t.}\quad & I_1=8-d_1,\\
-&I_t=I_{t-1}+q_{t-1}-d_t && t=2,\ldots,5,\\
-&q_t\le M_t y_t && t=1,\ldots,4,\\
-&I_5=0,\qquad q_t,I_t\in\mathbb{Z}_{\ge0},\qquad y_t\in\{0,1\}.
+\min\;& \sum_{t=1}^{4}\left(10\,y_t+2\,q_t\right)\\
+&+\,0.5\sum_{t=1}^{5} I_t
+\end{aligned}
+$$
+
+قیدها:
+
+$$
+\begin{aligned}
+& I_1 = 8-d_1\\
+& I_t = I_{t-1}+q_{t-1}-d_t,\ \ t=2,\ldots,5\\
+& q_t \le M_t\,y_t,\ \ t=1,\ldots,4\\
+& I_5 = 0\\
+& q_t,\,I_t \in \mathbb{Z}_{\ge 0},\ \ y_t \in \{0,1\}
 \end{aligned}
 $$
 

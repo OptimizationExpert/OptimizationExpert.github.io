@@ -382,6 +382,7 @@ pre::before {
 }
 .katex-display {
   display: block !important;
+  direction: ltr !important; /* inside RTL pages, wide formulas must start at their left edge when scrolled */
   text-align: center !important;
   margin: 1rem auto !important;
   padding: 0.25rem 0 !important;
