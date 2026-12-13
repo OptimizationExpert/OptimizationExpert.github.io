@@ -20,11 +20,18 @@ Large hospitals face workforce scheduling at real scale every single day. Large 
 
 The base model is the familiar nurse scheduling problem. The binary variable $x_{n,d,s}$ equals one if nurse $n$ works shift $s$ on day $d$. The objective minimizes total coverage shortfall plus nurse dissatisfaction.
 
-$$ \min \sum_{d,s} \text{Shortfall}_{d,s} + \lambda \sum_{n} \text{Unfairness}_n $$
+$$
+\min \sum_{d,s} \text{Shortfall}_{d,s} + \lambda \sum_{n} \text{Unfairness}_n
+
+$$
 
 Coverage constraints, legally required rest periods, and caps on consecutive shifts all stay exactly as they were in the small-ward model. The real difference is scale: now $n$ ranges over hundreds of nurses, and $d$ ranges over thirty or thirty-one days. The LNS idea is simple: build an initial solution for the entire hospital, even a weak one. Then free up only a small slice — say, one specific ward over a window of a few days.
 
-$$ x_{n,d,s} = x^{k}_{n,d,s} \quad \forall (n,d,s) \notin D $$
+$$
+
+x_{n,d,s} = x^{k}_{n,d,s} \quad \forall (n,d,s) \notin D
+
+$$
 
 Every other variable stays fixed at its value in the current solution $x^{k}$. The exact solver only re-solves over the freed-up subset $D$. If the new solution is better, it replaces the current one; otherwise, a different subset is chosen next. This cycle repeats, over and over, across different parts of the hospital. For a fuller introduction to this technique, see [Large Neighborhood Search](/en/notes/large-neighborhood-search-guide/).
 

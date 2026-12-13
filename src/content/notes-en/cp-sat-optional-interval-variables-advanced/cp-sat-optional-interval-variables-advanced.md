@@ -23,27 +23,42 @@ If we write a separate schedule for each machine, the assignment decision gets l
 
 ## Framing the problem
 
-Suppose we have n tasks, and each task i can run on any machine in a set M_i. The processing time of task i on machine m is p_{im}, and this time differs across machines. On top of that, task i can be fully outsourced at a cost of c_i.
+Suppose we have $n$ tasks, and each task $i$ can run on any machine in a set $M_i$. The processing time of task $i$ on machine $m$ is $p_{im}$, and this time differs across machines. On top of that, task $i$ can be fully outsourced at a cost of $c_i$.
 
 For every pair (i, m), we define one optional interval. This interval is only present in the schedule if task i actually runs on machine m. Exactly one of these intervals, or the outsourcing option, must be active. On each machine, the intervals that are present must never overlap.
 
 ## Mathematical formulation
 
-Binary variable y_{im} equals one if task i runs on machine m. Variable y_{i0} represents outsourcing task i instead. Exactly one of these variables must equal one:
+Binary variable $y_{im}$ equals one if task $i$ runs on machine $m$. Variable $y_{i0}$ represents outsourcing task $i$ instead. Exactly one of these variables must equal one:
 
-$$ \sum_{m \in M_i} y_{im} + y_{i0} = 1 \qquad \forall i $$
+$$
+\sum_{m \in M_i} y_{im} + y_{i0} = 1 \qquad \forall i
+
+$$
 
 Each task's completion time follows from its start time and processing time:
 
-$$ C_i \ge S_i + \sum_{m \in M_i} p_{im}\, y_{im} \qquad \forall i $$
+$$
 
-Avoiding overlap on a shared machine needs a pairwise ordering constraint. Binary variable z_{ij} marks which task runs first:
+C_i \ge S_i + \sum_{m \in M_i} p_{im}\, y_{im} \qquad \forall i
 
-$$ S_j \ge C_i - M\big(1 - z_{ij}\big) - M\big(2 - y_{im} - y_{jm}\big) $$
+$$
+
+Avoiding overlap on a shared machine needs a pairwise ordering constraint. Binary variable $z_{ij}$ marks which task runs first:
+
+$$
+
+S_j \ge C_i - M\big(1 - z_{ij}\big) - M\big(2 - y_{im} - y_{jm}\big)
+
+$$
 
 In CP-SAT, none of this Big-M bookkeeping needs to be written by hand. The built-in NoOverlap constraint handles this logic directly, with no large constant M at all. The objective is usually a blend of makespan and total outsourcing cost:
 
-$$ \min\; C_{\max} + \sum_i c_i\, y_{i0} $$
+$$
+
+\min\; C_{\max} + \sum_i c_i\, y_{i0}
+
+$$
 
 ## A numeric example
 

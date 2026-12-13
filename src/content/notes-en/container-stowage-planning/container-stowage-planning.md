@@ -30,23 +30,44 @@ To simplify, we model a ship as a set of stacks, each with several tiers. Each c
 
 The main decision variable is:
 
-$$x_{c,s,k} \in \{0,1\} \quad \text{equal to one if container } c \text{ is placed in stack } s \text{ at tier } k$$
+$$
+\begin{aligned}
+&x_{c,s,k} \in \{0,1\}\\
+&\text{equal to one if container } c \text{ is placed in stack } s \text{ at tier } k
+\end{aligned}
+$$
 
 Each container must have exactly one slot:
 
-$$\sum_{s} \sum_{k} x_{c,s,k} = 1 \quad \forall c$$
+$$
+
+\sum_{s} \sum_{k} x_{c,s,k} = 1 \quad \forall c
+
+$$
 
 Each slot holds at most one container:
 
-$$\sum_{c} x_{c,s,k} \le 1 \quad \forall s, k$$
+$$
+
+\sum_{c} x_{c,s,k} \le 1 \quad \forall s, k
+
+$$
 
 The weight constraint pushes heavier containers to lower tiers:
 
-$$\sum_{c} w_c \, x_{c,s,k} \ge \sum_{c} w_c \, x_{c,s,k+1} \quad \forall s, k$$
+$$
+
+\sum_{c} w_c \, x_{c,s,k} \ge \sum_{c} w_c \, x_{c,s,k+1} \quad \forall s, k
+
+$$
 
 The objective minimizes total overstowage. If container $c$ is in a lower tier than container $c'$ and has an earlier destination, one unit of overstowage is counted:
 
-$$\min \sum_{s} \sum_{k < k'} \sum_{c, c'} x_{c,s,k}\, x_{c',s,k'}\, \mathbb{1}[d_c < d_{c'}]$$
+$$
+
+\min \sum_{s} \sum_{k < k'} \sum_{c, c'} x_{c,s,k}\, x_{c',s,k'}\, \mathbb{1}[d_c < d_{c'}]
+
+$$
 
 This is a nonlinear integer program. In practice it is linearized with auxiliary variables, as in [linearizing binary products](/en/notes/linearizing-binary-products/), or solved directly with a constraint programming solver such as CP-SAT.
 

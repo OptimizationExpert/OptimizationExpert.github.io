@@ -16,11 +16,22 @@ Unit Commitment is the problem of deciding, period by period, which generating u
 
 In the classic formulation, each unit $n$ in period $t$ has an output $x_{n,t}$ and a binary on/off state $u_{n,t}$:
 
-$$\min \sum_{n \in N} \sum_{t \in T} \left( a_n x_{n,t} + b_n u_{n,t} \right)$$
+$$
+\min \sum_{n \in N} \sum_{t \in T} \left( a_n x_{n,t} + b_n u_{n,t} \right)
 
-$$\sum_{n \in N} x_{n,t} = d_t \qquad \forall t \in T$$
+$$
 
-$$p_n^{min} \, u_{n,t} \le x_{n,t} \le p_n^{max} \, u_{n,t} \qquad \forall n \in N, \; \forall t \in T$$
+$$
+
+\sum_{n \in N} x_{n,t} = d_t \qquad \forall t \in T
+
+$$
+
+$$
+
+p_n^{min} \, u_{n,t} \le x_{n,t} \le p_n^{max} \, u_{n,t} \qquad \forall n \in N, \; \forall t \in T
+
+$$
 
 Here $a_n$ is the variable (per-unit output) cost, $b_n$ is the fixed cost of keeping unit $n$ on, and $d_t$ is demand in period $t$. Minimum up/down time, ramp rates, and maintenance periods are active areas of research built on top of this core formulation.
 

@@ -46,6 +46,7 @@ relatedNotes: ["mathematical-modeling-art", "google-colab", "pyomo-solvers"]
 
 $$
 y = \sum_{s\in\Omega_J} \pi_s \times f (Z_s), \qquad \sum_{s\in\Omega_J}\pi_s = 1
+
 $$
 
 **رویکرد فازی.** وقتی داده‌های آماری کافی برای ساختن یک PDF در دست نیست ولی کارشناسان می‌توانند رفتار یک پارامتر را با
@@ -56,13 +57,17 @@ $$
 عضویتشان از $\alpha$ بیشتر یا مساوی باشد:
 
 $$
+
 A^{\alpha} = \{x\in U \mid \mu_A (x) \ge \alpha\}, \qquad A^{\alpha} = (\underline{A}^{\alpha}, \bar{A}^{\alpha})
+
 $$
 
 با محاسبه α-cut هر پارامتر ورودی، $X^{\alpha}$، کران‌های خروجی به‌صورت زیر به دست می‌آید:
 
 $$
+
 y^{\alpha} = \left (\min_{X^\alpha} f (X^\alpha),\ \max_{X^\alpha} f (X^\alpha)\right)
+
 $$
 
 **رویکرد ترکیبی فازی-احتمالاتی.** در بسیاری از مسائل واقعی، برخی پارامترها آماری و برخی دیگر فازی هستند. این رویکرد دو
@@ -72,7 +77,10 @@ $$
 *فرمول‌بندی ریاضی — ترکیب سناریو با α-cut:*
 
 $$
-\underline{y}^{\alpha} = \min \sum_{s\in\Omega_s}\pi_s\times f (Z_s, X^\alpha), \qquad \bar{y}^{\alpha} = \max \sum_{s\in\Omega_s}\pi_s\times f (Z_s, X^\alpha)
+\begin{aligned}
+&\underline{y}^{\alpha} = \min \sum_{s\in\Omega_s}\pi_s\times f (Z_s, X^\alpha),\\
+&\bar{y}^{\alpha} = \max \sum_{s\in\Omega_s}\pi_s\times f (Z_s, X^\alpha)
+\end{aligned}
 $$
 
 **نظریه تصمیم‌گیری شکاف اطلاعاتی (IGDT).** گاهی حتی داده کافی برای ساختن یک تابع عضویت فازی هم وجود ندارد؛ تنها یک
@@ -84,19 +92,26 @@ $$
 می‌شود:
 
 $$
+
 U (\alpha,\tilde{x}) = \left\{x : \left|\frac{x-\tilde{x}}{\tilde{x}}\right| \le \alpha\right\}
+
 $$
 
 مقاومت تصمیم $\bar{d}$ نسبت به الزام $\zeta$، بیشینه مقدار $\alpha$ است که در آن قید هدف هنوز نقض نمی‌شود:
 
 $$
+
 \hat{\alpha} (\bar{d},\zeta) = \max\ \alpha \quad \text{s.t. Constraints}
+
 $$
 
 و مسئله نهایی تصمیم‌گیری به‌صورت زیر است:
 
 $$
-\max_{\bar{d}} \hat{\alpha} (\bar{d},\zeta) \quad \text{s.t.}\quad \forall x\in U (\alpha,\tilde{x}):\ f (x,\bar{d})\le\zeta,\ H (x,\bar{d})=0,\ G (x,\bar{d})\ge 0
+\begin{aligned}
+\max_{\bar{d}} \hat{\alpha} (\bar{d},\zeta)\\
+&\text{s.t.}\quad \forall x\in U (\alpha,\tilde{x}):\ f (x,\bar{d})\le\zeta,\ H (x,\bar{d})=0,\ G (x,\bar{d})\ge 0
+\end{aligned}
 $$
 
 **بهینه‌سازی مقاوم (Robust Optimization).** عدم‌قطعیت با یک «مجموعه عدم‌قطعیت» تعریف می‌شود و راه‌حل باید برای بدترین
@@ -104,7 +119,9 @@ $$
 تبدیل می‌شود:
 
 $$
+
 \begin{aligned} \max_{y,\xi_i,\beta} \quad & z \\ \text{s.t.} \quad & z \le f (x,z) \\ & f (x,y) = A (y)\bar{x} + g (y) - \Gamma\beta - \sum_i \xi_i \\ & \beta + \xi_i \ge A (y_i)\hat{x}_i \\ & \sum_i w_i \le \Gamma \end{aligned}
+
 $$
 
 ![انواع روش های مدلسازی عدم قطعیت](./uncertainty-category.webp)

@@ -30,6 +30,7 @@ The first category is technical parameters, which split into two subgroups: topo
 
 $$
 y = \sum_{s\in\Omega_J} \pi_s \times f (Z_s), \qquad \sum_{s\in\Omega_J}\pi_s = 1
+
 $$
 
 **Fuzzy approach.** When there isn't enough statistical data to build a PDF, but experts can describe a parameter's behavior with a fuzzy membership function, this approach comes into play. With the "α-cut" method, you can compute the upper and lower bound of the model's output for each confidence level, and finally, through defuzzification, arrive at a single deterministic number for decision-making.
@@ -37,13 +38,17 @@ $$
 *Mathematical formulation:* for a fuzzy set $\tilde{A}$ in $U$, the crisp set $A^{\alpha}$ contains every element of $U$ whose membership degree is greater than or equal to $\alpha$:
 
 $$
+
 A^{\alpha} = \{x\in U \mid \mu_A (x) \ge \alpha\}, \qquad A^{\alpha} = (\underline{A}^{\alpha}, \bar{A}^{\alpha})
+
 $$
 
 By computing the α-cut of each input parameter, $X^{\alpha}$, the output bounds are obtained as follows:
 
 $$
+
 y^{\alpha} = \left (\min_{X^\alpha} f (X^\alpha),\ \max_{X^\alpha} f (X^\alpha)\right)
+
 $$
 
 **Combined fuzzy-probabilistic approach.** In many real problems, some parameters are statistical and others are fuzzy. This approach combines the two previous methods — for example, Monte Carlo with α-cut analysis, or a scenario-based model with fuzzy parameters — so that both types of uncertainty are accounted for at once.
@@ -51,7 +56,10 @@ $$
 *Mathematical formulation — combining scenarios with α-cut:*
 
 $$
-\underline{y}^{\alpha} = \min \sum_{s\in\Omega_s}\pi_s\times f (Z_s, X^\alpha), \qquad \bar{y}^{\alpha} = \max \sum_{s\in\Omega_s}\pi_s\times f (Z_s, X^\alpha)
+\begin{aligned}
+&\underline{y}^{\alpha} = \min \sum_{s\in\Omega_s}\pi_s\times f (Z_s, X^\alpha),\\
+&\bar{y}^{\alpha} = \max \sum_{s\in\Omega_s}\pi_s\times f (Z_s, X^\alpha)
+\end{aligned}
 $$
 
 **Information Gap Decision Theory (IGDT).** Sometimes there isn't even enough data to build a fuzzy membership function; all you have is a single point forecast of the parameter, with no information about its likely error. In this situation, instead of purely optimizing the objective function, IGDT looks for the decision with the greatest "robustness" against deviation of the forecast from reality — meaning the largest allowable error that still doesn't violate a critical constraint.
@@ -59,25 +67,34 @@ $$
 *Mathematical formulation:* the uncertainty set of parameter $x$ around the forecast value $\tilde{x}$ with uncertainty level $\alpha$ is defined as:
 
 $$
+
 U (\alpha,\tilde{x}) = \left\{x : \left|\frac{x-\tilde{x}}{\tilde{x}}\right| \le \alpha\right\}
+
 $$
 
 The robustness of decision $\bar{d}$ with respect to requirement $\zeta$ is the maximum value of $\alpha$ at which the target constraint still isn't violated:
 
 $$
+
 \hat{\alpha} (\bar{d},\zeta) = \max\ \alpha \quad \text{s.t. Constraints}
+
 $$
 
 and the final decision problem is:
 
 $$
-\max_{\bar{d}} \hat{\alpha} (\bar{d},\zeta) \quad \text{s.t.}\quad \forall x\in U (\alpha,\tilde{x}):\ f (x,\bar{d})\le\zeta,\ H (x,\bar{d})=0,\ G (x,\bar{d})\ge 0
+\begin{aligned}
+\max_{\bar{d}} \hat{\alpha} (\bar{d},\zeta)\\
+&\text{s.t.}\quad \forall x\in U (\alpha,\tilde{x}):\ f (x,\bar{d})\le\zeta,\ H (x,\bar{d})=0,\ G (x,\bar{d})\ge 0
+\end{aligned}
 $$
 
 **Robust Optimization.** Uncertainty is defined with an "uncertainty set," and the solution must remain optimal/feasible for the worst case within that set. By taking the dual of the worst-case subproblem, the final form reduces to a linear, solvable problem:
 
 $$
+
 \begin{aligned} \max_{y,\xi_i,\beta} \quad & z \\ \text{s.t.} \quad & z \le f (x,z) \\ & f (x,y) = A (y)\bar{x} + g (y) - \Gamma\beta - \sum_i \xi_i \\ & \beta + \xi_i \ge A (y_i)\hat{x}_i \\ & \sum_i w_i \le \Gamma \end{aligned}
+
 $$
 
 ![Types of uncertainty modeling methods](./uncertainty-category.webp)

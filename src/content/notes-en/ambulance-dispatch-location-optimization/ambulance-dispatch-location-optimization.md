@@ -20,13 +20,28 @@ The first solution that comes to mind is this: arrange stations so that every po
 
 To fix this, researchers developed probabilistic coverage models. The Maximal Covering Location Problem (MCLP) covers the largest possible population with a limited number of stations. This model doesn't necessarily aim for complete coverage of every area:
 
-$$ \max \sum_{i \in I} d_i z_i $$
+$$
+\max \sum_{i \in I} d_i z_i
 
-$$ \text{s.t.} \quad \sum_{j \in N_i} x_j \geq z_i \quad \forall i \in I $$
+$$
 
-$$ \sum_{j \in J} x_j \leq p $$
+$$
 
-$$ x_j, z_i \in \{0,1\} $$
+\text{s.t.} \quad \sum_{j \in N_i} x_j \geq z_i \quad \forall i \in I
+
+$$
+
+$$
+
+\sum_{j \in J} x_j \leq p
+
+$$
+
+$$
+
+x_j, z_i \in \{0,1\}
+
+$$
 
 In this formulation, $d_i$ is the demand of zone $i$. $x_j$ is the binary variable for siting a station at location $j$. $N_i$ is the set of locations that cover zone $i$ within the acceptable time window. But this model still assumes that any station within range always has a free ambulance — an assumption that doesn't hold in practice. For a closer look at the maximal covering model and its use in ambulance siting, see the note on [maximal covering location models for ambulances](/en/notes/ambulance-location-mclp/).
 

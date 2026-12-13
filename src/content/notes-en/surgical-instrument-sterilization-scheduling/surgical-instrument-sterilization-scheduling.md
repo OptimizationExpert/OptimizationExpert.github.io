@@ -42,17 +42,31 @@ To simplify, we model the problem as a multi-stage job-shop scheduling problem w
 
 The main decision variables are the start time of each stage for each tray:
 
-$$w_i, \quad s_i, \quad c_i \quad \text{the start times of washing, sterilization, and cooling for tray } i, \text{ respectively}$$
+$$
+\begin{aligned}
+&w_i,\\
+&s_i,\\
+&c_i \quad \text{the start times of washing, sterilization, and cooling for tray } i, \text{ respectively}
+\end{aligned}
+$$
 
 The stage-sequencing constraint guarantees that each stage only starts after the previous one ends:
 
-$$s_i \ge w_i + d^{wash}_i, \qquad c_i \ge s_i + d^{ster}_i \qquad \forall i \in I$$
+$$
+
+s_i \ge w_i + d^{wash}_i, \qquad c_i \ge s_i + d^{ster}_i \qquad \forall i \in I
+
+$$
 
 Here, $d^{wash}_i$ and $d^{ster}_i$ are the washing and sterilization durations for tray $i$. Washer and autoclave capacity limits are also defined as a no-overlap constraint on each machine. Two trays using the same washer or the same autoclave must not overlap in time.
 
 The most important constraint is the deadline constraint. Each tray must be ready before the start time of the next surgery that needs it:
 
-$$c_i + d^{cool}_i \le t^{need}_i \qquad \forall i \in I$$
+$$
+
+c_i + d^{cool}_i \le t^{need}_i \qquad \forall i \in I
+
+$$
 
 The objective function can take several forms. One option is minimizing the total weighted tardiness relative to each tray's need time. A simpler option is minimizing the number of trays that are ready later than their deadline. Both formulations are NP-hard scheduling problems. For real hospital-sized instances, constraint-programming-based solvers perform very well.
 

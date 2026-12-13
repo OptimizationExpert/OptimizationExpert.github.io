@@ -38,19 +38,34 @@ We define three main sets: volunteers $V$, tasks $K$ and time slots $S$. The par
 
 The decision variable $x_{vks}$ is binary and equals one if volunteer $v$ is assigned to task $k$ in slot $s$. The objective maximizes weighted coverage of higher-priority tasks:
 
-$$ \max \sum_{v \in V} \sum_{k \in K} \sum_{s \in S} p_k \, a_{vk} \, x_{vks} $$
+$$
+\max \sum_{v \in V} \sum_{k \in K} \sum_{s \in S} p_k \, a_{vk} \, x_{vks}
+
+$$
 
 The skill and availability constraint ensures that assignments go only to qualified, available volunteers:
 
-$$ x_{vks} \le a_{vk} \cdot h_{vs} \qquad \forall v \in V,\ k \in K,\ s \in S $$
+$$
+
+x_{vks} \le a_{vk} \cdot h_{vs} \qquad \forall v \in V,\ k \in K,\ s \in S
+
+$$
 
 Each volunteer can take at most one task per time slot:
 
-$$ \sum_{k \in K} x_{vks} \le 1 \qquad \forall v \in V,\ s \in S $$
+$$
+
+\sum_{k \in K} x_{vks} \le 1 \qquad \forall v \in V,\ s \in S
+
+$$
 
 Finally, each volunteer's total working time over the whole period must not exceed their limit, again to prevent burnout:
 
-$$ \sum_{k \in K} \sum_{s \in S} x_{vks} \le H_v \qquad \forall v \in V $$
+$$
+
+\sum_{k \in K} \sum_{s \in S} x_{vks} \le H_v \qquad \forall v \in V
+
+$$
 
 ## Implementing It in Python, With No Expensive Software
 

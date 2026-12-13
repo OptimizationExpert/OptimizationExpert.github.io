@@ -28,11 +28,18 @@ The problem also matters for green supply chains. Reducing food waste indirectly
 
 Food rescue can be modeled as a bi-objective allocation-routing problem. Let $i$ index donor stores and $j$ index receiving food banks. The variable $x_{ijk}$ equals one if vehicle $k$ travels from store $i$ to food bank $j$, and zero otherwise. Each store has a pickup time window and each food bank a delivery time window. The objective minimizes hauling cost together with a penalty for unrescued food:
 
-$$\min \sum_{i,j,k} c_{ij} x_{ijk} + \lambda \sum_{i} w_i \left(1 - \sum_{j,k} x_{ijk}\right)$$
+$$
+\min \sum_{i,j,k} c_{ij} x_{ijk} + \lambda \sum_{i} w_i \left(1 - \sum_{j,k} x_{ijk}\right)
+
+$$
 
 Here $c_{ij}$ is the travel cost between a store and a food bank, and $w_i$ is the weight or importance of the food left uncollected at store $i$. The second term is the penalty for unrescued food. The constraint below ensures each vehicle arrives within its destination's time window:
 
-$$a_j \le \sum_{i,k} t_{ij} \, x_{ijk} \le b_j \quad \forall j$$
+$$
+
+a_j \le \sum_{i,k} t_{ij} \, x_{ijk} \le b_j \quad \forall j
+
+$$
 
 In this constraint, $t_{ij}$ is the travel time from store $i$ to food bank $j$, and $a_j$ and $b_j$ are the lower and upper bounds of the allowed window. The structure is exactly the vehicle routing problem with time windows; the only difference is that the "demand" itself has a limited shelf life.
 

@@ -22,19 +22,38 @@ VVO can be thought of as a smaller, more applied sibling of AC Optimal Power Flo
 
 To keep the problem solvable at the scale of real networks, VVO is typically built on the linearized branch-flow approximation (LinDistFlow) over a radial feeder, rather than the full nonlinear AC power-flow equations. Writing the feeder's branches as $(i,j)$, with $P_{ij}$ and $Q_{ij}$ the active and reactive power flowing through a branch, the governing equations are:
 
-$$\sum_{k:(j,k)} P_{jk} = P_{ij} - p_j + p_j^{DG}$$
+$$
+\sum_{k:(j,k)} P_{jk} = P_{ij} - p_j + p_j^{DG}
 
-$$\sum_{k:(j,k)} Q_{jk} = Q_{ij} - q_j + q_j^{cap} + q_j^{inv}$$
+$$
 
-$$V_j^2 = V_i^2 - 2(r_{ij} P_{ij} + x_{ij} Q_{ij})$$
+$$
+
+\sum_{k:(j,k)} Q_{jk} = Q_{ij} - q_j + q_j^{cap} + q_j^{inv}
+
+$$
+
+$$
+
+V_j^2 = V_i^2 - 2(r_{ij} P_{ij} + x_{ij} Q_{ij})
+
+$$
 
 Here $p_j$ and $q_j$ are the active and reactive load at node $j$, $q_j^{cap}$ is the reactive power injected by a capacitor bank (a discrete variable, based on how many steps are active), and $q_j^{inv}$ is the adjustable reactive power from a smart inverter. The objective minimizes total active-power losses along the feeder:
 
-$$\min \sum_{(i,j) \in E} r_{ij} \frac{P_{ij}^2 + Q_{ij}^2}{V_{nom}^2}$$
+$$
+
+\min \sum_{(i,j) \in E} r_{ij} \frac{P_{ij}^2 + Q_{ij}^2}{V_{nom}^2}
+
+$$
 
 subject to a voltage band at every node:
 
-$$V_{min}^2 \le V_j^2 \le V_{max}^2 \quad \forall j$$
+$$
+
+V_{min}^2 \le V_j^2 \le V_{max}^2 \quad \forall j
+
+$$
 
 and the capacity limits of each reactive-power source. Because capacitor steps and tap positions are discrete, the resulting problem is a Mixed-Integer Linear Program — or, in its more precise form, a Mixed-Integer Second-Order Cone Program — and both are well within reach of open-source solvers.
 

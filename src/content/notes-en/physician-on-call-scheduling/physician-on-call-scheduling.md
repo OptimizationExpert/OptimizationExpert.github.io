@@ -34,29 +34,56 @@ A lot of manual schedules only look at the "next shift." If a physician worked S
 
 The model's main decision variable is a binary variable. If physician $p$ works shift $s$ on day $d$, its value is one:
 
-$$x_{p,d,s} \in \{0,1\} \quad \forall p \in P,\, d \in D,\, s \in \{\text{morning}, \text{evening}, \text{night}\}$$
+$$
+x_{p,d,s} \in \{0,1\} \quad \forall p \in P,\, d \in D,\, s \in \{\text{morning}, \text{evening}, \text{night}\}
+
+$$
 
 The model's objective is to minimize staffing shortfalls and the inequality of night shifts across physicians:
 
-$$\min \sum_{d,s} u_{d,s} + \lambda \sum_{p} \left| N_p - \bar{N} \right|$$
+$$
+
+\min \sum_{d,s} u_{d,s} + \lambda \sum_{p} \left| N_p - \bar{N} \right|
+
+$$
 
 where $u_{d,s}$ is the staffing shortfall for shift $s$ on day $d$, and $N_p$ is the number of night shifts physician $p$ works. The first constraint guarantees coverage for every shift:
 
-$$\sum_{p} x_{p,d,s} + u_{d,s} \geq r_{d,s} \quad \forall d,s$$
+$$
+
+\sum_{p} x_{p,d,s} + u_{d,s} \geq r_{d,s} \quad \forall d,s
+
+$$
 
 Each physician works at most one shift per day:
 
-$$\sum_{s} x_{p,d,s} \leq 1 \quad \forall p,d$$
+$$
+
+\sum_{s} x_{p,d,s} \leq 1 \quad \forall p,d
+
+$$
 
 The model's most important constraint is the rest constraint. If a physician worked a night shift, they cannot be on call the morning or evening of the following day:
 
-$$x_{p,d,\text{night}} + x_{p,d+1,\text{morning}} \leq 1 \quad \forall p,d$$
+$$
 
-$$x_{p,d,\text{night}} + x_{p,d+1,\text{evening}} \leq 1 \quad \forall p,d$$
+x_{p,d,\text{night}} + x_{p,d+1,\text{morning}} \leq 1 \quad \forall p,d
+
+$$
+
+$$
+
+x_{p,d,\text{night}} + x_{p,d+1,\text{evening}} \leq 1 \quad \forall p,d
+
+$$
 
 And finally, the number of consecutive nights any physician works within any three-day window is capped:
 
-$$\sum_{k=d}^{d+2} x_{p,k,\text{night}} \leq 2 \quad \forall p,d$$
+$$
+
+\sum_{k=d}^{d+2} x_{p,k,\text{night}} \leq 2 \quad \forall p,d
+
+$$
 
 ## Room for Academic/Research Work
 

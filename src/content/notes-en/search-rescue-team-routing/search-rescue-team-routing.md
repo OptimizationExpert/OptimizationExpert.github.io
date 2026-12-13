@@ -30,23 +30,42 @@ Let $N$ be the set of damaged sites that are candidates for a visit. Node 0 is t
 
 The binary variable $x_{ijk}$ indicates that team $k$ travels directly from $i$ to $j$. The variable $y_i$ indicates whether site $i$ is visited at all, and $s_i$ records the arrival time at site $i$. The objective is to maximize the total reward collected:
 
-$$ \max \sum_{i \in N} p_i\, y_i $$
+$$
+\max \sum_{i \in N} p_i\, y_i
+
+$$
 
 Each site enters at most one team's route, and only if it is visited:
 
-$$ \sum_{k \in K}\sum_{j} x_{jik} = y_i \qquad \forall i \in N $$
+$$
+
+\sum_{k \in K}\sum_{j} x_{jik} = y_i \qquad \forall i \in N
+
+$$
 
 At each visited node the route must be continuous; inflow equals outflow:
 
-$$ \sum_{j} x_{jik} = \sum_{j} x_{ijk} \qquad \forall i \in N,\ k \in K $$
+$$
+
+\sum_{j} x_{jik} = \sum_{j} x_{ijk} \qquad \forall i \in N,\ k \in K
+
+$$
 
 Time sequencing, which also prevents subtours, is enforced by:
 
-$$ s_j \ge s_i + t_{ij} - M\,(1 - x_{ijk}) \qquad \forall i,j \in N,\ k \in K $$
+$$
+
+s_j \ge s_i + t_{ij} - M\,(1 - x_{ijk}) \qquad \forall i,j \in N,\ k \in K
+
+$$
 
 Each site's deadline and each team's shift limit must hold:
 
-$$ s_i \le d_i + M\,(1-y_i), \qquad s_i \le T_{max} \qquad \forall i \in N $$
+$$
+
+s_i \le d_i + M\,(1-y_i), \qquad s_i \le T_{max} \qquad \forall i \in N
+
+$$
 
 Here $M$ is a large constant used only to switch constraints off when they do not apply. The formulation is a multi-vehicle Orienteering Problem. The key difference from standard routing is the objective: not minimizing cost, but maximizing a time-sensitive reward.
 

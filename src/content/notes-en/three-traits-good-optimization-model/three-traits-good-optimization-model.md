@@ -40,6 +40,7 @@ $$
 & q \le 8 \\
 & p, q, s \ge 0
 \end{aligned}
+
 $$
 
 The variable $s$ has a positive coefficient in the objective, so smaller is better. And $s$ only appears in one "≤" constraint, with a positive coefficient. Shrinking it violates no constraint. The conclusion is that $s=0$ at the optimal solution, so it can be removed from the model.
@@ -54,17 +55,29 @@ Another powerful technique for shrinking a model is modal formulation. Suppose t
 
 For example, consider these three constraints:
 
-$$x_A + 2x_B \le 12, \qquad 2x_A + x_B \le 12, \qquad x_B \le 5$$
+$$
+
+x_A + 2x_B \le 12, \qquad 2x_A + x_B \le 12, \qquad x_B \le 5
+
+$$
 
 The feasible region of these three constraints, together with $x_A, x_B \ge 0$, is a pentagon. Its vertices are $(0,0)$, $(6,0)$, $(4,4)$, $(2,5)$, and $(0,5)$.
 
 Instead of $x_A$ and $x_B$, we define five new variables $\lambda_0$ through $\lambda_4$, each representing the weight of one of these vertices. The only constraint needed is:
 
-$$\lambda_0 + \lambda_1 + \lambda_2 + \lambda_3 + \lambda_4 = 1, \qquad \lambda_i \ge 0$$
+$$
+
+\lambda_0 + \lambda_1 + \lambda_2 + \lambda_3 + \lambda_4 = 1, \qquad \lambda_i \ge 0
+
+$$
 
 Wherever $x_A$ or $x_B$ appear elsewhere in the model, they're replaced with these expressions:
 
-$$x_A = 6\lambda_1 + 4\lambda_2 + 2\lambda_3, \qquad x_B = 4\lambda_2 + 5\lambda_3 + 5\lambda_4$$
+$$
+
+x_A = 6\lambda_1 + 4\lambda_2 + 2\lambda_3, \qquad x_B = 4\lambda_2 + 5\lambda_3 + 5\lambda_4
+
+$$
 
 With this substitution, we've swapped three original constraints for a single sum constraint. In a model with several similar groups, this saving can be large. Modern solvers also support a ready-made structure for the mathematical version of this idea, called SOS2.
 

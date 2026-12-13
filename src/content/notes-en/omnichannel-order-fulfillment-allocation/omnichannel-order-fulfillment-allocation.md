@@ -30,19 +30,34 @@ To simplify, suppose there is a set of online orders and a set of supply nodes (
 
 The decision variable is:
 
-$$x_{ij} \in \{0, 1\} \quad \forall i \in \text{orders}, \ j \in \text{nodes}$$
+$$
+x_{ij} \in \{0, 1\} \quad \forall i \in \text{orders}, \ j \in \text{nodes}
+
+$$
 
 $x_{ij}$ equals one if order $i$ ships from node $j$. The objective minimizes total fulfillment cost:
 
-$$\min \sum_{i} \sum_{j} c_{ij} \, x_{ij}$$
+$$
+
+\min \sum_{i} \sum_{j} c_{ij} \, x_{ij}
+
+$$
 
 Here $c_{ij}$ is the shipping cost plus any late-delivery penalty for order $i$ from node $j$. Each order ships from exactly one node:
 
-$$\sum_{j} x_{ij} = 1 \quad \forall i$$
+$$
+
+\sum_{j} x_{ij} = 1 \quad \forall i
+
+$$
 
 Each node's stock is limited, and part of it must stay reserved for walk-in customers:
 
-$$\sum_{i} q_i \, x_{ij} \le I_j - S_j \quad \forall j$$
+$$
+
+\sum_{i} q_i \, x_{ij} \le I_j - S_j \quad \forall j
+
+$$
 
 Here $q_i$ is the quantity of order $i$, $I_j$ the current stock at node $j$ and $S_j$ the safety stock reserved for in-store sales at that node. Another constraint can be added so that an order is only assigned to nodes whose distance or delivery time stays below a set limit.
 

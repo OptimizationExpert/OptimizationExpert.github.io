@@ -29,21 +29,31 @@ We denote the set of candidate warehouse locations as $J$ and the set of custome
 The variable $y_j$ is a first-stage binary variable; meaning it's determined today, before demand is revealed. The variable $x_{ijs}$ is the quantity shipped from warehouse $j$ to region $i$ in scenario $s$. This second-stage variable is determined after demand is revealed in each scenario. The variable $g_{is}$ represents the unmet shortfall of region $i$ in scenario $s$, with a penalty cost of $q_i$ per unit.
 
 $$
-\min \; \sum_{j \in J} f_j y_j \;+\; \sum_{s \in S} p_s \left( \sum_{i \in I}\sum_{j \in J} c_{ij} x_{ijs} + \sum_{i \in I} q_i g_{is} \right)
+\begin{aligned}
+&\min \; \sum_{j \in J} f_j y_j \\\
+&+\,\; \sum_{s \in S} p_s \left( \sum_{i \in I}\sum_{j \in J} c_{ij} x_{ijs} + \sum_{i \in I} q_i g_{is} \right)
+
+\end{aligned}
 $$
 
 subject to the following constraints, for every region $i$ and every scenario $s$:
 
 $$
+
 \sum_{j \in J} x_{ijs} + g_{is} = d_{is}
+
 $$
 
 $$
+
 \sum_{i \in I} x_{ijs} \le Cap_j \, y_j \qquad \forall j \in J, s \in S
+
 $$
 
 $$
+
 y_j \in \{0,1\}, \quad x_{ijs} \ge 0, \quad g_{is} \ge 0
+
 $$
 
 The first term of the objective function is the fixed network cost, paid once and independent of the scenario. The second term is the weighted average of transportation cost and shortfall penalty across all scenarios. It's exactly this second term that makes the model "stochastic"; a deterministic model only sees one scenario, not a weighted average of all of them. The first constraint ensures each region's demand is either met or recorded as a shortfall. The second constraint says only opened warehouses can ship goods, and only up to their capacity.

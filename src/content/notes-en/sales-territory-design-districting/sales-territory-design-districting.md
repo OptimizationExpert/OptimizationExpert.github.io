@@ -36,23 +36,51 @@ First we define the problem's components precisely. The set $I$ contains all bas
 
 We define two families of decision variables:
 
-$$x_{ij} \in \{0,1\} \quad \text{(unit } i \text{ is assigned to center } j\text{)}$$
+$$
+x_{ij} \in \{0,1\} \quad \text{(unit } i \text{ is assigned to center } j\text{)}
 
-$$y_j \in \{0,1\} \quad \text{(point } j \text{ is activated as a territory center)}$$
+$$
+
+$$
+\begin{aligned}
+&y_j \in \{0,1\}\\
+&\text{(point } j \text{ is activated as a territory center)}
+\end{aligned}
+$$
 
 The objective minimizes total weighted distance:
 
-$$\min \sum_{i \in I} \sum_{j \in J} w_i \, d_{ij} \, x_{ij}$$
+$$
+
+\min \sum_{i \in I} \sum_{j \in J} w_i \, d_{ij} \, x_{ij}
+
+$$
 
 The main constraints are:
 
-$$\sum_{j \in J} x_{ij} = 1 \qquad \forall i \in I$$
+$$
 
-$$\sum_{j \in J} y_j = p$$
+\sum_{j \in J} x_{ij} = 1 \qquad \forall i \in I
 
-$$x_{ij} \le y_j \qquad \forall i \in I, j \in J$$
+$$
 
-$$(1-\alpha)\frac{W}{p}\, y_j \le \sum_{i \in I} w_i x_{ij} \le (1+\alpha)\frac{W}{p}\, y_j \qquad \forall j \in J$$
+$$
+
+\sum_{j \in J} y_j = p
+
+$$
+
+$$
+
+x_{ij} \le y_j \qquad \forall i \in I, j \in J
+
+$$
+
+$$
+
+(1-\alpha)\frac{W}{p}\, y_j \le \sum_{i \in I} w_i x_{ij} \le (1+\alpha)\frac{W}{p}\, y_j \qquad \forall j \in J
+
+$$
 
 The first constraint ensures each unit belongs to exactly one territory. The second fixes the number of territories. The third only allows assignment to active centers. The fourth is the workload balance constraint that makes this problem special.
 

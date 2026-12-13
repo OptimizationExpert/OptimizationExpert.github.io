@@ -41,15 +41,26 @@ hubCluster: humanitarian
 
 متغیر تصمیم $x_{vks}$ یک متغیر دودویی است. این متغیر برابر با یک می‌شود اگر داوطلب $v$ در بازه $s$ به وظیفه $k$ تخصیص یابد. تابع هدف، پوشش وزن‌دار وظایف با اولویت بالاتر را بیشینه می‌کند:
 
-$$ \max \sum_{v \in V} \sum_{k \in K} \sum_{s \in S} p_k \, a_{vk} \, x_{vks} $$
+$$
+\max \sum_{v \in V} \sum_{k \in K} \sum_{s \in S} p_k \, a_{vk} \, x_{vks}
+
+$$
 
 قید مهارت و در دسترس‌بودن تضمین می‌کند تخصیص فقط به داوطلبان واجد شرایط و در دسترس انجام شود:
 
-$$ x_{vks} \le a_{vk} \cdot h_{vs} \qquad \forall v \in V,\ k \in K,\ s \in S $$
+$$
+
+x_{vks} \le a_{vk} \cdot h_{vs} \qquad \forall v \in V,\ k \in K,\ s \in S
+
+$$
 
 هر داوطلب در هر بازه زمانی فقط می‌تواند یک وظیفه بپذیرد، نه بیشتر:
 
-$$ \sum_{k \in K} x_{vks} \le 1 \qquad \forall v \in V,\ s \in S $$
+$$
+
+\sum_{k \in K} x_{vks} \le 1 \qquad \forall v \in V,\ s \in S
+
+$$
 
 و در نهایت، مجموع ساعت کاری هر داوطلب در کل دوره نباید از سقف مجازش بیشتر شود، تا از فرسودگی جلوگیری شود.
 

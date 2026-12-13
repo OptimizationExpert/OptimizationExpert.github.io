@@ -28,7 +28,10 @@ Another important point is that DES and optimization are not rivals. An optimal 
 
 The theoretical basis of DES comes from queueing theory. The simplest case is a queue with arrival rate $\lambda$ and service rate $\mu$ per server. One of the most useful relations is **Little's law**:
 
-$$L = \lambda W$$
+$$
+L = \lambda W
+
+$$
 
 Here $L$ is the average number of patients in the system, $\lambda$ the patient arrival rate and $W$ the average time each patient spends in the system. The relation holds for any stable queueing system, regardless of the arrival or service distribution.
 

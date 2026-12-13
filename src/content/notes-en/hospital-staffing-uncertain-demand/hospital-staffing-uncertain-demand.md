@@ -35,15 +35,26 @@ The variable $x_d$ is the first-stage decision: the fixed nurse count hired for 
 
 The objective minimizes the sum of the first-stage cost and the expected second-stage cost:
 
-$$ \min \sum_{d \in D} c_x\, x_d + \sum_{s \in S} p_s \sum_{d \in D} \left( c_o\, o_{d,s} + c_u\, u_{d,s} \right) $$
+$$
+\min \sum_{d \in D} c_x\, x_d + \sum_{s \in S} p_s \sum_{d \in D} \left( c_o\, o_{d,s} + c_u\, u_{d,s} \right)
+
+$$
 
 The main constraint guarantees that each scenario's real need is covered:
 
-$$ x_d + o_{d,s} + u_{d,s} \geq r_{d,s} \qquad \forall d \in D,\ s \in S $$
+$$
+
+x_d + o_{d,s} + u_{d,s} \geq r_{d,s} \qquad \forall d \in D,\ s \in S
+
+$$
 
 Overtime or agency capacity is usually limited as well:
 
-$$ o_{d,s} \leq O^{max}_{d} \qquad \forall d \in D,\ s \in S $$
+$$
+
+o_{d,s} \leq O^{max}_{d} \qquad \forall d \in D,\ s \in S
+
+$$
 
 All variables are nonnegative integers: $x_d, o_{d,s}, u_{d,s} \in \mathbb{Z}_{\geq 0}$. The coefficient $c_u$ is normally set far above $c_o$. Shortfall carries patient-safety risk, not just a financial cost.
 

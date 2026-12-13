@@ -14,7 +14,7 @@ Suppose you're the buyer for a retail chain. A supplier makes an attractive offe
 
 ## What's the Real Problem?
 
-In the simple, classic EOQ case, the unit price of an item is assumed fixed. The only thing to optimize is the balance between ordering cost and inventory holding cost. But in the real world, suppliers often offer a stepped price schedule. For example: up to 100 units, the unit price is $10. From 101 to 400 units, the price drops to $9. Above 400 units, the price becomes $8.
+In the simple, classic EOQ case, the unit price of an item is assumed fixed. The only thing to optimize is the balance between ordering cost and inventory holding cost. But in the real world, suppliers often offer a stepped price schedule. For example: up to 100 units, the unit price is \$10. From 101 to 400 units, the price drops to \$9. Above 400 units, the price becomes \$8.
 
 This price change makes the problem harder. Ordering more reduces total purchase cost, but that same larger order increases inventory holding cost, because average warehouse inventory rises. The optimal point is where the sum of three costs — purchasing, ordering, and holding — is minimized. This is exactly what's known as the **Quantity Discount** model.
 
@@ -24,7 +24,10 @@ There are two common types of quantity discounts. In an **All-Units Discount**, 
 
 For the all-units discount case, the total annual cost function for each price tier is written as:
 
-$$TC(Q) = \frac{D}{Q} \cdot S + \frac{Q}{2} \cdot h \cdot P_i + D \cdot P_i$$
+$$
+TC(Q) = \frac{D}{Q} \cdot S + \frac{Q}{2} \cdot h \cdot P_i + D \cdot P_i
+
+$$
 
 Here, $D$ is annual demand and $S$ is the fixed cost per order. $h$ is the holding-cost rate as a fraction of price, and $P_i$ is the unit price at tier $i$. The first term is the ordering cost, the second is the holding cost, and the third is the annual purchase cost of the item.
 

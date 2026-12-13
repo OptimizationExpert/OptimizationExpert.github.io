@@ -42,15 +42,30 @@ relatedNotes: ["green-supply-chain-network-design", "green-closed-loop-supply-ch
 
 برای مدل‌سازی، مجموعه کارخانه‌ها را با $i \in I$ و انواع پسماند را با $k \in K$ نشان می‌دهیم. متغیر تصمیم $x_{ijk}$ مقدار پسماند نوع $k$ است که از کارخانه $i$ به کارخانه $j$ ارسال می‌شود.
 
-$$ \min \sum_{i \in I} \sum_{j \in I} \sum_{k \in K} c_{ijk} \, x_{ijk} + \sum_{i \in I}\sum_{k\in K} p_k \, w_{ik} $$
+$$
+\min \sum_{i \in I} \sum_{j \in I} \sum_{k \in K} c_{ijk} \, x_{ijk} + \sum_{i \in I}\sum_{k\in K} p_k \, w_{ik}
+
+$$
 
 در این رابطه، $c_{ijk}$ هزینه حمل و فرآوری هر واحد پسماند $k$ از $i$ به $j$ است. متغیر $w_{ik}$ مقدار پسماندی است که دفن یا سوزانده می‌شود و $p_k$ جریمه زیست‌محیطی هر واحد آن است.
 
-$$ \sum_{j \in I} x_{ijk} + w_{ik} = S_{ik} \qquad \forall i \in I, \; k \in K $$
+$$
 
-$$ \sum_{i \in I} x_{ijk} \le D_{jk} \qquad \forall j \in I, \; k \in K $$
+\sum_{j \in I} x_{ijk} + w_{ik} = S_{ik} \qquad \forall i \in I, \; k \in K
 
-$$ x_{ijk} \le M \, y_{ijk}, \qquad y_{ijk} \in \{0,1\} $$
+$$
+
+$$
+
+\sum_{i \in I} x_{ijk} \le D_{jk} \qquad \forall j \in I, \; k \in K
+
+$$
+
+$$
+
+x_{ijk} \le M \, y_{ijk}, \qquad y_{ijk} \in \{0,1\}
+
+$$
 
 محدودیت اول می‌گوید هر کارخانه، کل پسماند تولیدی‌اش را یا می‌فرستد یا دفن می‌کند. محدودیت دوم سقف نیاز هر کارخانه مصرف‌کننده را رعایت می‌کند. محدودیت سوم با متغیر صفر و یک $y_{ijk}$، فقط جفت‌های واقعاً سازگار و مجاز را فعال می‌کند. این مدل، یک برنامه‌ریزی خطی عدد صحیح مختلط (MILP) استاندارد است.
 

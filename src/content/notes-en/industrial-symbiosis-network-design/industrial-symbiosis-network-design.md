@@ -40,15 +40,30 @@ For example, uncertainty in the volume and timing of waste generation can be mod
 
 Let $i \in I$ be the set of factories and $k \in K$ the waste types. The decision variable $x_{ijk}$ is the amount of waste type $k$ sent from factory $i$ to factory $j$.
 
-$$ \min \sum_{i \in I} \sum_{j \in I} \sum_{k \in K} c_{ijk} \, x_{ijk} + \sum_{i \in I}\sum_{k\in K} p_k \, w_{ik} $$
+$$
+\min \sum_{i \in I} \sum_{j \in I} \sum_{k \in K} c_{ijk} \, x_{ijk} + \sum_{i \in I}\sum_{k\in K} p_k \, w_{ik}
+
+$$
 
 Here $c_{ijk}$ is the transport and processing cost per unit of waste $k$ from $i$ to $j$. The variable $w_{ik}$ is the amount of waste landfilled or incinerated, and $p_k$ the environmental penalty per unit.
 
-$$ \sum_{j \in I} x_{ijk} + w_{ik} = S_{ik} \qquad \forall i \in I, \; k \in K $$
+$$
 
-$$ \sum_{i \in I} x_{ijk} \le D_{jk} \qquad \forall j \in I, \; k \in K $$
+\sum_{j \in I} x_{ijk} + w_{ik} = S_{ik} \qquad \forall i \in I, \; k \in K
 
-$$ x_{ijk} \le M \, y_{ijk}, \qquad y_{ijk} \in \{0,1\} $$
+$$
+
+$$
+
+\sum_{i \in I} x_{ijk} \le D_{jk} \qquad \forall j \in I, \; k \in K
+
+$$
+
+$$
+
+x_{ijk} \le M \, y_{ijk}, \qquad y_{ijk} \in \{0,1\}
+
+$$
 
 The first constraint says each factory either sends or disposes of all the waste it produces. The second respects each consuming factory's demand ceiling. The third uses the binary variable $y_{ijk}$ to activate only genuinely compatible, permitted pairs. The model is a standard mixed-integer linear program (MILP).
 

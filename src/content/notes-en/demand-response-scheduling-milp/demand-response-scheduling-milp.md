@@ -26,15 +26,30 @@ Demand response is one of the most actively published areas of power-systems res
 
 Consider the simplest version of the problem for a single shiftable load with a known total energy requirement. Suppose the planning horizon is divided into $T$ time periods (say, the hours of a day), $c_t$ is the electricity price in period $t$, and $p_t$ is the decision variable indicating how much power is allocated to this shiftable load in period $t$. If the process must complete between start period $t_s$ and end period $t_e$, and its total energy requirement is $E$, the base model looks like this:
 
-$$ \min \sum_{t=1}^{T} c_t \cdot p_t $$
+$$
+\min \sum_{t=1}^{T} c_t \cdot p_t
 
-$$ \sum_{t=t_s}^{t_e} p_t = E $$
+$$
 
-$$ 0 \le p_t \le p_{max} \quad \forall t \in \{1, \dots, T\} $$
+$$
+
+\sum_{t=t_s}^{t_e} p_t = E
+
+$$
+
+$$
+
+0 \le p_t \le p_{max} \quad \forall t \in \{1, \dots, T\}
+
+$$
 
 If several shiftable loads $i=1,\dots,N$ are connected to a shared grid or feeder, a total-consumption cap constraint is also added to prevent a new peak from forming (addressing exactly the collective-behavior issue mentioned in the research section):
 
-$$ \sum_{i=1}^{N} p_{i,t} \le P_{cap} \quad \forall t \in \{1, \dots, T\} $$
+$$
+
+\sum_{i=1}^{N} p_{i,t} \le P_{cap} \quad \forall t \in \{1, \dots, T\}
+
+$$
 
 This structure is a simple linear program (LP); but as soon as more realistic constraints are added — equipment startup/shutdown costs, a minimum on-time, or a required sequence between different stages of a production process (say, a furnace must run before the mill) — binary variables enter the model, and the problem becomes a mixed-integer linear program, or MILP; exactly the same structure seen in unit commitment.
 

@@ -32,11 +32,18 @@ AUGMECON fixes both problems by adding auxiliary variables and one small correct
 
 AUGMECON's core idea is turning each epsilon constraint into an equality. This is done with a non-negative auxiliary variable $s_k$:
 
-$$ z_k(x) + s_k = \varepsilon_k, \qquad s_k \ge 0, \qquad k = 2, \dots, p $$
+$$
+z_k(x) + s_k = \varepsilon_k, \qquad s_k \ge 0, \qquad k = 2, \dots, p
+
+$$
 
 Those same auxiliary variables are then added to the main objective, with a very small coefficient:
 
-$$ \max \; z_1(x) + \epsilon \sum_{k=2}^{p} \frac{s_k}{r_k} $$
+$$
+
+\max \; z_1(x) + \epsilon \sum_{k=2}^{p} \frac{s_k}{r_k}
+
+$$
 
 Here, $r_k$ is objective $k$'s feasible range — its maximum minus its minimum over the whole feasible region. $\epsilon$ is a very small number, say between 0.001 and 0.000001. Dividing by $r_k$ puts every secondary objective on the same comparable scale.
 
@@ -48,7 +55,7 @@ Each solve's final $s_k$ value carries an extra bonus. A large $s_k$ means sever
 
 ## A Numerical Example
 
-A manufacturing unit makes two products. Product one earns $70 profit and emits 28 kg of carbon per unit. Product two earns $50 profit and emits 10 kg per unit. Product one needs 0.2 overtime hours per unit; product two needs 0.5. Regular labor capacity caps twice the units of product one plus three times the units of product two at 60 hours. A delivery commitment also requires at least 20 total units produced.
+A manufacturing unit makes two products. Product one earns \$70 profit and emits 28 kg of carbon per unit. Product two earns \$50 profit and emits 10 kg per unit. Product one needs 0.2 overtime hours per unit; product two needs 0.5. Regular labor capacity caps twice the units of product one plus three times the units of product two at 60 hours. A delivery commitment also requires at least 20 total units produced.
 
 The first objective maximizes profit. The second minimizes carbon emissions. The third minimizes overtime hours. This is the same two-objective production example seen earlier, now with a third objective added.
 
@@ -56,7 +63,7 @@ Computing $r_k$ first requires each secondary objective's feasible range. Emissi
 
 Sweeping $\varepsilon_2$ and $\varepsilon_3$ across these ranges builds part of the three-dimensional Pareto frontier below:
 
-| Emissions cap $\varepsilon_2$ | Overtime cap $\varepsilon_3$ | Product 1 | Product 2 | Profit ($) | $s_2$ | $s_3$ |
+| Emissions cap $\varepsilon_2$ | Overtime cap $\varepsilon_3$ | Product 1 | Product 2 | Profit (\$) | $s_2$ | $s_3$ |
 |---|---|---|---|---|---|---|
 | 840 | 10 | 30 | 0 | 2100 | 0 | 4 |
 | 500 | 6 | 16 | 5 | 1370 | 2 | 0.3 |

@@ -36,19 +36,34 @@ There are three decision variables. $x_{c,s,t}\ge 0$ is the amount of category $
 
 The objective minimizes the total weighted backlog; the more critical a category, the heavier the penalty for leaving it in the queue:
 
-$$\min \sum_{c \in C}\sum_{t \in T} w_c \, b_{c,t}$$
+$$
+\min \sum_{c \in C}\sum_{t \in T} w_c \, b_{c,t}
+
+$$
 
 The backlog of each category follows from an inflow–outflow balance:
 
-$$b_{c,t} = b_{c,t-1} + a_{c,t} - \sum_{s \in S} x_{c,s,t} \qquad \forall c \in C,\ t \in T$$
+$$
+
+b_{c,t} = b_{c,t-1} + a_{c,t} - \sum_{s \in S} x_{c,s,t} \qquad \forall c \in C,\ t \in T
+
+$$
 
 A station's capacity is available only when it is assigned to that category:
 
-$$x_{c,s,t} \le \mu_s \, z_{s,c,t} \qquad \forall c \in C,\ s \in S,\ t \in T$$
+$$
+
+x_{c,s,t} \le \mu_s \, z_{s,c,t} \qquad \forall c \in C,\ s \in S,\ t \in T
+
+$$
 
 Each station takes at most one category per period and only works within its qualifications:
 
-$$\sum_{c \in C} z_{s,c,t} \le 1 \qquad \forall s \in S,\ t \in T \qquad\qquad z_{s,c,t} \le \delta_{s,c} \qquad \forall s,c,t$$
+$$
+
+\sum_{c \in C} z_{s,c,t} \le 1 \qquad \forall s \in S,\ t \in T \qquad\qquad z_{s,c,t} \le \delta_{s,c} \qquad \forall s,c,t
+
+$$
 
 ## Research Potential
 

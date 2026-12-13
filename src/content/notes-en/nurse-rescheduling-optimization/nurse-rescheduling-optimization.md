@@ -51,21 +51,39 @@ The decision variable is $x_{n,d,s}$: one if nurse $n$ is assigned to shift $(d,
 
 The objective is to minimize the total number of changes from the baseline schedule:
 
-$$ \min \sum_{(n,d,s):\, x^{0}_{n,d,s}=1} (1 - x_{n,d,s}) \;+\; \sum_{(n,d,s):\, x^{0}_{n,d,s}=0} x_{n,d,s} $$
+$$
+\begin{aligned}
+&\min \sum_{(n,d,s):\, x^{0}_{n,d,s}=1} (1 - x_{n,d,s}) \\\
+&+\,\; \sum_{(n,d,s):\, x^{0}_{n,d,s}=0} x_{n,d,s}
+
+\end{aligned}
+$$
 
 The first term counts shifts taken away from a previously assigned nurse. The second counts new shifts given to a different nurse. Their sum is the total number of changes.
 
 The coverage constraint must hold for every shift:
 
-$$ \sum_{n \in N} x_{n,d,s} \ge r_{d,s} \qquad \forall d \in D, s \in S $$
+$$
+
+\sum_{n \in N} x_{n,d,s} \ge r_{d,s} \qquad \forall d \in D, s \in S
+
+$$
 
 The availability constraint forbids assigning an absent nurse:
 
-$$ x_{n,d,s} \le A_{n,d,s} \qquad \forall n,d,s $$
+$$
+
+x_{n,d,s} \le A_{n,d,s} \qquad \forall n,d,s
+
+$$
 
 And the one-shift-per-day constraint:
 
-$$ \sum_{s \in S} x_{n,d,s} \le 1 \qquad \forall n \in N, d \in D $$
+$$
+
+\sum_{s \in S} x_{n,d,s} \le 1 \qquad \forall n \in N, d \in D
+
+$$
 
 Other constraints are usually added too: minimum rest between two shifts, a cap on consecutive shifts, and matching nurse skills to ward requirements. These are defined exactly the same way as in the original nurse-rostering model.
 

@@ -24,12 +24,16 @@ The lower level, or follower, picks a value of $y$ for whatever fixed $x$ the le
 
 $$
 \min_{y}\ (y-2)^2 \quad \text{s.t.}\quad y\le x,\quad y\ge0
+
 $$
 
 The upper level, or leader, wants the final pair $(x,y)$ to be as close as possible to the point $(1,3)$, subject to $0\le x\le4$.
 
 $$
-\min_{x}\ (x-1)^2+(y-3)^2 \quad \text{s.t.}\quad 0\le x\le4,\quad y\in\arg\min(\text{follower problem})
+\begin{aligned}
+\min_{x}\ (x-1)^2+(y-3)^2\\
+&\text{s.t.}\quad 0\le x\le4,\quad y\in\arg\min(\text{follower problem})
+\end{aligned}
 $$
 
 ![Two different paths to solving the bilevel optimization problem that both arrive at exactly the same optimal point](./bilevel-optimization-stackelberg-mid.webp)
@@ -41,7 +45,9 @@ The key point is that the leader cannot choose $y$ directly. It can only influen
 Since the follower's problem has only one variable, we can derive its reaction directly. The function $(y-2)^2$ is decreasing up to $y=2$, so the follower always wants to get as close to 2 as it possibly can. If $x\ge2$, the ceiling doesn't get in the way and the follower picks $y^*=2$. If $x<2$, the follower is forced to take the largest value it's allowed, $y^*=x$.
 
 $$
+
 y^*(x)=\begin{cases}x & 0\le x<2\\2 & 2\le x\le4\end{cases}
+
 $$
 
 Now we substitute this reaction function into the leader's objective. For $x\in[2,4]$, the objective becomes $(x-1)^2+1$, which is increasing, so its minimum occurs at $x=2$ with a value of 2. For $x\in[0,2)$, the objective becomes $(x-1)^2+(x-3)^2$, which is decreasing, and it gets smaller the closer $x$ gets to 2. Both intervals converge exactly at $x^*=2,\ y^*=2$, with optimal value $F^*=2$.
@@ -51,31 +57,44 @@ Now we substitute this reaction function into the leader's objective. For $x\in[
 The reaction-function method only works for simple follower problems. In practice, the standard approach is to replace the follower's problem with its optimality conditions. These are exactly the [KKT conditions](/en/notes/kkt-conditions-examples/) you saw in the previous note. Since the follower's problem here is convex, this substitution is exact.
 
 $$
+
 L=(y-2)^2+\mu_1(y-x)-\mu_2y
+
 $$
 
 The follower problem's four KKT conditions, with $\mu_1$ for the constraint $y\le x$ and $\mu_2$ for the constraint $y\ge0$, are as follows.
 
 $$
+
 2(y-2)+\mu_1-\mu_2=0
+
 $$
 
 $$
+
 y\le x,\qquad y\ge0
+
 $$
 
 $$
+
 \mu_1\ge0,\qquad \mu_2\ge0
+
 $$
 
 $$
+
 \mu_1(y-x)=0,\qquad \mu_2y=0
+
 $$
 
 Now we write the leader's problem using these four conditions instead of the whole follower problem. This type of problem is called a Mathematical Program with Complementarity Constraints, or MPCC.
 
 $$
-\min_{x,y,\mu_1,\mu_2}\ (x-1)^2+(y-3)^2 \quad \text{s.t.}\quad \text{the four conditions above},\quad 0\le x\le4
+\begin{aligned}
+\min_{x,y,\mu_1,\mu_2}\ (x-1)^2+(y-3)^2\\
+&\text{s.t.}\quad \text{the four conditions above},\quad 0\le x\le4
+\end{aligned}
 $$
 
 To solve this problem, each case of complementary slackness must be examined separately. If both multipliers are zero, stationarity gives $y=2$, which requires primal feasibility $x\ge2$. In this case, the leader's objective is minimized at $x=2$, with a value of 2. If only $\mu_1$ is positive, the constraint $y=x$ is active and stationarity gives $\mu_1=4-2x$. This value stays positive only for $x<2$, and the leader's objective is again minimized as $x\to2$. The case where $\mu_2$ is active turns out inconsistent too, because stationarity gives it a negative value. Both valid cases converge exactly to the same point, $x^*=2,\ y^*=2$ — precisely the answer the first method also gave.
@@ -129,7 +148,9 @@ The final solution to this bilevel problem is $x^*=2$, $y^*=2$, $\mu_1^*=0$, $\m
 At this point, the constraint $y\le x$ holds with equality, since $y^*=x^*=2$. The constraint $y\ge0$ is inactive, since $y^*=2$ is nonzero. Because $y^*\ne0$, complementary slackness forces $\mu_2^*=0$ on the second constraint. Stationarity gives $2(y^*-2)+\mu_1^*-\mu_2^*=0$; since $y^*-2=0$, this equation simplifies to $\mu_1^*=\mu_2^*=0$.
 
 $$
+
 2(y^*-2)+\mu_1^*-\mu_2^*=2(0)+0-0=0
+
 $$
 
 Primal feasibility holds since $y^*=2\le x^*=2$ and $y^*=2\ge0$. Dual feasibility holds too, since both multipliers are non-negative. Complementary slackness holds since $\mu_1^*(y^*-x^*)=0\times0=0$ and $\mu_2^*y^*=0\times2=0$. This case, where a constraint is active but its multiplier is zero, is called degenerate.
@@ -137,7 +158,9 @@ Primal feasibility holds since $y^*=2\le x^*=2$ and $y^*=2\ge0$. Dual feasibilit
 For independent verification, let's solve the follower's problem again at $x^*=2$. The unconstrained minimum of $(y-2)^2$ occurs at $y=2$, which itself lies inside the allowed range $0\le y\le2$. So $y^*=2$ really is the follower's best response, not just a guess. The leader's final objective value is then:
 
 $$
+
 F(x^*,y^*)=(2-1)^2+(2-3)^2=1+1=2
+
 $$
 
 This value was obtained independently and identically from both solution methods. So the point $(x^*,y^*)=(2,2)$ with $F^*=2$ is the problem's final, definitive solution.

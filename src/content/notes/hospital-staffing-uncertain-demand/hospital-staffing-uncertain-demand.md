@@ -35,15 +35,26 @@ hubCluster: health
 
 تابع هدف، مجموع هزینه قطعی مرحله اول و امید ریاضی هزینه مرحله دوم را کمینه می‌کند:
 
-$$ \min \sum_{d \in D} c_x\, x_d + \sum_{s \in S} p_s \sum_{d \in D} \left( c_o\, o_{d,s} + c_u\, u_{d,s} \right) $$
+$$
+\min \sum_{d \in D} c_x\, x_d + \sum_{s \in S} p_s \sum_{d \in D} \left( c_o\, o_{d,s} + c_u\, u_{d,s} \right)
+
+$$
 
 قید اصلی، پوشش نیاز واقعی هر سناریو را تضمین می‌کند:
 
-$$ x_d + o_{d,s} + u_{d,s} \geq r_{d,s} \qquad \forall d \in D,\ s \in S $$
+$$
+
+x_d + o_{d,s} + u_{d,s} \geq r_{d,s} \qquad \forall d \in D,\ s \in S
+
+$$
 
 ظرفیت نیروی اضافه‌کاری یا آژانسی هم معمولاً محدود است:
 
-$$ o_{d,s} \leq O^{max}_{d} \qquad \forall d \in D,\ s \in S $$
+$$
+
+o_{d,s} \leq O^{max}_{d} \qquad \forall d \in D,\ s \in S
+
+$$
 
 و در نهایت، تمام متغیرها عدد صحیح نامنفی‌اند: $x_d, o_{d,s}, u_{d,s} \in \mathbb{Z}_{\geq 0}$. ضریب $c_u$ معمولاً بسیار بزرگ‌تر از $c_o$ انتخاب می‌شود. چون کمبود نیرو ریسک ایمنی بیمار را هم در بر دارد، نه فقط هزینه مالی.
 

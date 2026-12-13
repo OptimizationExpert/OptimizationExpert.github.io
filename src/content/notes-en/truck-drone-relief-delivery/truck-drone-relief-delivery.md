@@ -36,15 +36,26 @@ Let $N$ be the set of nodes, with node 0 as the truck depot, and let $C$ be the 
 
 Each relief point must be served exactly once:
 
-$$\sum_{j} x_{ij} + y_i = 1 \quad \forall i \in C$$
+$$
+\sum_{j} x_{ij} + y_i = 1 \quad \forall i \in C
+
+$$
 
 The drone's round trip must not exceed its battery endurance:
 
-$$\tau_k \le E \quad \forall k \text{ with } y_k = 1$$
+$$
+
+\tau_k \le E \quad \forall k \text{ with } y_k = 1
+
+$$
 
 Most importantly, the timing constraint: the drone must complete its sortie within the interval in which the truck travels between the launch and rendezvous nodes:
 
-$$\tau_k \le T_j - T_i \quad \text{for every } z_{ikj}=1$$
+$$
+
+\tau_k \le T_j - T_i \quad \text{for every } z_{ikj}=1
+
+$$
 
 The objective is usually to minimize the total duration of the relief operation, the time the last node on the route is reached. More advanced versions can also add fairness of village coverage to the objective.
 

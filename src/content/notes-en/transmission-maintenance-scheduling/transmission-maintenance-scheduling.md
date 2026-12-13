@@ -22,19 +22,34 @@ A maintenance-scheduling study takes, as inputs, a planning horizon (commonly a 
 
 Let $x_{\ell t} \in \{0, 1\}$ be a binary variable equal to 1 if equipment $\ell$ begins its maintenance outage in period $t$. Each piece of equipment is scheduled exactly once over the horizon:
 
-$$\sum_{t} x_{\ell t} = 1 \quad \forall \ell$$
+$$
+\sum_{t} x_{\ell t} = 1 \quad \forall \ell
+
+$$
 
 The maintenance crews available in period $t$ are limited, so the total crew-hours demanded across all equipment under maintenance that period cannot exceed capacity $K_t$:
 
-$$\sum_{\ell} x_{\ell t} \le K_t \quad \forall t$$
+$$
+
+\sum_{\ell} x_{\ell t} \le K_t \quad \forall t
+
+$$
 
 N-1 security is enforced directly on the incompatible-pairs set $C$, built beforehand from DC-OPF contingency analysis: for every pair $(\ell, \ell') \in C$ known to be unsafe if taken out together, at most one of the two may be under maintenance in any given period:
 
-$$x_{\ell t} + x_{\ell' t} \le 1 \quad \forall (\ell, \ell') \in C, \ \forall t$$
+$$
+
+x_{\ell t} + x_{\ell' t} \le 1 \quad \forall (\ell, \ell') \in C, \ \forall t
+
+$$
 
 The objective minimizes a weighted measure of scheduling delay — equipment with higher urgency weight $w_\ell$ is penalized more heavily for being pushed later into the horizon:
 
-$$\min \sum_{\ell} \sum_{t} w_\ell \cdot t \cdot x_{\ell t}$$
+$$
+
+\min \sum_{\ell} \sum_{t} w_\ell \cdot t \cdot x_{\ell t}
+
+$$
 
 The whole model is a compact Mixed-Integer Linear Program, and the hard engineering work — determining which equipment pairs are actually unsafe to take out together — lives entirely in building the set $C$ upfront, not in the optimization model itself.
 

@@ -39,19 +39,34 @@ hubCluster: humanitarian
 
 هدف، کمینه‌کردن مجموع موجودی انباشته‌ی وزن‌دار است؛ یعنی هر چه دسته حیاتی‌تر باشد، ماندنش در صف جریمه‌ی سنگین‌تری دارد:
 
-$$\min \sum_{c \in C}\sum_{t \in T} w_c \, b_{c,t}$$
+$$
+\min \sum_{c \in C}\sum_{t \in T} w_c \, b_{c,t}
+
+$$
 
 موجودی هر دسته، از موازنه‌ی ورودی و خروجی به دست می‌آید:
 
-$$b_{c,t} = b_{c,t-1} + a_{c,t} - \sum_{s \in S} x_{c,s,t} \qquad \forall c \in C,\ t \in T$$
+$$
+
+b_{c,t} = b_{c,t-1} + a_{c,t} - \sum_{s \in S} x_{c,s,t} \qquad \forall c \in C,\ t \in T
+
+$$
 
 ظرفیت هر ایستگاه، فقط وقتی فعال است که آن ایستگاه به همان دسته اختصاص یافته باشد:
 
-$$x_{c,s,t} \le \mu_s \, z_{s,c,t} \qquad \forall c \in C,\ s \in S,\ t \in T$$
+$$
+
+x_{c,s,t} \le \mu_s \, z_{s,c,t} \qquad \forall c \in C,\ s \in S,\ t \in T
+
+$$
 
 هر ایستگاه، در هر بازه، حداکثر یک دسته را می‌پذیرد و فقط در چارچوب صلاحیتش کار می‌کند:
 
-$$\sum_{c \in C} z_{s,c,t} \le 1 \qquad \forall s \in S,\ t \in T \qquad\qquad z_{s,c,t} \le \delta_{s,c} \qquad \forall s,c,t$$
+$$
+
+\sum_{c \in C} z_{s,c,t} \le 1 \qquad \forall s \in S,\ t \in T \qquad\qquad z_{s,c,t} \le \delta_{s,c} \qquad \forall s,c,t
+
+$$
 
 ## ظرفیت کار آکادمیک و پژوهشی
 

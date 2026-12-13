@@ -30,19 +30,30 @@ The set of all these solutions is the Pareto frontier. This article's goal isn't
 
 The base model has two linear objective functions:
 
-$$ Z_1(x) = \sum_i c_i x_i \qquad Z_2(x) = \sum_i e_i x_i $$
+$$
+Z_1(x) = \sum_i c_i x_i \qquad Z_2(x) = \sum_i e_i x_i
+
+$$
 
 The $x_i$ are the problem's decision variables. $c_i$ and $e_i$ are coefficients for two different criteria — say, cost and pollutant emissions. The constraint set $x \in \mathcal{X}$ captures the problem's physical limits.
 
 In the epsilon-constraint method, the first objective is minimized while the second becomes a capped constraint:
 
-$$ \min_{x \in \mathcal{X}} Z_1(x) \quad \text{s.t.} \quad Z_2(x) \le \varepsilon $$
+$$
+
+\min_{x \in \mathcal{X}} Z_1(x) \quad \text{s.t.} \quad Z_2(x) \le \varepsilon
+
+$$
 
 By sweeping $\varepsilon$ across the range between the minimum and maximum possible $Z_2$, the model is re-solved each time. Every solve produces one point of the Pareto frontier. The number of points depends on how many $\varepsilon$ values get tried.
 
 One key detail is filtering the results. Some collected solutions may be dominated by another one, especially in integer problems. Before the final frontier is drawn, a dominance check must run over the whole set:
 
-$$ x \text{ dominates } y \iff Z_1(x) \le Z_1(y) \text{ and } Z_2(x) \le Z_2(y) \text{, with at least one strict inequality} $$
+$$
+
+x \text{ dominates } y \iff Z_1(x) \le Z_1(y) \text{ and } Z_2(x) \le Z_2(y) \text{, with at least one strict inequality}
+
+$$
 
 Only solutions with no dominance against them survive into the final Pareto frontier.
 
@@ -50,11 +61,11 @@ Only solutions with no dominance against them survive into the final Pareto fron
 
 ## A Numerical Example
 
-A small manufacturing unit makes two products. Product one costs $50 to produce and emits 30 kg of carbon per unit. Product two is pricier, at $80, but emits only 10 kg. Labor capacity caps twice the units of product one plus three times the units of product two at 60 hours. A delivery commitment also requires at least 20 total units produced.
+A small manufacturing unit makes two products. Product one costs \$50 to produce and emits 30 kg of carbon per unit. Product two is pricier, at \$80, but emits only 10 kg. Labor capacity caps twice the units of product one plus three times the units of product two at 60 hours. A delivery commitment also requires at least 20 total units produced.
 
 Sweeping $\varepsilon$ over the emissions cap produces part of the Pareto frontier below:
 
-| Product 1 units | Product 2 units | Total cost ($) | Total emissions (kg) |
+| Product 1 units | Product 2 units | Total cost (\$) | Total emissions (kg) |
 |---|---|---|---|
 | 20 | 0 | 1000 | 600 |
 | 15 | 5 | 1150 | 500 |
@@ -62,7 +73,7 @@ Sweeping $\varepsilon$ over the emissions cap produces part of the Pareto fronti
 | 5 | 15 | 1450 | 300 |
 | 0 | 20 | 1600 | 200 |
 
-This table is the Pareto frontier itself, not a single answer. The decision-maker can now pick how much extra cost is worth paying for each cut in emissions. In this example, every 100 kg emissions cut costs exactly $150 more — a fixed, linear exchange rate.
+This table is the Pareto frontier itself, not a single answer. The decision-maker can now pick how much extra cost is worth paying for each cut in emissions. In this example, every 100 kg emissions cut costs exactly \$150 more — a fixed, linear exchange rate.
 
 ## Room for Academic Work
 

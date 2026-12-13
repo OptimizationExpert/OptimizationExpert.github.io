@@ -18,13 +18,20 @@ The practical question is: how can you obtain this entire frontier systematicall
 
 The most common approach people try first is to combine the two objectives into a single weighted function:
 
-$$\min \; w_1 f_1(x) + w_2 f_2(x)$$
+$$
+\min \; w_1 f_1(x) + w_2 f_2(x)
+
+$$
 
 This method is simple, but it has two important weaknesses. First, choosing the weights ($w_1$, $w_2$) is arbitrary, and it isn't clear which weight ratio produces which point on the Pareto frontier. Second, and more importantly, if the Pareto frontier is **non-convex**, no combination of weights can find the concave (indented) portions of the frontier — those points simply "aren't visible" to this method at all.
 Every time the relative importance of the objectives changes, the problem has to be solved all over again.
 The epsilon-constraint method sidesteps this problem. The idea is: instead of combining the two objectives, optimize only one of them, and turn the other into a **constraint**:
 
-$$\max \; f_1(x) \quad \text{s.t.} \quad f_2(x) \geq \varepsilon,\ \ x \in \mathcal{X}$$
+$$
+
+\max \; f_1(x) \quad \text{s.t.} \quad f_2(x) \geq \varepsilon,\ \ x \in \mathcal{X}
+
+$$
 
 By gradually sweeping $\varepsilon$ across the feasible range of $f_2$, each solve produces a new point on the Pareto frontier — including points the weighted-sum method is incapable of finding.
 
@@ -32,21 +39,45 @@ By gradually sweeping $\varepsilon$ across the feasible range of $f_2$, each sol
 
 To keep this idea from staying abstract, let's solve a complete nonlinear example. We have two decision variables:
 
-$$x_1, x_2 \in \mathbb{R}$$
+$$
+
+x_1, x_2 \in \mathbb{R}
+
+$$
 
 and two conflicting objective functions:
 
-$$\text{of}_1 = 4x_1 - 0.5x_2^2$$
+$$
 
-$$\text{of}_2 = -x_1^2 + 5x_2$$
+\text{of}_1 = 4x_1 - 0.5x_2^2
+
+$$
+
+$$
+
+\text{of}_2 = -x_1^2 + 5x_2
+
+$$
 
 with the following constraints:
 
-$$2x_1 + 3x_2 \leq 10$$
+$$
 
-$$2x_1 - x_2 \geq 0$$
+2x_1 + 3x_2 \leq 10
 
-$$1 \leq x_1 \leq 2, \quad 1 \leq x_2 \leq 3$$
+$$
+
+$$
+
+2x_1 - x_2 \geq 0
+
+$$
+
+$$
+
+1 \leq x_1 \leq 2, \quad 1 \leq x_2 \leq 3
+
+$$
 
 Since both objective functions contain a quadratic term ($x_1^2$ and $x_2^2$), this is a **nonlinear programming** (NLP) problem, not a simple linear one.
 
@@ -58,7 +89,11 @@ Since both objective functions contain a quadratic term ($x_1^2$ and $x_2^2$), t
 
 3. Divide the resulting range for $\text{of}_2$ into any number of equal steps (say, 21 points); for each value of $\varepsilon$, solve the following problem:
 
-$$\max \; \text{of}_1 \quad \text{s.t.} \quad \text{of}_2 \geq \varepsilon$$
+$$
+
+\max \; \text{of}_1 \quad \text{s.t.} \quad \text{of}_2 \geq \varepsilon
+
+$$
 
 Each solve of this problem gives a new point on the Pareto frontier. Putting all these points together builds the entire frontier.
 

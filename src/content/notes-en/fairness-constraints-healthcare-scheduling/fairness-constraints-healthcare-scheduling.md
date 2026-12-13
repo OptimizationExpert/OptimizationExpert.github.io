@@ -33,19 +33,34 @@ Let $i \in N$ denote the set of nurses, and $t \in T$ the set of shifts in the p
 
 Each nurse's weighted workload is defined as:
 
-$$ L_i = \sum_{t \in T} w_t\, x_{i,t} \qquad \forall i \in N $$
+$$
+L_i = \sum_{t \in T} w_t\, x_{i,t} \qquad \forall i \in N
+
+$$
 
 Two auxiliary variables, $z_{max}$ and $z_{min}$, track the highest and lowest workload across all nurses:
 
-$$ z_{max} \geq L_i, \qquad z_{min} \leq L_i \qquad \forall i \in N $$
+$$
+
+z_{max} \geq L_i, \qquad z_{min} \leq L_i \qquad \forall i \in N
+
+$$
 
 The fairness constraint bounds the gap between these two by a management-chosen threshold $\Delta$:
 
-$$ z_{max} - z_{min} \leq \Delta $$
+$$
+
+z_{max} - z_{min} \leq \Delta
+
+$$
 
 This constraint usually sits alongside the standard shift-coverage requirement:
 
-$$ \sum_{i \in N} x_{i,t} = R_t \qquad \forall t \in T $$
+$$
+
+\sum_{i \in N} x_{i,t} = R_t \qquad \forall t \in T
+
+$$
 
 The objective function can take a few forms. One option directly minimizes $z_{max} - z_{min}$, shrinking the inequality as far as possible. A second option keeps cost or staff reassignment as the primary objective, with fairness held fixed at a bound $\Delta$. The choice between these two depends on hospital management policy.
 

@@ -37,29 +37,56 @@ hubCluster: health
 
 متغیر تصمیم اصلی مدل، یک متغیر دودویی است. اگر پزشک $p$ در روز $d$ شیفت $s$ را کار کند، مقدار آن یک می‌شود:
 
-$$x_{p,d,s} \in \{0,1\} \quad \forall p \in P,\, d \in D,\, s \in \{\text{صبح}, \text{عصر}, \text{شب}\}$$
+$$
+x_{p,d,s} \in \{0,1\} \quad \forall p \in P,\, d \in D,\, s \in \{\text{صبح}, \text{عصر}, \text{شب}\}
+
+$$
 
 هدف مدل، کمینه‌کردن کمبود نیرو و نابرابری شیفت‌های شب بین پزشکان است:
 
-$$\min \sum_{d,s} u_{d,s} + \lambda \sum_{p} \left| N_p - \bar{N} \right|$$
+$$
+
+\min \sum_{d,s} u_{d,s} + \lambda \sum_{p} \left| N_p - \bar{N} \right|
+
+$$
 
 که در آن $u_{d,s}$ کمبود نیروی شیفت $s$ در روز $d$ است، و $N_p$ تعداد شب‌های کاری پزشک $p$ است. اولین قید، پوشش هر شیفت را تضمین می‌کند:
 
-$$\sum_{p} x_{p,d,s} + u_{d,s} \geq r_{d,s} \quad \forall d,s$$
+$$
+
+\sum_{p} x_{p,d,s} + u_{d,s} \geq r_{d,s} \quad \forall d,s
+
+$$
 
 هر پزشک در هر روز حداکثر یک شیفت می‌گیرد:
 
-$$\sum_{s} x_{p,d,s} \leq 1 \quad \forall p,d$$
+$$
+
+\sum_{s} x_{p,d,s} \leq 1 \quad \forall p,d
+
+$$
 
 مهم‌ترین قید مدل، قید استراحت است. اگر پزشکی شب کار کرده، نباید فردای همان روز صبح یا عصر هم کشیک باشد:
 
-$$x_{p,d,\text{شب}} + x_{p,d+1,\text{صبح}} \leq 1 \quad \forall p,d$$
+$$
 
-$$x_{p,d,\text{شب}} + x_{p,d+1,\text{عصر}} \leq 1 \quad \forall p,d$$
+x_{p,d,\text{شب}} + x_{p,d+1,\text{صبح}} \leq 1 \quad \forall p,d
+
+$$
+
+$$
+
+x_{p,d,\text{شب}} + x_{p,d+1,\text{عصر}} \leq 1 \quad \forall p,d
+
+$$
 
 و در نهایت، تعداد شب‌های پیاپی هر پزشک در هر بازه سه‌روزه محدود می‌شود:
 
-$$\sum_{k=d}^{d+2} x_{p,k,\text{شب}} \leq 2 \quad \forall p,d$$
+$$
+
+\sum_{k=d}^{d+2} x_{p,k,\text{شب}} \leq 2 \quad \forall p,d
+
+$$
 
 ## ظرفیت کار آکادمیک/پژوهشی
 

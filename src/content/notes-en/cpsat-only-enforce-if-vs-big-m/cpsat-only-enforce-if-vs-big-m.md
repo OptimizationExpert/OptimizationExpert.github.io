@@ -20,7 +20,10 @@ A company like Siemens Energy has thousands of conditional constraints of exactl
 
 Suppose the binary variable $y$ indicates whether a constraint is active. The linear expression $a^\top x \le b$ should only hold when $y=1$. The Big-M method writes this as:
 
-$$a^\top x \le b + M (1 - y)$$
+$$
+a^\top x \le b + M (1 - y)
+
+$$
 
 When $y=1$, the term $M(1-y)$ becomes zero and the original constraint holds. When $y=0$, the right-hand side grows by $M$. If $M$ is large enough, the constraint becomes effectively inactive. This is exactly where the problem lies: the phrase "large enough" is a manual judgment call, not a mathematical fact.
 
@@ -30,7 +33,11 @@ If $M$ is chosen smaller than necessary, some correct solutions are incorrectly 
 
 The CP-SAT solver has a native mechanism for exactly this need, called reification. Instead of adding a large number, the constraint is tied directly to a logical variable:
 
-$$(a^\top x \le b) \iff \text{enforced when } y=1$$
+$$
+
+(a^\top x \le b) \iff \text{enforced when } y=1
+
+$$
 
 In code, this is exactly one line: `model.add(expr <= b).only_enforce_if(y)`. When $y$ is zero, the solver ignores the constraint entirely, with no large number entering the model at all. There's no parameter to tune, and no risk of choosing the wrong bound.
 

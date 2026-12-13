@@ -28,15 +28,26 @@ Suppose the master roll's width is $W$. Customers want $m$ different custom widt
 
 The variable $a_{ip}$ indicates how many pieces of width $i$ pattern $p$ produces. These patterns must respect the roll's capacity constraint:
 
-$$ \sum_{i=1}^{m} w_i\, a_{ip} \le W \qquad \forall p \in P $$
+$$
+\sum_{i=1}^{m} w_i\, a_{ip} \le W \qquad \forall p \in P
+
+$$
 
 The decision variable $x_p$ is the number of rolls cut with pattern $p$. The model's objective is to minimize the total number of master rolls used:
 
-$$ \min \sum_{p \in P} x_p $$
+$$
+
+\min \sum_{p \in P} x_p
+
+$$
 
 Every order must also be fully met:
 
-$$ \sum_{p \in P} a_{ip}\, x_p \ge d_i \qquad \forall i = 1,\ldots,m $$
+$$
+
+\sum_{p \in P} a_{ip}\, x_p \ge d_i \qquad \forall i = 1,\ldots,m
+
+$$
 
 The variables $x_p$ must be non-negative integers. This is the standard version of the one-dimensional cutting stock problem. In the scientific literature, it's also called the set-covering model.
 

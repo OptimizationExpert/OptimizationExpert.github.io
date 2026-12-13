@@ -34,15 +34,26 @@ Dialysis and chemotherapy patients in many countries need several round trips a 
 
 Suppose there are $n$ trip requests. Request $i$ has a pickup node $i$ and a corresponding drop-off node $n+i$. Let $K$ be the set of vehicles. The binary variable $x_{ijk}$ equals one if vehicle $k$ travels directly from node $i$ to node $j$.
 
-$$ \min \sum_{k \in K} \sum_{i} \sum_{j} c_{ij}\, x_{ijk} $$
+$$
+\min \sum_{k \in K} \sum_{i} \sum_{j} c_{ij}\, x_{ijk}
+
+$$
 
 The objective minimizes the total cost or distance traveled by all vehicles. The defining feature of dial-a-ride is the pairing constraint: if vehicle $k$ picks up passenger $i$, the same vehicle must also take them to destination $n+i$.
 
-$$ \sum_{j} x_{ijk} = \sum_{j} x_{(n+i)jk} \qquad \forall i, \forall k $$
+$$
+
+\sum_{j} x_{ijk} = \sum_{j} x_{(n+i)jk} \qquad \forall i, \forall k
+
+$$
 
 This ensures a passenger is not transferred to another vehicle mid-trip. The second constraint controls each passenger's maximum ride time. The variable $T_i$ is the time the vehicle reaches node $i$.
 
-$$ T_{n+i} - T_i \le L_i \qquad \forall i $$
+$$
+
+T_{n+i} - T_i \le L_i \qquad \forall i
+
+$$
 
 This inequality limits the time between pickup and drop-off to $L_i$. The stricter this limit, the fewer patients can share a ride. Finding the balance between cost and passenger comfort is the model's main challenge.
 

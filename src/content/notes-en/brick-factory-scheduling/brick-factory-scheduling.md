@@ -24,25 +24,48 @@ The horizon consists of days $d \in \{0, 1, \dots, H-1\}$. The set of orders is 
 
 We define two families of binary variables:
 
-$$\text{start}_{o,d} \in \{0,1\} \quad \text{(order } o \text{ starts on day } d\text{)}$$
+$$
+\text{start}_{o,d} \in \{0,1\} \quad \text{(order } o \text{ starts on day } d\text{)}
 
-$$\text{occupy}_{o,d} \in \{0,1\} \quad \text{(order } o \text{ is active on day } d\text{)}$$
+$$
+
+$$
+
+\text{occupy}_{o,d} \in \{0,1\} \quad \text{(order } o \text{ is active on day } d\text{)}
+
+$$
 
 **Constraint 1: each order has exactly one start day:**
 
-$$\sum_{d} \text{start}_{o,d} = 1 \quad \forall o \in O$$
+$$
+
+\sum_{d} \text{start}_{o,d} = 1 \quad \forall o \in O
+
+$$
 
 **Constraint 2: linking start to occupancy.** If order $o$ starts on day $d$, occupancy must be recorded for all of the next $\ell_o$ days:
 
-$$\text{occupy}_{o,d'} \geq \text{start}_{o,d} \quad \forall d \leq d' \leq d+\ell_o-1$$
+$$
+
+\text{occupy}_{o,d'} \geq \text{start}_{o,d} \quad \forall d \leq d' \leq d+\ell_o-1
+
+$$
 
 **Constraint 3: actual run length.** The total number of occupied days must equal the order's duration exactly:
 
-$$\sum_{d} \text{occupy}_{o,d} = \ell_o \quad \forall o \in O$$
+$$
+
+\sum_{d} \text{occupy}_{o,d} = \ell_o \quad \forall o \in O
+
+$$
 
 **Constraint 4: daily capacity.** On each day, the total consumption of active orders must not exceed that day's capacity:
 
-$$\sum_{o \in O} r_o \cdot \text{occupy}_{o,d} \leq c_d \quad \forall d$$
+$$
+
+\sum_{o \in O} r_o \cdot \text{occupy}_{o,d} \leq c_d \quad \forall d
+
+$$
 
 These four families of constraints are exactly what is implemented in the Python/CP-SAT code.
 

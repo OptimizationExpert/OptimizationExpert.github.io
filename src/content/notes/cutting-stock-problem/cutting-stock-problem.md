@@ -30,15 +30,26 @@ relatedNotes: ["economic-lot-scheduling-problem", "carbon-constrained-lot-sizing
 
 متغیر $a_{ip}$ نشان می‌دهد الگوی $p$ چند قطعه از عرض $i$ تولید می‌کند. این الگوها باید قید ظرفیت رول را رعایت کنند:
 
-$$ \sum_{i=1}^{m} w_i\, a_{ip} \le W \qquad \forall p \in P $$
+$$
+\sum_{i=1}^{m} w_i\, a_{ip} \le W \qquad \forall p \in P
+
+$$
 
 متغیر تصمیم $x_p$ تعداد رول‌هایی است که با الگوی $p$ برش می‌خورند. هدف مدل، کمینه‌کردن تعداد کل رول‌های اصلی مصرفی است:
 
-$$ \min \sum_{p \in P} x_p $$
+$$
+
+\min \sum_{p \in P} x_p
+
+$$
 
 هر سفارش هم باید کامل تأمین شود:
 
-$$ \sum_{p \in P} a_{ip}\, x_p \ge d_i \qquad \forall i = 1,\ldots,m $$
+$$
+
+\sum_{p \in P} a_{ip}\, x_p \ge d_i \qquad \forall i = 1,\ldots,m
+
+$$
 
 متغیرهای $x_p$ باید عدد صحیح و نامنفی باشند. این مدل، نسخه استاندارد مسئله برش بهینه یک‌بعدی است. در ادبیات علمی، به آن مدل پوشش ستونی یا Set-Covering هم می‌گویند.
 

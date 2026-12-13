@@ -59,27 +59,51 @@ $$
 \text{s.t.} \quad & g(x) \le 0\\
 & h(x) = 0
 \end{aligned}
+
 $$
 
 در این فرم، $g(x)\le0$ خلاصه‌ی $m$ قید نامساوی $g_i(x)\le0$ است و $h(x)=0$ هم خلاصه‌ی $p$ قید تساوی $h_j(x)=0$ است. طبق قرارداد این مطلب، هر قید نامساوی یک ضریب $\mu_i \ge 0$ می‌گیرد. هر قید تساوی هم یک ضریب آزاد $\lambda_j$ می‌گیرد. تابع لاگرانژ این مسئله چنین است.
 
-$$L(x,\mu,\lambda) = f(x) + \sum_{i=1}^{m}\mu_i\, g_i(x) + \sum_{j=1}^{p}\lambda_j\, h_j(x)$$
+$$
+\begin{aligned}
+&
+L(x,\mu,\lambda) = f(x) + \sum_{i=1}^{m}\mu_i\, g_i(x)\\
+&+\,\sum_{j=1}^{p}\lambda_j\, h_j(x)
+
+\end{aligned}
+$$
 
 یک نقطه‌ی $x^*$ شرایط KKT را برآورده می‌کند، اگر چهار دسته شرط زیر هم‌زمان برقرار باشند.
 
-$$\nabla f(x^*) + \sum_{i=1}^{m}\mu_i \nabla g_i(x^*) + \sum_{j=1}^{p}\lambda_j \nabla h_j(x^*) = 0$$
+$$
+
+\nabla f(x^*) + \sum_{i=1}^{m}\mu_i \nabla g_i(x^*) + \sum_{j=1}^{p}\lambda_j \nabla h_j(x^*) = 0
+
+$$
 
 این شرط اول، ایستایی یا stationarity نام دارد. می‌گوید در نقطه‌ی بهینه، گرادیان تابع هدف دقیقاً با ترکیبی از گرادیان قیدها خنثی می‌شود. همان چیزی است که در تصویر بالای مطلب دیدید؛ دو بردار گرادیان، در نقطه‌ی بهینه هم‌راستا می‌شوند.
 
-$$g_i(x^*)\le 0,\qquad h_j(x^*)=0 \qquad \forall i,j$$
+$$
+
+g_i(x^*)\le 0,\qquad h_j(x^*)=0 \qquad \forall i,j
+
+$$
 
 شرط دوم، شدنی‌بودن اولیه است. نقطه باید همه‌ی قیدهای اصلی مسئله را رعایت کند.
 
-$$\mu_i \ge 0 \qquad \forall i$$
+$$
+
+\mu_i \ge 0 \qquad \forall i
+
+$$
 
 شرط سوم، شدنی‌بودن دوگان است. فقط قیدهای نامساوی ضریب نامنفی می‌گیرند، چون فرم استاندارد جهت نامساوی را مشخص کرده است.
 
-$$\mu_i\, g_i(x^*) = 0 \qquad \forall i$$
+$$
+
+\mu_i\, g_i(x^*) = 0 \qquad \forall i
+
+$$
 
 شرط چهارم، Complementary Slackness یا مکملی است. اگر قید نامساوی غیرفعال باشد، ضریب آن صفر است. قید فعال می‌تواند ضریب مثبت یا صفر داشته باشد. دقیقاً همین چهار شرط، ستون فقرات پنج مثال زیر هستند.
 
@@ -87,25 +111,50 @@ $$\mu_i\, g_i(x^*) = 0 \qquad \forall i$$
 
 نزدیک‌ترین نقطه به $(3,2)$ را با قید $x+y\le4$ و $x,y\ge0$ پیدا کنید. نقطه‌ی بدون قید یعنی $(3,2)$ خودش $x+y=5$ دارد، پس شدنی نیست.
 
-$$\min_{x,y}\ (x-3)^2+(y-2)^2 \quad \text{s.t.}\quad x+y\le4\ (\mu_1),\quad x\ge0\ (\mu_2),\quad y\ge0\ (\mu_3)$$
+$$
+\begin{aligned}
+\min_{x,y}\ (x-3)^2+(y-2)^2\\
+&\text{s.t.}\quad x+y\le4\ (\mu_1),\quad x\ge0\ (\mu_2),\quad y\ge0\ (\mu_3)
+\end{aligned}
+$$
 
-$$L = (x-3)^2+(y-2)^2+\mu_1(x+y-4)-\mu_2x-\mu_3y$$
+$$
+
+L = (x-3)^2+(y-2)^2+\mu_1(x+y-4)-\mu_2x-\mu_3y
+
+$$
 
 **۱. ایستایی:**
 
-$$2(x-3)+\mu_1-\mu_2=0,\qquad 2(y-2)+\mu_1-\mu_3=0$$
+$$
+
+2(x-3)+\mu_1-\mu_2=0,\qquad 2(y-2)+\mu_1-\mu_3=0
+
+$$
 
 **۲. شدنی‌بودن اولیه:**
 
-$$x+y\le4,\qquad x\ge0,\qquad y\ge0$$
+$$
+
+x+y\le4,\qquad x\ge0,\qquad y\ge0
+
+$$
 
 **۳. شدنی‌بودن دوگان:**
 
-$$\mu_1\ge0,\qquad \mu_2\ge0,\qquad \mu_3\ge0$$
+$$
+
+\mu_1\ge0,\qquad \mu_2\ge0,\qquad \mu_3\ge0
+
+$$
 
 **۴. Complementary Slackness:**
 
-$$\mu_1(x+y-4)=0,\qquad \mu_2x=0,\qquad \mu_3y=0$$
+$$
+
+\mu_1(x+y-4)=0,\qquad \mu_2x=0,\qquad \mu_3y=0
+
+$$
 
 **چطور حل می‌کنیم:** چون نقطه‌ی بدون قید در ناحیه‌ی مثبت $x,y$ قرار دارد، فرض می‌کنیم $x,y>0$ و در نتیجه $\mu_2=\mu_3=0$. همچنین فرض می‌کنیم قید $x+y\le4$ فعال است. با این دو فرض، ایستایی می‌دهد $x-3=y-2$، یعنی $x=y+1$. جای‌گذاری در $x+y=4$ نتیجه می‌دهد $y=1.5$ و $x=2.5$. سپس $\mu_1=6-2x=1$.
 
@@ -115,27 +164,61 @@ $$\mu_1(x+y-4)=0,\qquad \mu_2x=0,\qquad \mu_3y=0$$
 
 در یک شبکه‌ی سه‌گرهی $S$، $A$ و $T$، هزینه‌ی یال $S\to A$ برابر ۲، یال $A\to T$ برابر ۳ و یال مستقیم $S\to T$ برابر ۷ است. هدف، پیدا کردن کوتاه‌ترین مسیر از $S$ به $T$ است.
 
-$$\min\ 2y_{SA}+3y_{AT}+7y_{ST}$$
+$$
 
-$$\text{s.t.}\quad \underbrace{y_{SA}+y_{ST}=1}_{(\lambda_S)},\quad \underbrace{y_{SA}-y_{AT}=0}_{(\lambda_A)},\quad \underbrace{y_{AT}+y_{ST}=1}_{(\lambda_T)},\quad y\ge0\ (\mu_{SA},\mu_{AT},\mu_{ST})$$
+\min\ 2y_{SA}+3y_{AT}+7y_{ST}
 
-$$L=2y_{SA}+3y_{AT}+7y_{ST}+\lambda_S(1-y_{SA}-y_{ST})+\lambda_A(y_{SA}-y_{AT})+\lambda_T(y_{AT}+y_{ST}-1)-\mu_{SA}y_{SA}-\mu_{AT}y_{AT}-\mu_{ST}y_{ST}$$
+$$
+
+$$
+\begin{aligned}
+&\text{s.t.}\quad \underbrace{y_{SA}+y_{ST}=1}_{(\lambda_S)},\\
+&\underbrace{y_{SA}-y_{AT}=0}_{(\lambda_A)},\\
+&\underbrace{y_{AT}+y_{ST}=1}_{(\lambda_T)},\\
+&y\ge0\ (\mu_{SA},\mu_{AT},\mu_{ST})
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+&
+L=2y_{SA}+3y_{AT}+7y_{ST}+\lambda_S(1-y_{SA}-y_{ST})+\lambda_A(y_{SA}-y_{AT})\\
+&+\,\lambda_T(y_{AT}+y_{ST}-1)-\mu_{SA}y_{SA}-\mu_{AT}y_{AT}-\mu_{ST}y_{ST}
+
+\end{aligned}
+$$
 
 **۱. ایستایی** (برای هر یال $(i,j)$، ضریب آن به‌صورت $c_{ij}+\lambda_i-\lambda_j-\mu_{ij}=0$ درمی‌آید):
 
-$$2+\lambda_S-\lambda_A-\mu_{SA}=0,\qquad 3+\lambda_A-\lambda_T-\mu_{AT}=0,\qquad 7+\lambda_S-\lambda_T-\mu_{ST}=0$$
+$$
+
+2+\lambda_S-\lambda_A-\mu_{SA}=0,\qquad 3+\lambda_A-\lambda_T-\mu_{AT}=0,\qquad 7+\lambda_S-\lambda_T-\mu_{ST}=0
+
+$$
 
 **۲. شدنی‌بودن اولیه:**
 
-$$y_{SA}+y_{ST}=1,\qquad y_{SA}-y_{AT}=0,\qquad y_{AT}+y_{ST}=1,\qquad y\ge0$$
+$$
+
+y_{SA}+y_{ST}=1,\qquad y_{SA}-y_{AT}=0,\qquad y_{AT}+y_{ST}=1,\qquad y\ge0
+
+$$
 
 **۳. شدنی‌بودن دوگان:**
 
-$$\mu_{SA}\ge0,\qquad \mu_{AT}\ge0,\qquad \mu_{ST}\ge0$$
+$$
+
+\mu_{SA}\ge0,\qquad \mu_{AT}\ge0,\qquad \mu_{ST}\ge0
+
+$$
 
 **۴. Complementary Slackness:**
 
-$$\mu_{SA}y_{SA}=0,\qquad \mu_{AT}y_{AT}=0,\qquad \mu_{ST}y_{ST}=0$$
+$$
+
+\mu_{SA}y_{SA}=0,\qquad \mu_{AT}y_{AT}=0,\qquad \mu_{ST}y_{ST}=0
+
+$$
 
 **چطور حل می‌کنیم:** سه معادله‌ی تعادل جریان به هم وابسته‌اند، پس یکی را مرجع می‌گیریم: $\lambda_S=0$. حدس می‌زنیم مسیر $S\to A\to T$ بهینه است، یعنی $y_{SA}=y_{AT}=1$ و $y_{ST}=0$. چون $y_{SA}>0$ است، Complementary Slackness $\mu_{SA}=0$ را اجبار می‌کند. جای‌گذاری در معادله‌ی اول می‌دهد $\lambda_A=2$.
 
@@ -145,25 +228,49 @@ $$\mu_{SA}y_{SA}=0,\qquad \mu_{AT}y_{AT}=0,\qquad \mu_{ST}y_{ST}=0$$
 
 کمینه‌کردن $x^2+y^2$ را با قید تساوی $x+2y=6$ و قید نامساوی $x\ge1$ در نظر بگیرید.
 
-$$\min_{x,y}\ x^2+y^2\quad\text{s.t.}\quad \underbrace{x+2y=6}_{(\lambda)},\qquad \underbrace{x\ge1}_{(\mu)}$$
+$$
 
-$$L=x^2+y^2+\lambda(x+2y-6)+\mu(1-x)$$
+\min_{x,y}\ x^2+y^2\quad\text{s.t.}\quad \underbrace{x+2y=6}_{(\lambda)},\qquad \underbrace{x\ge1}_{(\mu)}
+
+$$
+
+$$
+
+L=x^2+y^2+\lambda(x+2y-6)+\mu(1-x)
+
+$$
 
 **۱. ایستایی:**
 
-$$2x+\lambda-\mu=0,\qquad 2y+2\lambda=0$$
+$$
+
+2x+\lambda-\mu=0,\qquad 2y+2\lambda=0
+
+$$
 
 **۲. شدنی‌بودن اولیه:**
 
-$$x+2y=6,\qquad x\ge1$$
+$$
+
+x+2y=6,\qquad x\ge1
+
+$$
 
 **۳. شدنی‌بودن دوگان:**
 
-$$\mu\ge0$$
+$$
+
+\mu\ge0
+
+$$
 
 **۴. Complementary Slackness:**
 
-$$\mu(1-x)=0$$
+$$
+
+\mu(1-x)=0
+
+$$
 
 **چطور حل می‌کنیم:** ابتدا فرض می‌کنیم قید نامساوی فعال است، یعنی $x=1$. از قید تساوی، $y=2.5$ به دست می‌آید. از ایستایی دوم، $\lambda=-2.5$. جای‌گذاری در ایستایی اول می‌دهد $\mu=2(1)+(-2.5)=-0.5$. این عدد منفی است و شدنی دوگان را نقض می‌کند، پس این فرض رد می‌شود.
 
@@ -173,25 +280,49 @@ $$\mu(1-x)=0$$
 
 کمینه‌کردن فاصله تا نقطه‌ی $(4,4)$ را با دو قید $x+y\le4$ و $x\le1$ در نظر بگیرید.
 
-$$\min_{x,y}\ (x-4)^2+(y-4)^2\quad\text{s.t.}\quad \underbrace{x+y\le4}_{(\mu_1)},\quad \underbrace{x\le1}_{(\mu_2)}$$
+$$
 
-$$L=(x-4)^2+(y-4)^2+\mu_1(x+y-4)+\mu_2(x-1)$$
+\min_{x,y}\ (x-4)^2+(y-4)^2\quad\text{s.t.}\quad \underbrace{x+y\le4}_{(\mu_1)},\quad \underbrace{x\le1}_{(\mu_2)}
+
+$$
+
+$$
+
+L=(x-4)^2+(y-4)^2+\mu_1(x+y-4)+\mu_2(x-1)
+
+$$
 
 **۱. ایستایی:**
 
-$$2(x-4)+\mu_1+\mu_2=0,\qquad 2(y-4)+\mu_1=0$$
+$$
+
+2(x-4)+\mu_1+\mu_2=0,\qquad 2(y-4)+\mu_1=0
+
+$$
 
 **۲. شدنی‌بودن اولیه:**
 
-$$x+y\le4,\qquad x\le1$$
+$$
+
+x+y\le4,\qquad x\le1
+
+$$
 
 **۳. شدنی‌بودن دوگان:**
 
-$$\mu_1\ge0,\qquad \mu_2\ge0$$
+$$
+
+\mu_1\ge0,\qquad \mu_2\ge0
+
+$$
 
 **۴. Complementary Slackness:**
 
-$$\mu_1(x+y-4)=0,\qquad \mu_2(x-1)=0$$
+$$
+
+\mu_1(x+y-4)=0,\qquad \mu_2(x-1)=0
+
+$$
 
 **چطور حل می‌کنیم:** نقطه‌ی بدون قید $(4,4)$ هر دو قید را نقض می‌کند، پس باید حدس زد کدام قید یا قیدها فعال‌اند. فرض «هیچ‌کدام فعال نیست» جواب $x=y=4$ را می‌دهد که شدنی اولیه را نقض می‌کند. فرض «فقط $x+y\le4$ فعال است» جواب $x=y=2$ را می‌دهد که از قید $x\le1$ عبور می‌کند. فرض «فقط $x\le1$ فعال است» هم جواب $x=1,\,y=4$ را می‌دهد که از $x+y\le4$ عبور می‌کند.
 
@@ -201,25 +332,50 @@ $$\mu_1(x+y-4)=0,\qquad \mu_2(x-1)=0$$
 
 کمینه‌کردن $(x-2)^2-(y-1)^2$ را با قیدهای $x+y\le3$ و $x,y\ge0$ در نظر بگیرید. این تابع هدف در جهت $y$ مقعر است، پس کل مسئله غیرمحدب است.
 
-$$\min_{x,y}\ (x-2)^2-(y-1)^2\quad\text{s.t.}\quad \underbrace{x+y\le3}_{(\mu_1)},\quad \underbrace{x\ge0}_{(\mu_2)},\quad \underbrace{y\ge0}_{(\mu_3)}$$
+$$
+\begin{aligned}
+\min_{x,y}\ (x-2)^2-(y-1)^2\\
+&\text{s.t.}\quad \underbrace{x+y\le3}_{(\mu_1)},\quad \underbrace{x\ge0}_{(\mu_2)},\quad \underbrace{y\ge0}_{(\mu_3)}
+\end{aligned}
+$$
 
-$$L=(x-2)^2-(y-1)^2+\mu_1(x+y-3)-\mu_2x-\mu_3y$$
+$$
+
+L=(x-2)^2-(y-1)^2+\mu_1(x+y-3)-\mu_2x-\mu_3y
+
+$$
 
 **۱. ایستایی:**
 
-$$2(x-2)+\mu_1-\mu_2=0,\qquad -2(y-1)+\mu_1-\mu_3=0$$
+$$
+
+2(x-2)+\mu_1-\mu_2=0,\qquad -2(y-1)+\mu_1-\mu_3=0
+
+$$
 
 **۲. شدنی‌بودن اولیه:**
 
-$$x+y\le3,\qquad x\ge0,\qquad y\ge0$$
+$$
+
+x+y\le3,\qquad x\ge0,\qquad y\ge0
+
+$$
 
 **۳. شدنی‌بودن دوگان:**
 
-$$\mu_1\ge0,\qquad \mu_2\ge0,\qquad \mu_3\ge0$$
+$$
+
+\mu_1\ge0,\qquad \mu_2\ge0,\qquad \mu_3\ge0
+
+$$
 
 **۴. Complementary Slackness:**
 
-$$\mu_1(x+y-3)=0,\qquad \mu_2x=0,\qquad \mu_3y=0$$
+$$
+
+\mu_1(x+y-3)=0,\qquad \mu_2x=0,\qquad \mu_3y=0
+
+$$
 
 **چطور حل می‌کنیم:** فرض اول را روی نقطه‌ی $(2,0)$ امتحان می‌کنیم. اینجا $y=0$ فعال است و $x+y=2<3$ و $x=2>0$ غیرفعال‌اند، پس $\mu_1=\mu_2=0$. ایستایی اول می‌دهد $\mu_2=2(0)=0$ که سازگار است. ایستایی دوم می‌دهد $\mu_3=2-0=2$، که نامنفی است. هر چهار شرط برقرارند و مقدار تابع هدف برابر منفی یک می‌شود.
 

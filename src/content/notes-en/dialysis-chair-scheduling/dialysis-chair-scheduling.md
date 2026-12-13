@@ -30,19 +30,34 @@ For the model, we denote the set of patients by $p = 1, \dots, P$. Allowed weekl
 
 Every patient must have exactly one combination of pattern, shift, and machine:
 
-$$\sum_{g,t,k} x_{p,g,t,k} = 1 \quad \forall p$$
+$$
+\sum_{g,t,k} x_{p,g,t,k} = 1 \quad \forall p
+
+$$
 
 Each machine, on each day and each shift, can only be assigned to one patient. If $D_g$ is the set of days belonging to pattern $g$, this constraint is written as:
 
-$$\sum_{p} \sum_{g:\, d \in D_g} x_{p,g,t,k} \le 1 \quad \forall d, t, k$$
+$$
+
+\sum_{p} \sum_{g:\, d \in D_g} x_{p,g,t,k} \le 1 \quad \forall d, t, k
+
+$$
 
 The nurse-to-patient ratio also needs to be respected on every day and shift. If $R$ is the maximum number of patients per nurse and $N_{d,t}$ is the number of nurses on duty on day $d$, shift $t$, we have:
 
-$$\sum_{p} \sum_{g:\, d \in D_g} \sum_{k} x_{p,g,t,k} \le R \cdot N_{d,t} \quad \forall d, t$$
+$$
+
+\sum_{p} \sum_{g:\, d \in D_g} \sum_{k} x_{p,g,t,k} \le R \cdot N_{d,t} \quad \forall d, t
+
+$$
 
 The objective can maximize how well patients' shift preferences are satisfied. If $w_{p,t}$ is patient $p$'s preference weight for shift $t$, we have:
 
-$$\max \sum_{p,g,t,k} w_{p,t}\, x_{p,g,t,k}$$
+$$
+
+\max \sum_{p,g,t,k} w_{p,t}\, x_{p,g,t,k}
+
+$$
 
 In practice, a penalty term for the number of active machines or nurse overtime is usually added to the objective too. Because of its recurring weekly structure, this problem is effectively a special case of the generalized assignment problem with periodic constraints.
 

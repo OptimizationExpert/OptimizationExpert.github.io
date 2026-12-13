@@ -51,19 +51,37 @@ hubCluster: health
 
 قید صلاحیت، تخصیص خارج از دانش پزشک را ممنوع می‌کند:
 
-$$ x_{p,k,d,s} \le Q_{p,k} \qquad \forall p \in P,\, k \in K,\, d \in D,\, s \in S $$
+$$
+x_{p,k,d,s} \le Q_{p,k} \qquad \forall p \in P,\, k \in K,\, d \in D,\, s \in S
+
+$$
 
 قید یک‌تخصیص‌در‌هر‌شیفت، از حضور هم‌زمان یک پزشک در دو بخش جلوگیری می‌کند:
 
-$$ \sum_{k \in K} x_{p,k,d,s} \le 1 \qquad \forall p \in P,\, d \in D,\, s \in S $$
+$$
+
+\sum_{k \in K} x_{p,k,d,s} \le 1 \qquad \forall p \in P,\, d \in D,\, s \in S
+
+$$
 
 قید پوشش، نیاز هر تخصص را با کمک متغیر کمبود برقرار می‌کند:
 
-$$ \sum_{p \in P} x_{p,k,d,s} + u_{k,d,s} \ge r_{k,d,s} \qquad \forall k \in K,\, d \in D,\, s \in S $$
+$$
+
+\sum_{p \in P} x_{p,k,d,s} + u_{k,d,s} \ge r_{k,d,s} \qquad \forall k \in K,\, d \in D,\, s \in S
+
+$$
 
 تابع هدف، دو چیز را هم‌زمان کمینه می‌کند: کمبود پوشش، و استفاده غیرضروری از پزشک در تخصص دوم‌اش:
 
-$$ \min \sum_{k,d,s} w_k \, u_{k,d,s} \;+\; \lambda \sum_{p,k,d,s} \left(1 - Q^{\text{اصلی}}_{p,k}\right) x_{p,k,d,s} $$
+$$
+\begin{aligned}
+&
+\min \sum_{k,d,s} w_k \, u_{k,d,s} \\\
+&+\,\; \lambda \sum_{p,k,d,s} \left(1 - Q^{\text{اصلی}}_{p,k}\right) x_{p,k,d,s}
+
+\end{aligned}
+$$
 
 وزن $w_k$ معمولاً بسیار بزرگ انتخاب می‌شود. این کار تضمین می‌کند که مدل، همیشه ابتدا کمبود پوشش را از بین ببرد. جمله دوم، فقط وقتی اهمیت پیدا می‌کند که چند جواب با کمبود یکسان وجود داشته باشد.
 

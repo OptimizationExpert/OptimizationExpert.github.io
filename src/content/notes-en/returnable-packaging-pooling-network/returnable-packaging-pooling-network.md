@@ -26,23 +26,45 @@ Let $i \in I$ be the customers and $j \in J$ the candidate service center locati
 
 The objective minimizes the sum of four costs: the fixed cost of opening service centers, outbound and return transport, washing and inspection per unit, and buying new packaging:
 
-$$\min \sum_{j \in J} c_j y_j + \sum_{i \in I}\sum_{j \in J} (t_{ij} f_{ij} + t_{ji} g_{ji}) + \sum_{j \in J} w_j \Big(\sum_{i \in I} f_{ij}\Big) + p \sum_{j \in J} b_j$$
+$$
+\begin{aligned}
+&\min \sum_{j \in J} c_j y_j + \sum_{i \in I}\sum_{j \in J} (t_{ij} f_{ij} + t_{ji} g_{ji})\\
+&+\,\sum_{j \in J} w_j \Big(\sum_{i \in I} f_{ij}\Big) + p \sum_{j \in J} b_j
+
+\end{aligned}
+$$
 
 The most important constraint is flow balance at each service center: what comes in, plus any new units bought there, must equal what goes out, because packaging neither piles up nor disappears at the center:
 
-$$\sum_{i \in I} f_{ij} + b_j = \sum_{i \in I} g_{ji} \quad \forall j \in J$$
+$$
+
+\sum_{i \in I} f_{ij} + b_j = \sum_{i \in I} g_{ji} \quad \forall j \in J
+
+$$
 
 The second constraint guarantees that each customer's demand is fully met: the clean packaging arriving at customer $i$ from all centers must equal that customer's demand:
 
-$$\sum_{j \in J} g_{ji} = d_i \quad \forall i \in I$$
+$$
+
+\sum_{j \in J} g_{ji} = d_i \quad \forall i \in I
+
+$$
 
 The third models the real return ceiling: the empty packaging a customer sends to all centers cannot exceed its actual return rate, since some packaging is always lost in the market:
 
-$$\sum_{j \in J} f_{ij} \le r_i \quad \forall i \in I$$
+$$
+
+\sum_{j \in J} f_{ij} \le r_i \quad \forall i \in I
+
+$$
 
 The last constraint says that flow can only pass through open centers:
 
-$$f_{ij} \le M \, y_j \quad \forall i \in I, j \in J$$
+$$
+
+f_{ij} \le M \, y_j \quad \forall i \in I, j \in J
+
+$$
 
 ## Why This Matters
 

@@ -22,21 +22,36 @@ This trade-off matters even more for industries with expensive or sensitive inve
 
 Suppose each store's daily demand is independent of the others, with the same average. Let $\sigma$ denote each store's demand standard deviation. If we have $n$ independent stores, the standard deviation of total demand (summed across all stores) works out to:
 
-$$\sigma_{\text{total}} = \sqrt{n} \cdot \sigma$$
+$$
+\sigma_{\text{total}} = \sqrt{n} \cdot \sigma
+
+$$
 
 This is the key insight. If each store keeps its own safety stock separately, total safety stock equals $n$ times a single store's safety stock. But if one central warehouse covers everyone's demand, it only needs $\sqrt{n}$ times as much, not $n$ times. This gap between $n$ and $\sqrt{n}$ is called the **square-root law**.
 
 The safety stock needed to hit a target service level is given by the formula below, where $z$ is the service-level factor and $L$ is lead time:
 
-$$SS = z \cdot \sigma \cdot \sqrt{L}$$
+$$
+
+SS = z \cdot \sigma \cdot \sqrt{L}
+
+$$
 
 For the decentralized case with $n$ independent warehouses, total safety stock equals:
 
-$$SS_{\text{decentralized}} = n \cdot z \cdot \sigma \cdot \sqrt{L}$$
+$$
+
+SS_{\text{decentralized}} = n \cdot z \cdot \sigma \cdot \sqrt{L}
+
+$$
 
 For the centralized case with a single warehouse covering everyone's demand:
 
-$$SS_{\text{centralized}} = z \cdot \sigma \cdot \sqrt{n \cdot L}$$
+$$
+
+SS_{\text{centralized}} = z \cdot \sigma \cdot \sqrt{n \cdot L}
+
+$$
 
 The ratio of these two is exactly $\sqrt{n}$. For ten stores, full pooling can cut safety stock by roughly a factor of three.
 
@@ -46,7 +61,11 @@ In practice, the choice isn't only between "one central warehouse" and "one ware
 
 Total network cost can be written as a function of the number of warehouses $k$. The first term is safety-stock holding cost. The second is an approximate transportation cost, based on the continuous-approximation model from location theory. The third is the fixed cost of setting up each warehouse:
 
-$$C(k) = h \cdot z \cdot \sigma \sqrt{n \cdot k \cdot L} + \frac{T_0}{\sqrt{k}} + k \cdot f$$
+$$
+
+C(k) = h \cdot z \cdot \sigma \sqrt{n \cdot k \cdot L} + \frac{T_0}{\sqrt{k}} + k \cdot f
+
+$$
 
 Here, $h$ is the holding cost per unit of inventory, $T_0$ is a transportation cost coefficient, and $f$ is the fixed cost per warehouse per period. The first term grows as $k$ increases, because pooling weakens. The second term shrinks as $k$ increases, because warehouses get closer to customers. This tension produces an optimal $k$ with the lowest total cost.
 

@@ -53,19 +53,34 @@ The decision variable is $v_l$: the ship's speed on leg $l$, in knots.
 
 A ship's daily fuel consumption is roughly proportional to the cube of speed. Sailing time on each leg equals $d_l/v_l$. Multiplying the two gives fuel consumption for the leg:
 
-$$ \text{fuel on leg } l = k \cdot v_l^{2} \cdot d_l $$
+$$
+\text{fuel on leg } l = k \cdot v_l^{2} \cdot d_l
+
+$$
 
 The objective is to minimize total fuel cost for one cycle:
 
-$$ \min \quad p \sum_{l=1}^{m} k \, v_l^{2} \, d_l $$
+$$
+
+\min \quad p \sum_{l=1}^{m} k \, v_l^{2} \, d_l
+
+$$
 
 The main constraint is that total cycle time must not exceed the time budget set by the number of ships and the target frequency:
 
-$$ \sum_{l=1}^{m} \left( \frac{d_l}{v_l} + t_l \right) \le n \cdot F $$
+$$
+
+\sum_{l=1}^{m} \left( \frac{d_l}{v_l} + t_l \right) \le n \cdot F
+
+$$
 
 And the speed bounds on each leg:
 
-$$ v_l^{\min} \le v_l \le v_l^{\max} \qquad \forall l \in L $$
+$$
+
+v_l^{\min} \le v_l \le v_l^{\max} \qquad \forall l \in L
+
+$$
 
 This is a convex nonlinear program. Convexity is good news: any suitable NLP solver reaches the global optimum, not just a local one.
 

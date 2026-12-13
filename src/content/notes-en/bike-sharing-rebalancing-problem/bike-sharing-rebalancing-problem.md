@@ -28,15 +28,26 @@ Optimizing rebalancing routes also reduces fuel and labor costs. In cities with 
 
 The simplest form of the problem can be modeled as routing with pickups and deliveries. Suppose there are $n$ stations and one van with capacity $Q$. The binary variable $x_{ij}$ equals one if the van travels directly from station $i$ to $j$.
 
-$$ \min \sum_{i} \sum_{j} c_{ij}\, x_{ij} $$
+$$
+\min \sum_{i} \sum_{j} c_{ij}\, x_{ij}
+
+$$
 
 This objective minimizes total route cost. The next constraint ensures each station is visited exactly once.
 
-$$ \sum_{j} x_{ij} = 1 \qquad \forall i $$
+$$
+
+\sum_{j} x_{ij} = 1 \qquad \forall i
+
+$$
 
 The van's load must stay within capacity at every moment. The variable $l_i$ is the van's load right after leaving station $i$.
 
-$$ 0 \le l_i \le Q \qquad \forall i $$
+$$
+
+0 \le l_i \le Q \qquad \forall i
+
+$$
 
 In practice, the pickup or drop-off quantity at each station must also be added, usually the difference between current and target inventory. A simpler subproblem only decides how many bikes should move between each pair of stations; the Python section below shows that subproblem with an example. The full model then sets the van's visit order on top of those moves.
 

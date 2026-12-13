@@ -22,15 +22,34 @@ relatedNotes: ["ac-studies", "unit-commitment-milp", "dist-reconfiguration"]
 
 هدف DC-OPF کمینه‌کردن هزینه کل تولید است. این هدف مشروط به چند قید است: تعادل توان در هر گره شبکه، محدودیت ظرفیت هر خط انتقال، و محدودیت‌های تولید هر نیروگاه. اگر تابع هزینه هر نیروگاه $i$ را خطی و برابر با $c_i P_{g_i}$ در نظر بگیریم، مدل پایه به این صورت نوشته می‌شود:
 
-$$\min \sum_{i \in G} c_i P_{g_i}$$
+$$
+\min \sum_{i \in G} c_i P_{g_i}
 
-$$\sum_{i \in G_n} P_{g_i} - D_n = \sum_{m \in N} B_{nm} (\theta_n - \theta_m) \quad \forall n \in N$$
+$$
 
-$$P_{g_i}^{min} \le P_{g_i} \le P_{g_i}^{max} \quad \forall i \in G$$
+$$
 
-$$-F_l^{max} \le B_l (\theta_{from(l)} - \theta_{to(l)}) \le F_l^{max} \quad \forall l \in L$$
+\sum_{i \in G_n} P_{g_i} - D_n = \sum_{m \in N} B_{nm} (\theta_n - \theta_m) \quad \forall n \in N
 
-$$\theta_{ref} = 0$$
+$$
+
+$$
+
+P_{g_i}^{min} \le P_{g_i} \le P_{g_i}^{max} \quad \forall i \in G
+
+$$
+
+$$
+
+-F_l^{max} \le B_l (\theta_{from(l)} - \theta_{to(l)}) \le F_l^{max} \quad \forall l \in L
+
+$$
+
+$$
+
+\theta_{ref} = 0
+
+$$
 
 در این فرمول‌بندی، $P_{g_i}$ توان تولیدی نیروگاه $i$ است. $D_n$ هم بار مصرفی گره $n$ است. $\theta_n$ زاویه ولتاژ گره $n$ را نشان می‌دهد. $B_{nm}$ سوسپتانس خط بین دو گره است. $F_l^{max}$ هم حداکثر ظرفیت خط $l$ است. رابطه دوم همان معادله تعادل توان در هر گره است. این رابطه با شکل خطی‌شده پخش بار DC نوشته شده است. رابطه سوم هم محدودیت حرارتی خطوط را اعمال می‌کند. زاویه گره مرجع هم برای رفع درجه آزادی اضافی مدل صفر در نظر گرفته می‌شود.
 

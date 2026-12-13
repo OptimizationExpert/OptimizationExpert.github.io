@@ -26,25 +26,48 @@ relatedNotes: ["epsilon-constraint-bi-objective", "mathematical-modeling-art"]
 
 دو دسته متغیر دودویی تعریف می‌کنیم:
 
-$$\text{start}_{o,d} \in \{0,1\} \quad \text{(سفارش } o \text{ در روز } d \text{ شروع می‌شود)}$$
+$$
+\text{start}_{o,d} \in \{0,1\} \quad \text{(سفارش } o \text{ در روز } d \text{ شروع می‌شود)}
 
-$$\text{occupy}_{o,d} \in \{0,1\} \quad \text{(سفارش } o \text{ در روز } d \text{ فعال است)}$$
+$$
+
+$$
+
+\text{occupy}_{o,d} \in \{0,1\} \quad \text{(سفارش } o \text{ در روز } d \text{ فعال است)}
+
+$$
 
 **قید اول — هر سفارش دقیقاً یک روز شروع دارد:**
 
-$$\sum_{d} \text{start}_{o,d} = 1 \quad \forall o \in O$$
+$$
+
+\sum_{d} \text{start}_{o,d} = 1 \quad \forall o \in O
+
+$$
 
 **قید دوم — اتصال شروع به اشغال:** اگر سفارش $o$ در روز $d$ شروع شود، باید در تمام $\ell_o$ روز بعدی هم اشغال ثبت شود:
 
-$$\text{occupy}_{o,d'} \geq \text{start}_{o,d} \quad \forall d \leq d' \leq d+\ell_o-1$$
+$$
+
+\text{occupy}_{o,d'} \geq \text{start}_{o,d} \quad \forall d \leq d' \leq d+\ell_o-1
+
+$$
 
 **قید سوم — طول واقعی اجرا:** مجموع روزهای اشغال‌شده باید دقیقاً برابر مدت سفارش باشد:
 
-$$\sum_{d} \text{occupy}_{o,d} = \ell_o \quad \forall o \in O$$
+$$
+
+\sum_{d} \text{occupy}_{o,d} = \ell_o \quad \forall o \in O
+
+$$
 
 **قید چهارم — ظرفیت روزانه:** در هر روز، مجموع نرخ مصرف سفارش‌های فعال از ظرفیت همان روز نباید رد شود:
 
-$$\sum_{o \in O} r_o \cdot \text{occupy}_{o,d} \leq c_d \quad \forall d$$
+$$
+
+\sum_{o \in O} r_o \cdot \text{occupy}_{o,d} \leq c_d \quad \forall d
+
+$$
 
 این چهار دسته قید، دقیقاً همان چیزی است که در کد Python/CP-SAT پیاده‌سازی می‌شود.
 

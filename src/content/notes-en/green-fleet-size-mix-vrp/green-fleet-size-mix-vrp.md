@@ -30,25 +30,47 @@ Beyond cost savings, many cities restrict polluting vehicles in their centers. T
 
 Let $N=\{0,1,\dots,n\}$ be the set of nodes, where node 0 is the depot and the rest are customers. $K$ is the set of vehicle types, for example diesel truck and electric van. The main decision variable $x_{ijk}$ is binary and indicates whether a type-$k$ vehicle travels from node $i$ to node $j$:
 
-$$x_{ijk} \in \{0,1\} \quad \forall (i,j) \in A,\ k \in K$$
+$$
+x_{ijk} \in \{0,1\} \quad \forall (i,j) \in A,\ k \in K
+
+$$
 
 The objective minimizes the sum of three cost components: the fixed cost of using vehicles, the variable distance cost and the carbon cost.
 
-$$\min \sum_{k \in K} F_k \sum_{j \neq 0} x_{0jk} + \sum_{k \in K} \sum_{(i,j) \in A} (c_k + p\, e_k)\, d_{ij}\, x_{ijk}$$
+$$
+\begin{aligned}
+&
+\min \sum_{k \in K} F_k \sum_{j \neq 0} x_{0jk}\\
+&+\,\sum_{k \in K} \sum_{(i,j) \in A} (c_k + p\, e_k)\, d_{ij}\, x_{ijk}
+
+\end{aligned}
+$$
 
 Here $F_k$ is the fixed cost of using one type-$k$ vehicle, $c_k$ its variable cost per kilometer, $e_k$ its carbon emission factor and $p$ the price per kilogram of carbon.
 
 The first constraint ensures each customer is served exactly once:
 
-$$\sum_{k \in K} \sum_{i \neq j} x_{ijk} = 1 \quad \forall j \in N \setminus \{0\}$$
+$$
+
+\sum_{k \in K} \sum_{i \neq j} x_{ijk} = 1 \quad \forall j \in N \setminus \{0\}
+
+$$
 
 The second keeps inflow and outflow balanced at each node for each vehicle type:
 
-$$\sum_{i} x_{ijk} = \sum_{i} x_{jik} \quad \forall j \in N,\ k \in K$$
+$$
+
+\sum_{i} x_{ijk} = \sum_{i} x_{jik} \quad \forall j \in N,\ k \in K
+
+$$
 
 Vehicle capacity and the electric van's limited range must also hold. Capacity is handled with a cumulative load variable $u_j$, as in the classic MTZ formulation:
 
-$$u_j \geq u_i + q_j - Q_k(1 - x_{ijk}) \quad \forall (i,j) \in A,\ k \in K$$
+$$
+
+u_j \geq u_i + q_j - Q_k(1 - x_{ijk}) \quad \forall (i,j) \in A,\ k \in K
+
+$$
 
 For electric vans, a separate limit on the total distance of each route is added so that the route never exceeds battery range.
 

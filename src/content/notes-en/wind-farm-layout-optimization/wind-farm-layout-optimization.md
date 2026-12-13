@@ -24,15 +24,26 @@ The simplest and most common approach to this problem is to discretize the land 
 
 For each candidate point $i$ in the grid, a binary variable $y_i$ equals one if a turbine is installed at that point. For each pair of points $(i,j)$ where one might fall in the other's wake, we define an auxiliary binary variable $z_{ij}$. This variable equals one when both points have turbines and the wake effect genuinely applies between them. Because the coordinates of the points are already known in advance, the power loss from the wake effect between any pair of points can be precomputed. We call this value $L_{ij}$, derived from the classic Jensen model, and it's computed outside the optimization model. The objective function is to maximize the grid's net energy.
 
-$$\max \sum_{i} P_i \, y_i - \sum_{(i,j) \in W} L_{ij} \, z_{ij}$$
+$$
+\max \sum_{i} P_i \, y_i - \sum_{(i,j) \in W} L_{ij} \, z_{ij}
+
+$$
 
 Here, $P_i$ is the turbine's nameplate power under free-stream wind conditions. $W$ is the set of point pairs where a wake effect might exist between them. The relationship between $z_{ij}$ and the variables $y_i$, $y_j$ is enforced with three standard linear constraints.
 
-$$z_{ij} \le y_i, \quad z_{ij} \le y_j, \quad z_{ij} \ge y_i + y_j - 1$$
+$$
+
+z_{ij} \le y_i, \quad z_{ij} \le y_j, \quad z_{ij} \ge y_i + y_j - 1
+
+$$
 
 These three constraints are exactly equivalent to the logical "AND" operator. Finally, we limit the total number of turbines by the project's budget.
 
-$$\sum_i y_i \le K$$
+$$
+
+\sum_i y_i \le K
+
+$$
 
 For points whose distance falls below the minimum safe spacing, a separate constraint is also added so both are never selected at the same time. The interesting thing about this formulation is that the final model is entirely linear, despite the nonlinear physical phenomenon behind it. The reason is that all the distances, and the airflow interaction between them, are precomputed and known in advance. This pattern — "discretize the space, then linearize with an AND constraint" — also showed up in [transmission expansion planning](/en/notes/transmission-expansion-planning-milp/). There too, continuous physics was combined with a discrete decision.
 

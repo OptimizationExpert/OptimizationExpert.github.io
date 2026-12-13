@@ -33,11 +33,18 @@ A constraint satisfaction problem can be viewed as a set of constraints: $C = \{
 
 The idea: attach a boolean indicator variable $b_j$ to every constraint $c_j$. The real constraint only applies when $b_j$ equals one:
 
-$$c_j(x) \quad \text{only if} \quad b_j = 1$$
+$$
+c_j(x) \quad \text{only if} \quad b_j = 1
+
+$$
 
 We then hand all the $b_j$ to the solver as assumptions, asserting they are all true, and solve. If the model turns out infeasible, the solver itself returns a subset of these assumptions:
 
-$$S = \{\, b_j \in B \mid \text{removing } b_j \text{ alone is not enough, yet the set } S \text{ stays unsatisfiable} \,\}$$
+$$
+
+S = \{\, b_j \in B \mid \text{removing } b_j \text{ alone is not enough, yet the set } S \text{ stays unsatisfiable} \,\}
+
+$$
 
 Those are exactly the constraints that conflict with one another. Any constraint whose indicator is not in $S$ played no part in the contradiction.
 

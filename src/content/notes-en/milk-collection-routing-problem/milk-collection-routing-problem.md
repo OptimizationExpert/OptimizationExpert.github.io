@@ -28,15 +28,26 @@ Shorter distances also have an environmental benefit: less fuel means less carbo
 
 Let $F$ be the set of farms and node $0$ the pasteurization plant. Farm $i$ produces milk volume $q_i$. The tanker has capacity $Q$ and must collect from each farm exactly once. The binary variable $x_{ij}$ equals one if the tanker travels directly from $i$ to $j$.
 
-$$ \min \sum_{i} \sum_{j} c_{ij}\, x_{ij} $$
+$$
+\min \sum_{i} \sum_{j} c_{ij}\, x_{ij}
+
+$$
 
 This objective minimizes total distance traveled. The next constraint ensures each farm has exactly one outgoing arc (and, symmetrically, one incoming arc).
 
-$$ \sum_{j} x_{ij} = 1 \qquad \forall i \in F $$
+$$
+
+\sum_{j} x_{ij} = 1 \qquad \forall i \in F
+
+$$
 
 Unlike ordinary delivery problems, the tanker's load increases along the route. The variable $u_i$ is the tanker's load right after leaving farm $i$.
 
-$$ u_j \ge u_i + q_j - Q\,(1-x_{ij}) \qquad \forall i,j \in F $$
+$$
+
+u_j \ge u_i + q_j - Q\,(1-x_{ij}) \qquad \forall i,j \in F
+
+$$
 
 This constraint both eliminates subtours and respects the capacity limit $Q$. The freshness limit is added to the same model: the time elapsed from the first farm to arrival at the plant must not exceed a limit $L$, in practice usually between two and four hours.
 

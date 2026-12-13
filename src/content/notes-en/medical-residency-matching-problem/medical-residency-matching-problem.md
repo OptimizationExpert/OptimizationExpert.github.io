@@ -22,9 +22,16 @@ The goal is to find an assignment that isn't "unstable." An assignment is unstab
 
 Let $D$ be the set of residents and $H$ the set of hospitals. Each hospital $h$ has capacity $c_h$. The decision variable $x_{d,h}$ equals one if resident $d$ is assigned to hospital $h$. We have two basic constraints: each resident goes to at most one hospital, and each hospital's capacity is respected.
 
-$$\sum_{h \in H} x_{d,h} \le 1 \quad \forall d \in D$$
+$$
+\sum_{h \in H} x_{d,h} \le 1 \quad \forall d \in D
 
-$$\sum_{d \in D} x_{d,h} \le c_h \quad \forall h \in H$$
+$$
+
+$$
+
+\sum_{d \in D} x_{d,h} \le c_h \quad \forall h \in H
+
+$$
 
 The stability condition doesn't have a simple formula. For every unmatched pair $(d,h)$, we need to guarantee that at least one of the two sides has no preference better than their current situation. Mathematically, this is a conditional logical constraint, not a simple linear inequality. For this reason, the standard way to solve this problem is a dedicated combinatorial algorithm, not an ordinary linear programming model.
 

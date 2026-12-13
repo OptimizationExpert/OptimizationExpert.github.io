@@ -26,25 +26,49 @@ When a company like Caterpillar builds a supply chain optimization model, its fi
 
 The simplest type. The objective and all constraints are linear, and the variables can take any real value. Example: the cost per unit on L1 and L2 is fixed, and each line has a known capacity limit.
 
-$$\min \; 20\,P_1 + 28\,P_2 \quad \text{s.t.} \quad P_1+P_2=100,\; 0\le P_1\le 70,\; 0\le P_2\le 60$$
+$$
+\begin{aligned}
+\min \; 20\,P_1 + 28\,P_2\\
+&\text{s.t.}\quad P_1+P_2=100,\; 0\le P_1\le 70,\; 0\le P_2\le 60
+\end{aligned}
+$$
 
 ### Quadratically Constrained Program (QCP)
 
 The objective or constraints may contain convex quadratic terms. When these terms are written in a particular form, the model is also called a Second-Order Cone Program (SOCP). Example: a shared limit on the raw materials used by the two lines, defined as a quadratic function of output.
 
-$$P_1^2+P_2^2 \le 7500 \quad \text{(shared equipment capacity of the two lines)}$$
+$$
+\begin{aligned}
+&P_1^2+P_2^2 \le 7500\\
+&\text{(shared equipment capacity of the two lines)}
+\end{aligned}
+$$
 
 ### Nonlinear Program (NLP)
 
 When the objective or constraints are nonlinear but smooth and differentiable, the model is an NLP. Example: the production cost is quadratic, because the marginal cost of each extra unit rises as output grows.
 
-$$\min \; (10+0.1P_1+0.002P_1^2)+(15+0.08P_2+0.003P_2^2)$$
+$$
+\begin{aligned}
+&
+\min \; (10+0.1P_1+0.002P_1^2)\\
+&+\,(15+0.08P_2+0.003P_2^2)
+
+\end{aligned}
+$$
 
 ### Discontinuous Nonlinear Program (DNLP)
 
 Sometimes the objective has a kink where it is not differentiable. Example: once output passes a threshold, the line has to move to an overtime shift, and that shift change adds a small nonsmooth jump to the cost.
 
-$$\min \; \big(10+0.1P_1+0.002P_1^2+\big|e\,\sin(f\,(P_1^{\min}-P_1))\big|\big)+\dots$$
+$$
+\begin{aligned}
+&
+\min \; \big(10+0.1P_1+0.002P_1^2+\big|e\,\sin(f\,(P_1^{\min}-P_1))\big|\big)\\
+&+\,\dots
+
+\end{aligned}
+$$
 
 ![Comparison of the cost curve shape in four continuous model types](./optimization-model-types-taxonomy-mid.webp)
 
@@ -54,7 +78,11 @@ $$\min \; \big(10+0.1P_1+0.002P_1^2+\big|e\,\sin(f\,(P_1^{\min}-P_1))\big|\big)+
 
 Once a binary variable is added for whether a production line is open or closed, the model is no longer just linear, because that decision is discrete. Example: L2 may only produce if it is open, and if it is open it must respect a minimum output.
 
-$$P_2 \le 60\,y,\quad P_2 \ge 20\,y,\quad y\in\{0,1\}$$
+$$
+
+P_2 \le 60\,y,\quad P_2 \ge 20\,y,\quad y\in\{0,1\}
+
+$$
 
 This is the same pattern examined in more detail in the note on [only_enforce_if versus Big-M](/en/notes/cpsat-only-enforce-if-vs-big-m/). The same family also includes semi-continuous variables, and Special Ordered Set type 2 (SOS2) constraints, which are used for stepwise or piecewise-linear cost curves.
 
@@ -62,7 +90,12 @@ This is the same pattern examined in more detail in the note on [only_enforce_if
 
 When a discrete decision is combined with a quadratic constraint or objective, the model gets a new name: Mixed Integer Quadratically Constrained Program, or MIQCP. When the same discrete decision is combined with an arbitrary nonlinear function, the model is a Mixed Integer Nonlinear Program, or MINLP. Example: the same open/closed line L2, but this time with a realistic quadratic cost function instead of a fixed cost.
 
-$$\min \; y\,(15+0.08P_2+0.003P_2^2) \quad \text{s.t.}\quad P_2\le 60y,\; y\in\{0,1\}$$
+$$
+\begin{aligned}
+\min \; y\,(15+0.08P_2+0.003P_2^2)\\
+&\text{s.t.}\quad P_2\le 60y,\; y\in\{0,1\}
+\end{aligned}
+$$
 
 This class is usually the hardest to solve at scale, because it is both discrete and nonlinear.
 
@@ -70,7 +103,11 @@ This class is usually the hardest to solve at scale, because it is both discrete
 
 Every model above also has a relaxed version: temporarily drop the integrality requirement or the domain restrictions on the variables. These versions have their own acronyms too; for example, the relaxed version of a MIP is called RMIP (Relaxed MIP). In the MIP example above, the relaxation lets $y$ take any value between zero and one instead of being binary.
 
-$$0\le y\le 1 \quad \text{instead of} \quad y\in\{0,1\}$$
+$$
+
+0\le y\le 1 \quad \text{instead of} \quad y\in\{0,1\}
+
+$$
 
 The relaxation gives a fast lower bound on the true optimum and is used heavily in sensitivity analysis and branch-and-bound.
 
@@ -80,19 +117,32 @@ The relaxation gives a fast lower bound on the true optimum and is used heavily 
 
 Some problems have no objective at all; a set of equations and inequalities just has to hold at the same time. Example: supply and demand balance in a competitive market, with no one trying to minimize cost. Each producer supplies a quantity that depends on the market price.
 
-$$P_1+P_2=100,\quad P_1=40+0.5\lambda,\quad P_2=30+0.3\lambda$$
+$$
+
+P_1+P_2=100,\quad P_1=40+0.5\lambda,\quad P_2=30+0.3\lambda
+
+$$
 
 ### Mixed Complementarity Problem (MCP)
 
 This model describes a complementarity relation between two quantities: either a constraint holds exactly, or its paired variable is zero. Example: if the market price is above L1's marginal cost, L1 produces up to its capacity; otherwise it produces nothing.
 
-$$0\le P_1 \perp \big(20-\lambda\big)\ge 0$$
+$$
+
+0\le P_1 \perp \big(20-\lambda\big)\ge 0
+
+$$
 
 ### Mathematical Program with Equilibrium Constraints (MPEC)
 
 This model represents a player who is optimizing something of its own, where one of its constraints is itself a market equilibrium. Example: producer L1 wants to maximize its own profit, knowing that the market price comes from the supply-demand equilibrium above.
 
-$$\max_{P_1} \; \lambda P_1 - 20P_1 \quad \text{s.t.}\quad \text{(market equilibrium from the MCP above)}$$
+$$
+\begin{aligned}
+\max_{P_1} \; \lambda P_1 - 20P_1\\
+&\text{s.t.}\quad \text{(market equilibrium from the MCP above)}
+\end{aligned}
+$$
 
 This type of model is widely used to analyze competitive markets and pricing strategy between producers. For the closely related leader-follower structure, see [bilevel optimization and Stackelberg games](/en/notes/bilevel-optimization-stackelberg/).
 

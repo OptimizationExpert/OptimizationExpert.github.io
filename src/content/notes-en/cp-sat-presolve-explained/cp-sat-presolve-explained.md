@@ -31,15 +31,29 @@ First, **bound tightening** shrinks a variable's domain through constraint propa
 
 The formal definition of presolve is simple. For a problem $\mathcal{P}$, presolve rewrites it into a problem $\mathcal{P}'$ such that:
 
-$$ \text{Feasible}(\mathcal{P}) \;\leftrightarrow\; \text{Feasible}(\mathcal{P}') \quad \text{and} \quad \text{Opt}(\mathcal{P}) = \text{Opt}(\mathcal{P}') $$
+$$
+\begin{aligned}
+&\text{Feasible}(\mathcal{P}) \;\leftrightarrow\; \text{Feasible}(\mathcal{P}')\\
+&\text{and}\\
+&\text{Opt}(\mathcal{P}) = \text{Opt}(\mathcal{P}')
+\end{aligned}
+$$
 
 One of the simplest, most provable transformations is coefficient strengthening by greatest common divisor, or gcd. For a constraint of this form, with nonnegative integer variables:
 
-$$ \sum_{i=1}^{n} a_i x_i \le b $$
+$$
+
+\sum_{i=1}^{n} a_i x_i \le b
+
+$$
 
 let $g = \gcd(a_1, a_2, \dots, a_n)$. Then the constraint above is exactly equivalent to this tighter one:
 
-$$ \sum_{i=1}^{n} \frac{a_i}{g}\, x_i \;\le\; \left\lfloor \frac{b}{g} \right\rfloor $$
+$$
+
+\sum_{i=1}^{n} \frac{a_i}{g}\, x_i \;\le\; \left\lfloor \frac{b}{g} \right\rfloor
+
+$$
 
 This transformation drops no integer solution at all. It only compresses the right-hand side to the nearest achievable integer.
 
@@ -47,11 +61,19 @@ This transformation drops no integer solution at all. It only compresses the rig
 
 Consider the constraint below, with three nonnegative integer variables:
 
-$$ 4x_1 + 6x_2 + 8x_3 \le 15 $$
+$$
+
+4x_1 + 6x_2 + 8x_3 \le 15
+
+$$
 
 The greatest common divisor of the coefficients, $\gcd(4,6,8)$, equals 2. Following the rule above, we divide the right-hand side by the same number and round down: $\lfloor 15/2 \rfloor = 7$. The tighter, equivalent constraint becomes:
 
-$$ 2x_1 + 3x_2 + 4x_3 \le 7 $$
+$$
+
+2x_1 + 3x_2 + 4x_3 \le 7
+
+$$
 
 Every integer triple satisfying the first constraint satisfies the second, and the reverse holds too. But the solver now searches a smaller, denser space. Across thousands of such constraints in one model, these small reductions add up to a noticeably smaller problem overall.
 

@@ -24,11 +24,22 @@ Commodity trading giants like Cargill run large parts of their business on exact
 
 ## Mathematical Formulation
 
-$$\max \sum_{t=1}^{T} \big(p_t\, s_t - p_t\, b_t - h\, I_t\big)$$
+$$
+\max \sum_{t=1}^{T} \big(p_t\, s_t - p_t\, b_t - h\, I_t\big)
 
-$$I_t = I_{t-1} + b_t - s_t \qquad \forall t = 1,\dots,T$$
+$$
 
-$$0 \le I_t \le C, \qquad b_t \le R^{in}, \qquad s_t \le R^{out}$$
+$$
+
+I_t = I_{t-1} + b_t - s_t \qquad \forall t = 1,\dots,T
+
+$$
+
+$$
+
+0 \le I_t \le C, \qquad b_t \le R^{in}, \qquad s_t \le R^{out}
+
+$$
 
 Here $b_t$ and $s_t$ are the amounts bought and sold in period $t$, $I_t$ is the inventory level, $p_t$ is the market price, $h$ is the per-unit holding cost, $C$ is storage capacity, and $R^{in}$/$R^{out}$ are the maximum amounts that can be bought in or shipped out per period.
 

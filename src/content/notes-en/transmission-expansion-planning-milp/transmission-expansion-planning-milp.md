@@ -22,23 +22,43 @@ A TEP study starts from a candidate set: a list of transmission corridors engine
 
 The classic TEP model builds on the same linearized DC power-flow equations used in [DC-OPF](/en/notes/dc-opf/) studies, but adds a binary decision for every candidate line: should it be built or not. If $x_c \in \{0, 1\}$ is this binary variable for candidate line $c$ and $I_c$ its investment cost, the objective is:
 
-$$\min \sum_{c \in L_C} I_c x_c$$
+$$
+\min \sum_{c \in L_C} I_c x_c
+
+$$
 
 Power balance has to hold at every node, exactly as in ordinary DC-OPF:
 
-$$\sum_{i \in G_n} P_{g_i} - D_n = \sum_{l \in L_n} P_l \quad \forall n \in N$$
+$$
+
+\sum_{i \in G_n} P_{g_i} - D_n = \sum_{l \in L_n} P_l \quad \forall n \in N
+
+$$
 
 For an existing line, power flow is fixed by the line's susceptance and the angle difference across it:
 
-$$f_l = B_l(\theta_{o(l)} - \theta_{d(l)}) \quad \forall l \in L_E$$
+$$
+
+f_l = B_l(\theta_{o(l)} - \theta_{d(l)}) \quad \forall l \in L_E
+
+$$
 
 A candidate line is where things get interesting: Kirchhoff's voltage law only has to hold across it *if* it gets built. This conditional relationship is enforced with a big-M constraint:
 
-$$-M(1 - x_c) \le f_c - B_c(\theta_{o(c)} - \theta_{d(c)}) \le M(1 - x_c) \quad \forall c \in L_C$$
+$$
+
+-M(1 - x_c) \le f_c - B_c(\theta_{o(c)} - \theta_{d(c)}) \le M(1 - x_c) \quad \forall c \in L_C
+
+$$
 
 When $x_c = 1$, this pins $f_c$ to exactly the value the line's physics dictates. When $x_c = 0$, the constraint is slack enough to let $f_c$ be set to zero elsewhere, as if the line simply weren't there. Every line, existing or candidate, is also bounded by its thermal capacity, with a candidate line's flow limit scaled by $x_c$ so an unbuilt line cannot carry any power at all:
 
-$$-F_l^{max} \le f_l \le F_l^{max} \quad \forall l \in L_E, \qquad -F_c^{max} x_c \le f_c \le F_c^{max} x_c \quad \forall c \in L_C$$
+$$
+\begin{aligned}
+&-F_l^{max} \le f_l \le F_l^{max} \quad \forall l \in L_E,\\
+&-F_c^{max} x_c \le f_c \le F_c^{max} x_c \quad \forall c \in L_C
+\end{aligned}
+$$
 
 Because every $x_c$ is binary and everything else is linear, the whole model is a Mixed-Integer Linear Program (MILP) — large, but very much within reach of modern open-source solvers.
 

@@ -24,19 +24,37 @@ What sets this problem apart from ordinary scheduling is that there are two kind
 
 Let $I$ be the set of inbound trucks, $O$ the set of outbound trucks and $D$ the set of doors. For each truck $t$, inbound or outbound, the binary variable $y_{t,d}$ equals one if truck $t$ is assigned to door $d$. The continuous variable $s_t$ is the time the truck starts being processed at its door, and the processing time $p_t$ (unloading or loading) can be estimated in advance. Each truck gets exactly one door:
 
-$$ \sum_{d \in D} y_{t,d} = 1 \qquad \forall t \in I \cup O $$
+$$
+\sum_{d \in D} y_{t,d} = 1 \qquad \forall t \in I \cup O
+
+$$
 
 Two trucks assigned to the same door must not overlap in time: one must finish completely before the other starts. This is usually written linearly with binary ordering variables $z_{tt'}$ and a large number $M$:
 
-$$ s_t + p_t \le s_{t'} + M \big(1 - z_{tt'} + 2 - y_{t,d} - y_{t',d}\big) \qquad \forall t \ne t', \; d \in D $$
+$$
+\begin{aligned}
+&
+s_t + p_t \le s_{t'}\\
+&+\,M \big(1 - z_{tt'} + 2 - y_{t,d} - y_{t',d}\big) \qquad \forall t \ne t', \; d \in D
+
+\end{aligned}
+$$
 
 The real heart of the problem is the material-flow precedence constraint. Suppose some pallets from inbound truck $i$ must move to outbound truck $o$, written $f_{i,o} > 0$. Then the outbound truck cannot leave before that inbound truck has been fully unloaded:
 
-$$ s_o \ge s_i + p_i \qquad \forall (i,o):\; f_{i,o} > 0 $$
+$$
+
+s_o \ge s_i + p_i \qquad \forall (i,o):\; f_{i,o} > 0
+
+$$
 
 The objective is usually a combination of the makespan of the whole operation and a penalty for outbound trucks leaving later than their allowed departure window:
 
-$$ \min \sum_{o \in O} w_o \max\big(0,\; s_o + p_o - d_o\big) $$
+$$
+
+\min \sum_{o \in O} w_o \max\big(0,\; s_o + p_o - d_o\big)
+
+$$
 
 Here $d_o$ is the departure deadline of outbound truck $o$ and $w_o$ its importance weight, for example higher for trucks carrying perishable goods or high-priority customer orders. In practice a terminal has anywhere from ten to a few hundred doors, but the number of trucks to serve in a few hours can be several times that, so the search space becomes very large even for mid-sized terminals.
 

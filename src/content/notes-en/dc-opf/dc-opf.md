@@ -20,15 +20,34 @@ This is exactly where DC-OPF differs from the [AC power flow studies](/en/notes/
 
 The goal of DC-OPF is to minimize total generation cost, subject to a few constraints: power balance at every node, the capacity limit of every transmission line, and the generation limits of every power plant. If we take the cost function of generator $i$ to be linear, $c_i P_{g_i}$, the base model is written as:
 
-$$\min \sum_{i \in G} c_i P_{g_i}$$
+$$
+\min \sum_{i \in G} c_i P_{g_i}
 
-$$\sum_{i \in G_n} P_{g_i} - D_n = \sum_{m \in N} B_{nm} (\theta_n - \theta_m) \quad \forall n \in N$$
+$$
 
-$$P_{g_i}^{min} \le P_{g_i} \le P_{g_i}^{max} \quad \forall i \in G$$
+$$
 
-$$-F_l^{max} \le B_l (\theta_{from(l)} - \theta_{to(l)}) \le F_l^{max} \quad \forall l \in L$$
+\sum_{i \in G_n} P_{g_i} - D_n = \sum_{m \in N} B_{nm} (\theta_n - \theta_m) \quad \forall n \in N
 
-$$\theta_{ref} = 0$$
+$$
+
+$$
+
+P_{g_i}^{min} \le P_{g_i} \le P_{g_i}^{max} \quad \forall i \in G
+
+$$
+
+$$
+
+-F_l^{max} \le B_l (\theta_{from(l)} - \theta_{to(l)}) \le F_l^{max} \quad \forall l \in L
+
+$$
+
+$$
+
+\theta_{ref} = 0
+
+$$
 
 Here, $P_{g_i}$ is the power output of generator $i$, and $D_n$ is the load at node $n$. $\theta_n$ is the voltage angle at node $n$, and $B_{nm}$ is the susceptance of the line between two nodes. $F_l^{max}$ is the maximum capacity of line $l$. The second equation is the power-balance equation at every node, written in the linearized DC power-flow form. The third equation enforces the thermal limit of each line. The reference bus angle is fixed at zero to remove the model's extra degree of freedom.
 

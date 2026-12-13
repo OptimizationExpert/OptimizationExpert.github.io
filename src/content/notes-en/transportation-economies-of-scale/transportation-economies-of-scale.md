@@ -28,19 +28,38 @@ Let $I$ be the set of origins (warehouses) and $J$ the set of destinations (stor
 
 The variable $x_{ijk}$ is the quantity shipped on lane $(i,j)$ at rate level $k$, and the binary variable $y_{ijk}$ indicates whether the lane uses rate level $k$. The model minimizes total freight cost:
 
-$$ \min \sum_{i \in I} \sum_{j \in J} \sum_{k=1}^{K} c_k\, x_{ijk} $$
+$$
+\min \sum_{i \in I} \sum_{j \in J} \sum_{k=1}^{K} c_k\, x_{ijk}
+
+$$
 
 Each lane can activate only one rate level, and the quantity shipped at that level must stay between its two thresholds:
 
-$$ q_{k-1}\, y_{ijk} \le x_{ijk} \le q_k\, y_{ijk} \qquad \forall i,j,k $$
+$$
 
-$$ \sum_{k=1}^{K} y_{ijk} \le 1 \qquad \forall i,j $$
+q_{k-1}\, y_{ijk} \le x_{ijk} \le q_k\, y_{ijk} \qquad \forall i,j,k
+
+$$
+
+$$
+
+\sum_{k=1}^{K} y_{ijk} \le 1 \qquad \forall i,j
+
+$$
 
 Warehouse capacity and store demand must also hold:
 
-$$ \sum_{j \in J} \sum_{k=1}^{K} x_{ijk} \le s_i \qquad \forall i \in I $$
+$$
 
-$$ \sum_{i \in I} \sum_{k=1}^{K} x_{ijk} \ge d_j \qquad \forall j \in J $$
+\sum_{j \in J} \sum_{k=1}^{K} x_{ijk} \le s_i \qquad \forall i \in I
+
+$$
+
+$$
+
+\sum_{i \in I} \sum_{k=1}^{K} x_{ijk} \ge d_j \qquad \forall j \in J
+
+$$
 
 This formulation prices a lane's entire volume at the rate of its active level, just like real freight contracts: once a shipment crosses a threshold, all of it is charged at the lower rate, not just the extra part. Mathematically the cost function is concave, because the marginal rate per unit falls as volume grows.
 

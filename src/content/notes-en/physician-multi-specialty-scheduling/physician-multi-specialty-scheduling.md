@@ -51,19 +51,37 @@ The decision variable is $x_{p,k,d,s}$: one if physician $p$ is assigned to spec
 
 The qualification constraint rules out any assignment beyond a physician's training:
 
-$$ x_{p,k,d,s} \le Q_{p,k} \qquad \forall p \in P,\, k \in K,\, d \in D,\, s \in S $$
+$$
+x_{p,k,d,s} \le Q_{p,k} \qquad \forall p \in P,\, k \in K,\, d \in D,\, s \in S
+
+$$
 
 The one-assignment-per-shift constraint stops a physician from being in two departments at once:
 
-$$ \sum_{k \in K} x_{p,k,d,s} \le 1 \qquad \forall p \in P,\, d \in D,\, s \in S $$
+$$
+
+\sum_{k \in K} x_{p,k,d,s} \le 1 \qquad \forall p \in P,\, d \in D,\, s \in S
+
+$$
 
 The coverage constraint satisfies each specialty's requirement, with the shortfall variable as a release valve:
 
-$$ \sum_{p \in P} x_{p,k,d,s} + u_{k,d,s} \ge r_{k,d,s} \qquad \forall k \in K,\, d \in D,\, s \in S $$
+$$
+
+\sum_{p \in P} x_{p,k,d,s} + u_{k,d,s} \ge r_{k,d,s} \qquad \forall k \in K,\, d \in D,\, s \in S
+
+$$
 
 The objective minimizes two things at once: coverage shortfall, and unnecessary use of a physician in their secondary specialty:
 
-$$ \min \sum_{k,d,s} w_k \, u_{k,d,s} \;+\; \lambda \sum_{p,k,d,s} \left(1 - Q^{\text{primary}}_{p,k}\right) x_{p,k,d,s} $$
+$$
+\begin{aligned}
+&
+\min \sum_{k,d,s} w_k \, u_{k,d,s} \\\
+&+\,\; \lambda \sum_{p,k,d,s} \left(1 - Q^{\text{primary}}_{p,k}\right) x_{p,k,d,s}
+
+\end{aligned}
+$$
 
 The weight $w_k$ is usually set very large. This guarantees the model always clears coverage shortfalls first. The second term only matters once several solutions tie on shortfall.
 

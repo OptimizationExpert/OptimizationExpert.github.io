@@ -26,27 +26,50 @@ This problem matters just as much in Iran, where many of the country's hydroelec
 
 To build the model, the planning horizon is divided into several periods (hours or days, say). In each period we must decide how much water to release and how much the thermal plant should generate. The first key variable is the amount of water released in each period:
 
-$$R_t \quad \text{(water released in period } t \text{)}$$
+$$
+R_t \quad \text{(water released in period } t \text{)}
+
+$$
 
 Reservoir storage at the end of each period must also be tracked, since today's storage affects tomorrow's capacity:
 
-$$S_t = S_{t-1} + I_t - R_t - Spill_t$$
+$$
+
+S_t = S_{t-1} + I_t - R_t - Spill_t
+
+$$
 
 Here $I_t$ is the natural inflow into the reservoir, and $Spill_t$ is any overflow spillage. Reservoir storage must always stay between its minimum and maximum allowed levels:
 
-$$S_{\min} \le S_t \le S_{\max}, \qquad R_{\min} \le R_t \le R_{\max}$$
+$$
+
+S_{\min} \le S_t \le S_{\max}, \qquad R_{\min} \le R_t \le R_{\max}
+
+$$
 
 Hydro power output is related to the water release by an approximately linear relationship:
 
-$$P^{hydro}_t = k \cdot R_t$$
+$$
+
+P^{hydro}_t = k \cdot R_t
+
+$$
 
 where $k$ is the water-to-electricity conversion coefficient, depending on the head (drop height) and turbine efficiency. Demand in every period must be covered exactly by the sum of hydro and thermal generation:
 
-$$P^{hydro}_t + P^{thermal}_t = D_t$$
+$$
+
+P^{hydro}_t + P^{thermal}_t = D_t
+
+$$
 
 The objective is to minimize total thermal fuel cost over the entire planning horizon, not just a single period:
 
-$$\min \sum_{t} \left( a + b \cdot P^{thermal}_t + c \cdot \left(P^{thermal}_t\right)^2 \right)$$
+$$
+
+\min \sum_{t} \left( a + b \cdot P^{thermal}_t + c \cdot \left(P^{thermal}_t\right)^2 \right)
+
+$$
 
 One more important constraint is needed: reservoir storage at the end of the horizon must not be too low. Otherwise the model would consume all the water today and place no value on the future beyond the planning horizon.
 

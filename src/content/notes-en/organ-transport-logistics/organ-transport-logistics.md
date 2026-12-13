@@ -24,13 +24,28 @@ On top of that, ground travel time depends on traffic and time of day — exactl
 
 The problem can be modeled as a time-expanded multimodal network. Each node in this network is a location at a specific moment in time. Each edge represents a move by a specific vehicle — ground travel, a flight, or a transfer between two vehicles. The goal is to find the shortest time-path from origin to destination.
 
-$$ \min \sum_{(i,j) \in A} t_{ij} x_{ij} $$
+$$
+\min \sum_{(i,j) \in A} t_{ij} x_{ij}
 
-$$ \text{s.t.} \quad \sum_{j} x_{ij} - \sum_{j} x_{ji} = b_i \quad \forall i \in V $$
+$$
 
-$$ \sum_{(i,j) \in A} t_{ij} x_{ij} \leq T_{\max} $$
+$$
 
-$$ x_{ij} \in \{0,1\} $$
+\text{s.t.} \quad \sum_{j} x_{ij} - \sum_{j} x_{ji} = b_i \quad \forall i \in V
+
+$$
+
+$$
+
+\sum_{(i,j) \in A} t_{ij} x_{ij} \leq T_{\max}
+
+$$
+
+$$
+
+x_{ij} \in \{0,1\}
+
+$$
 
 Here, $t_{ij}$ is the travel time along edge $(i,j)$ of the network, and $x_{ij}$ is the binary variable selecting that edge for the final route. $b_i$ sets the flow balance at each node — origin, destination, or an intermediate node. The third constraint caps the total route time at the organ's viability ceiling $T_{\max}$. If no feasible route satisfies this ceiling, the model returns infeasible — in practice, meaning a more expensive option, such as a dedicated charter flight, has to be considered instead.
 

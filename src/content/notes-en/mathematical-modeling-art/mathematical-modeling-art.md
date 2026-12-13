@@ -60,6 +60,7 @@ The goal is to maximize total profit:
 
 $$
 \max \; Z = 3x_1 + 5x_2
+
 $$
 
 ### Step 4: Write the Constraints
@@ -67,19 +68,27 @@ $$
 Each of the three production lines creates a separate constraint:
 
 $$
+
 x_1 \le 4 \qquad \text{(Line 1 capacity)}
+
 $$
 
 $$
+
 x_2 \le 6 \qquad \text{(Line 2 capacity)}
+
 $$
 
 $$
+
 3x_1 + 2x_2 \le 18 \qquad \text{(Line 3 time capacity)}
+
 $$
 
 $$
+
 x_1, x_2 \ge 0
+
 $$
 
 These four relationships, together with the objective function, make up the complete mathematical model for this problem. The problem went from vague natural language to a precise linear programming (LP) model.
@@ -116,7 +125,7 @@ print(f"Optimal profit = {value(model.profit):.1f}")
 
 ### Step 6: Interpret the Solution
 
-Solving this model shows the optimal solution is $x_1^\*=2$ and $x_2^\*=6$, with an optimal profit of $Z^\*=36$ (thousand tomans in the original example, or simply 36 profit units here). Interestingly, Line 1 (with its capacity of 4 units of A) isn't fully used at all — meaning it isn't the production bottleneck. But Line 2 and Line 3 are both pushed exactly to their capacity limits. If we wanted more profit, we'd need to expand the capacity of one of these two lines; expanding Line 1's capacity right now would have zero effect on profit. This is exactly the kind of insight mathematical modeling gives a decision-maker, well beyond just "a number as the answer."
+Solving this model shows the optimal solution is $x_1^*=2$ and $x_2^*=6$, with an optimal profit of $Z^*=36$ (thousand tomans in the original example, or simply 36 profit units here). Interestingly, Line 1 (with its capacity of 4 units of A) isn't fully used at all — meaning it isn't the production bottleneck. But Line 2 and Line 3 are both pushed exactly to their capacity limits. If we wanted more profit, we'd need to expand the capacity of one of these two lines; expanding Line 1's capacity right now would have zero effect on profit. This is exactly the kind of insight mathematical modeling gives a decision-maker, well beyond just "a number as the answer."
 
 If we assume the products can only be sold as whole units (not fractional), all we need to do is change `within=NonNegativeReals` to `within=NonNegativeIntegers` in the code above; in this particular example, the answer doesn't change because the optimal solution was already an integer, but in many real problems, this one small change alters the entire nature of the model and how long it takes to solve. This is exactly the boundary between LP and MILP, which we cover next.
 

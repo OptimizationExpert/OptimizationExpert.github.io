@@ -32,19 +32,34 @@ Large comprehensive cancer centers such as MD Anderson Cancer Center in the Unit
 
 To model this problem, patient $i$'s treatment session can be represented with an interval variable, defined over one of the chairs. Let $c_i$ be the time patient $i$'s drug is ready at the pharmacy, $s_i$ the time they start sitting in the chair, and $p_i$ the infusion duration. The first key constraint is that a chair cannot be occupied before the drug is ready:
 
-$$s_i \ge c_i$$
+$$
+s_i \ge c_i
+
+$$
 
 Each chair can only be assigned to one patient at a time. This is enforced with a no-overlap constraint between any two patients $i$ and $j$ assigned to the same chair $k$:
 
-$$x_{ik} = x_{jk} = 1 \Rightarrow s_i + p_i \le s_j \ \text{or} \ s_j + p_j \le s_i$$
+$$
+
+x_{ik} = x_{jk} = 1 \Rightarrow s_i + p_i \le s_j \ \text{or} \ s_j + p_j \le s_i
+
+$$
 
 Each nurse can be responsible for several chairs at once, but only up to a fixed cap on active patients. This gives a nurse capacity constraint of the form:
 
-$$\sum_{i \in A(t)} y_{in} \le N_n \quad \forall n, \forall t$$
+$$
+
+\sum_{i \in A(t)} y_{in} \le N_n \quad \forall n, \forall t
+
+$$
 
 Here, $A(t)$ is the set of patients receiving treatment at time $t$, and $N_n$ is nurse $n$'s maximum simultaneous capacity. The objective is usually a combination of minimizing total patient waiting time and maximizing chair utilization across the unit's operating hours:
 
-$$\min \sum_{i} w_i (s_i - r_i) + \beta \sum_{k} \text{IdleTime}_k$$
+$$
+
+\min \sum_{i} w_i (s_i - r_i) + \beta \sum_{k} \text{IdleTime}_k
+
+$$
 
 where $r_i$ is the time patient $i$ is ready and present to begin treatment, and $w_i$ is their clinical priority weight. In practice, this problem has a chained structure across several resource types at once — drug, chair, and nurse. For this reason, it's typically modeled with interval variables and cumulative constraints within a constraint programming framework, since a classical linear formulation becomes complicated and slow for this kind of chained dependency.
 

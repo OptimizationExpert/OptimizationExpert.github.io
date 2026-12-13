@@ -32,13 +32,28 @@ relatedNotes: ["post-disaster-road-network-restoration", "municipal-waste-collec
 
 این ساختار همان چیزی است که در ادبیات بهینه‌سازی «مسئله‌ی مسیریابی کمانی ظرفیت‌دار» (Capacitated Arc Routing Problem) نامیده می‌شود. فرمول ساده‌شده‌ی آن به این صورت است:
 
-$$\min \sum_{k \in K} \sum_{e \in E} c_e \, x_e^k$$
+$$
+\min \sum_{k \in K} \sum_{e \in E} c_e \, x_e^k
 
-$$\sum_{k \in K} z_e^k = 1 \quad \forall e \in R$$
+$$
 
-$$\sum_{e \in R} q_e \, z_e^k \leq Q \quad \forall k \in K$$
+$$
 
-$$x_e^k \geq z_e^k \quad \forall e \in R,\ \forall k \in K$$
+\sum_{k \in K} z_e^k = 1 \quad \forall e \in R
+
+$$
+
+$$
+
+\sum_{e \in R} q_e \, z_e^k \leq Q \quad \forall k \in K
+
+$$
+
+$$
+
+x_e^k \geq z_e^k \quad \forall e \in R,\ \forall k \in K
+
+$$
 
 در این مدل، $z_e^k$ متغیر دودویی است و نشان می‌دهد آیا ماشین $k$ مسئول پاکسازی یال $e$ است. متغیر $x_e^k$ هم مشخص می‌کند آیا ماشین $k$ اصلاً از یال $e$ عبور می‌کند، چه برای پاکسازی و چه فقط برای رد شدن. عبور بدون پاکسازی را در ادبیات این حوزه «دِدهد» (deadheading) می‌نامند. قید اول تضمین می‌کند هر خیابان مسدود دقیقاً یک بار پاکسازی شود. قید دوم ظرفیت هر ماشین را رعایت می‌کند. در عمل، قیدهای اتصال مسیر و حذف زیرتور هم لازم است تا هر مسیر واقعاً یک تور پیوسته از پایگاه باشد.
 

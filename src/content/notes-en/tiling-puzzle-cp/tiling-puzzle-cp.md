@@ -14,6 +14,7 @@ Once upon a time, two sets $\{0,1,2,3\}$ and $\{0,1,2,3\}$ sat down together and
 
 $$
 S = \{\,\{0,0\},\{0,1\},\{0,2\},\{0,3\},\{1,1\},\{1,2\},\{1,3\},\{2,2\},\{2,3\},\{3,3\}\,\}
+
 $$
 
 These combinations were already sitting inside a grid, between neighboring cells. Then **OR-Tools** stepped in as a matchmaker, to find, for each combination, exactly the right pair of neighboring cells — so that every combination "meets" its partner **exactly once**.
@@ -44,7 +45,9 @@ As always, the key part of the work is properly preparing the data, before a sin
 4. Valid adjacency is detected using Manhattan distance: cells $i$ and $j$ are neighbors if and only if
 
 $$
+
 |r_i - r_j| + |c_i - c_j| = 1
+
 $$
 
 meaning only cells sharing one edge (up/down/left/right), not diagonal cells.
@@ -63,11 +66,13 @@ meaning only cells sharing one edge (up/down/left/right), not diagonal cells.
 For each neighboring pair $(i,j) \in E$ and each combination $s \in S$ whose values exactly match that pair's cell values (that is, $\{v_i, v_j\} = s$), a binary decision variable is defined:
 
 $$
+
 u_{i,j,s} =
 \begin{cases}
 1 & (i,j,s) \text{ selected} \\
 0 & \text{otherwise}
 \end{cases}
+
 $$
 
 That is, $u_{i,j,s}=1$ if neighboring pair $(i,j)$ is chosen to cover combination $s$, and $u_{i,j,s}=0$ otherwise.
@@ -84,7 +89,9 @@ u = {(i, j, s): model.new_bool_var(f"u_{i}_{j}_{s}") for (i, j) in neighbours
 **Constraint 1 — Every combination must be covered exactly once:**
 
 $$
+
 \sum_{(i,j)\, :\, (i,j,s) \in u} u_{i,j,s} = 1 \qquad \forall\, s \in S
+
 $$
 
 In the code, this constraint is implemented with `add_exactly_one`:
@@ -100,7 +107,9 @@ for s in s_dic:
 For any two variables $u_{i,j,s_1}$ and $u_{i',j',s_2}$ sharing a cell (that is, $\{i,j\} \cap \{i',j'\} \neq \emptyset$) but whose cell sets aren't identical, we must have:
 
 $$
+
 u_{i,j,s_1} + u_{i',j',s_2} \le 1
+
 $$
 
 In the code:
@@ -121,11 +130,13 @@ In plain terms: if you consider three consecutive cells 5–6–7, OR-Tools can 
 The problem can be summarized as follows (this is a **constraint-satisfaction** problem, not an optimization one — there's no objective to minimize or maximize, we just need to find a *feasible* answer):
 
 $$
+
 \begin{aligned}
 \text{find} \quad & u_{i,j,s} \in \{0,1\} \\
 \text{s.t.} \quad & \sum_{(i,j)\,:\,(i,j,s)\in u} u_{i,j,s} = 1 & \forall\, s \in S \\
 & u_{i,j,s_1} + u_{i',j',s_2} \le 1 & \forall\, (i,j,s_1),(i',j',s_2) \in u,\ \{i,j\}\cap\{i',j'\}\neq\emptyset,\ \{i,j\}\neq\{i',j'\}
 \end{aligned}
+
 $$
 
 Since the grid's cell values are fixed and known in advance (they don't move), all the model has to do is *choose* the right pairs among predetermined candidates — not place or arrange numbers.

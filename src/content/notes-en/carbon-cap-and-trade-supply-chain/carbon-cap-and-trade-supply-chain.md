@@ -39,45 +39,67 @@ To keep things simple, we split the planning horizon into several time periods (
 Model parameters:
 
 $$
-d_t = \text{total demand in period } t, \quad cap_i = \text{capacity of plant } i
+\begin{aligned}
+&d_t = \text{total demand in period } t,\\
+&cap_i = \text{capacity of plant } i
+\end{aligned}
 $$
 
 $$
-c_i = \text{unit production cost at plant } i, \quad e_i = \text{plant } i\text{'s carbon emission intensity}
+\begin{aligned}
+&c_i = \text{unit production cost at plant } i,\\
+&e_i = \text{plant } i\text{'s carbon emission intensity}
+\end{aligned}
 $$
 
 $$
-CAP_t = \text{free emission allowance in period } t, \quad p_t = \text{market permit price in period } t
+\begin{aligned}
+&CAP_t = \text{free emission allowance in period } t,\\
+&p_t = \text{market permit price in period } t
+\end{aligned}
 $$
 
 The main decision variables are each plant's production quantity per period, end-of-period inventory, and the quantity of permits bought or sold:
 
 $$
+
 x_{i,t} \ge 0, \quad Inv_t \ge 0, \quad b_t \ge 0, \quad s_t \ge 0
+
 $$
 
 The objective function minimizes the sum of production cost, inventory-holding cost, and net carbon-permit purchase cost:
 
 $$
-\min \sum_{t}\sum_{i} c_i\, x_{i,t} \;+\; \sum_{t} h\, Inv_t \;+\; \sum_{t} p_t\,(b_t - s_t)
+\begin{aligned}
+&
+\min \sum_{t}\sum_{i} c_i\, x_{i,t} \\\
+&+\,\; \sum_{t} h\, Inv_t \;+\; \sum_{t} p_t\,(b_t - s_t)
+
+\end{aligned}
 $$
 
 The first constraint ensures inventory-demand balance in each period:
 
 $$
+
 Inv_{t-1} + \sum_i x_{i,t} - Inv_t = d_t \qquad \forall t
+
 $$
 
 The second constraint respects each plant's capacity:
 
 $$
+
 x_{i,t} \le cap_i \qquad \forall i, t
+
 $$
 
 The third constraint is the heart of the model: each period's total carbon emissions can't exceed the allowance plus purchased permits (minus sold permits):
 
 $$
+
 \sum_i e_i\, x_{i,t} \le CAP_t + b_t - s_t \qquad \forall t
+
 $$
 
 Once this model is solved, the solver automatically decides whether it's cheaper to shift production to a lower-emission plant, or simply buy more permits on the market. This is exactly the trade-off that planning teams in the real world have to make by hand every month.

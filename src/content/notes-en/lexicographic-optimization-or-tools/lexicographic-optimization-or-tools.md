@@ -39,15 +39,26 @@ Suppose we have $k$ objective functions ranked by priority: $f_1, f_2, \dots, f_
 
 The first stage solves only the most important objective:
 
-$$ z_1^{*} = \min_{x \in X} f_1(x) $$
+$$
+z_1^{*} = \min_{x \in X} f_1(x)
+
+$$
 
 Every later stage repeats the same pattern, adding one more constraint:
 
-$$ z_i^{*} = \min_{x \in X} f_i(x) \quad \text{s.t.} \quad f_j(x) = z_j^{*} ,\ \ j = 1, \dots, i-1 $$
+$$
+
+z_i^{*} = \min_{x \in X} f_i(x) \quad \text{s.t.} \quad f_j(x) = z_j^{*} ,\ \ j = 1, \dots, i-1
+
+$$
 
 This continues until $i=k$. The final solution is the $x$ obtained at the very last stage. In practice, to avoid numerical issues, a small allowed tolerance is often used instead of an exact equality:
 
-$$ f_j(x) \le z_j^{*} + \delta_j $$
+$$
+
+f_j(x) \le z_j^{*} + \delta_j
+
+$$
 
 where $\delta_j$ is a very small number close to zero.
 

@@ -39,23 +39,50 @@ hubCluster: location
 
 دو دسته متغیر تصمیم تعریف می‌کنیم:
 
-$$x_{ij} \in \{0,1\} \quad \text{(واحد } i \text{ به مرکز } j \text{ تخصیص یابد)}$$
+$$
+x_{ij} \in \{0,1\} \quad \text{(واحد } i \text{ به مرکز } j \text{ تخصیص یابد)}
 
-$$y_j \in \{0,1\} \quad \text{(نقطه } j \text{ به‌عنوان مرکز قلمرو فعال شود)}$$
+$$
+
+$$
+
+y_j \in \{0,1\} \quad \text{(نقطه } j \text{ به‌عنوان مرکز قلمرو فعال شود)}
+
+$$
 
 تابع هدف، مجموع فاصله‌های وزن‌دار را کمینه می‌کند:
 
-$$\min \sum_{i \in I} \sum_{j \in J} w_i \, d_{ij} \, x_{ij}$$
+$$
+
+\min \sum_{i \in I} \sum_{j \in J} w_i \, d_{ij} \, x_{ij}
+
+$$
 
 قیدهای اصلی مسئله به این شکل‌اند:
 
-$$\sum_{j \in J} x_{ij} = 1 \qquad \forall i \in I$$
+$$
 
-$$\sum_{j \in J} y_j = p$$
+\sum_{j \in J} x_{ij} = 1 \qquad \forall i \in I
 
-$$x_{ij} \le y_j \qquad \forall i \in I, j \in J$$
+$$
 
-$$(1-\alpha)\frac{W}{p} \le \sum_{i \in I} w_i x_{ij} \le (1+\alpha)\frac{W}{p} \qquad \forall j \in J$$
+$$
+
+\sum_{j \in J} y_j = p
+
+$$
+
+$$
+
+x_{ij} \le y_j \qquad \forall i \in I, j \in J
+
+$$
+
+$$
+
+(1-\alpha)\frac{W}{p} \le \sum_{i \in I} w_i x_{ij} \le (1+\alpha)\frac{W}{p} \qquad \forall j \in J
+
+$$
 
 قید اول تضمین می‌کند هر واحد دقیقاً به یک قلمرو تعلق دارد. قید دوم تعداد قلمروها را ثابت نگه می‌دارد. قید سوم فقط اجازه تخصیص به مراکز فعال را می‌دهد. قید چهارم، همان قید تعادل بار کاری است که این مسئله را خاص می‌کند.
 

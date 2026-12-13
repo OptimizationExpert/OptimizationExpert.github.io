@@ -30,13 +30,28 @@ The street network is a graph $G=(V,E)$ whose vertices are intersections and who
 
 In the optimization literature this is the **Capacitated Arc Routing Problem** (CARP). A simplified formulation is:
 
-$$\min \sum_{k \in K} \sum_{e \in E} c_e \, x_e^k$$
+$$
+\min \sum_{k \in K} \sum_{e \in E} c_e \, x_e^k
 
-$$\sum_{k \in K} z_e^k = 1 \quad \forall e \in R$$
+$$
 
-$$\sum_{e \in R} q_e \, z_e^k \leq Q \quad \forall k \in K$$
+$$
 
-$$x_e^k \geq z_e^k \quad \forall e \in R,\ \forall k \in K$$
+\sum_{k \in K} z_e^k = 1 \quad \forall e \in R
+
+$$
+
+$$
+
+\sum_{e \in R} q_e \, z_e^k \leq Q \quad \forall k \in K
+
+$$
+
+$$
+
+x_e^k \geq z_e^k \quad \forall e \in R,\ \forall k \in K
+
+$$
 
 Here $z_e^k$ is binary and indicates whether machine $k$ is responsible for clearing edge $e$. The variable $x_e^k$ indicates whether machine $k$ traverses edge $e$ at all, either to clear it or just to pass through. Passing without servicing is called **deadheading**. The first constraint makes sure each blocked street is cleared exactly once, and the second respects each machine's capacity. In practice, route connectivity and subtour elimination constraints are also needed so each route is a genuine continuous tour from the depot.
 

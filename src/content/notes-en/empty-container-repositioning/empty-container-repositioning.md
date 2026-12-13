@@ -36,15 +36,26 @@ The variable $x_{ij}^t$ is the number of empty containers sent from port $i$ to 
 
 The objective minimizes the total cost of moving empty containers plus inventory holding cost:
 
-$$ \min \sum_{t \in T} \sum_{(i,j) \in A} c_{ij}\, x_{ij}^{t} \;+\; \sum_{t \in T} \sum_{i \in P} h_i\, I_i^{t} $$
+$$
+\min \sum_{t \in T} \sum_{(i,j) \in A} c_{ij}\, x_{ij}^{t} \;+\; \sum_{t \in T} \sum_{i \in P} h_i\, I_i^{t}
+
+$$
 
 The main constraint is the inventory balance of each port in each period: ending inventory equals previous inventory plus arrivals, minus departures, plus net demand:
 
-$$ I_i^{t} = I_i^{t-1} + \sum_{j} x_{ji}^{t-\tau_{ji}} - \sum_{j} x_{ij}^{t} + d_i^{t} \qquad \forall i \in P,\ t \in T $$
+$$
+
+I_i^{t} = I_i^{t-1} + \sum_{j} x_{ji}^{t-\tau_{ji}} - \sum_{j} x_{ij}^{t} + d_i^{t} \qquad \forall i \in P,\ t \in T
+
+$$
 
 And all variables must be non-negative:
 
-$$ x_{ij}^{t} \ge 0, \qquad I_i^{t} \ge 0 $$
+$$
+
+x_{ij}^{t} \ge 0, \qquad I_i^{t} \ge 0
+
+$$
 
 This is a classic **minimum-cost flow** problem on a time-expanded network. The same simple structure underlies most commercial container management systems in practice.
 

@@ -40,7 +40,11 @@ Many of these models were originally built in GAMS and are now being rewritten i
 **Objective: minimize total cost**
 
 $$
-\min z = \sum_j \text{fcost}_j \, y_j + \sum_i \sum_j \text{tcost1}_{ij} \, x_{ij} + \sum_j \sum_k \text{tcost2}_{jk} \, w_{jk}
+\begin{aligned}
+&\min z = \sum_j \text{fcost}_j \, y_j + \sum_i \sum_j \text{tcost1}_{ij} \, x_{ij}\\
+&+\,\sum_j \sum_k \text{tcost2}_{jk} \, w_{jk}
+
+\end{aligned}
 $$
 
 **Constraints**
@@ -48,25 +52,33 @@ $$
 Plant capacity — a plant cannot ship more than it can produce:
 
 $$
+
 \sum_j x_{ij} \le \text{cap}_i \quad \forall i
+
 $$
 
 DC flow balance — whatever arrives at a DC must leave it (no accumulation):
 
 $$
+
 \sum_i x_{ij} = \sum_k w_{jk} \quad \forall j
+
 $$
 
 DC capacity, linked to the open/closed decision — a DC can only pass through product if it is open, and never more than its capacity:
 
 $$
+
 \sum_k w_{jk} \le \text{dccap}_j \, y_j \quad \forall j
+
 $$
 
 Customer demand — every customer's demand must be fully met:
 
 $$
+
 \sum_j w_{jk} = \text{dem}_k \quad \forall k
+
 $$
 
 That third constraint is the one that makes this a facility-location-style problem rather than a plain transportation problem: it ties the continuous flow variable $w_{jk}$ to the binary $y_j$, so flow can only exist through a DC that the model has chosen to open. Getting this formulation right in the first place is itself a modeling skill worth developing deliberately — see [the art of mathematical modeling](/en/notes/mathematical-modeling-art/) for more on how to go from a word problem like this one to a correct set of constraints.

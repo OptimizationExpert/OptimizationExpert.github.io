@@ -30,15 +30,26 @@ Model the network as a directed graph. Nodes are intersections or important poin
 
 If no arc fails, the shortest path between $s$ and $t$ comes from an ordinary linear programming problem. This problem has a simple dual, expressed through node potential variables $\pi_i$. The network interdiction problem builds directly on this dual. The goal is to knock out at most $K$ arcs so as to increase the shortest-path length as much as possible.
 
-$$\max_{x,\,\pi} \quad \pi_t - \pi_s$$
+$$
+\max_{x,\,\pi} \quad \pi_t - \pi_s
+
+$$
 
 Here, $x_{ij}$ is a binary variable indicating whether arc $(i,j)$ has been knocked out. $\pi_i$ is node $i$'s potential in the shortest-path dual problem. This objective pursues maximizing the remaining distance between the source and the destination.
 
-$$\pi_j - \pi_i \le \ell_{ij} + M_{ij}\, x_{ij} \qquad \forall (i,j) \in A$$
+$$
+
+\pi_j - \pi_i \le \ell_{ij} + M_{ij}\, x_{ij} \qquad \forall (i,j) \in A
+
+$$
 
 This constraint is exactly the shortest-path dual relationship. When the arc isn't knocked out, i.e. $x_{ij}=0$, the ordinary path constraint holds. When the arc is knocked out, the large number $M_{ij}$ effectively neutralizes this constraint, removing that arc from the path.
 
-$$\sum_{(i,j)\in A} x_{ij} \le K, \qquad x_{ij}\in\{0,1\},\ \pi_i \in \mathbb{R},\ \pi_s = 0$$
+$$
+
+\sum_{(i,j)\in A} x_{ij} \le K, \qquad x_{ij}\in\{0,1\},\ \pi_i \in \mathbb{R},\ \pi_s = 0
+
+$$
 
 The first constraint limits the interdiction budget — the disruptive actor can only destroy $K$ arcs. The source node is given a reference potential of zero. Solving this model identifies exactly which $K$ arcs, if missing, would do the most damage. Those same arcs become the top priority for reinforcement investment.
 

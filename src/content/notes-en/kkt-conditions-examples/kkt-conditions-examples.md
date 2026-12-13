@@ -44,27 +44,51 @@ $$
 \text{s.t.} \quad & g(x) \le 0\\
 & h(x) = 0
 \end{aligned}
+
 $$
 
 Here, $g(x)\le0$ is shorthand for $m$ inequality constraints $g_i(x)\le0$, and $h(x)=0$ is shorthand for $p$ equality constraints $h_j(x)=0$. By this note's convention, each inequality constraint gets a multiplier $\mu_i \ge 0$. Each equality constraint gets a free multiplier $\lambda_j$. The Lagrangian function for this problem is:
 
-$$L(x,\mu,\lambda) = f(x) + \sum_{i=1}^{m}\mu_i\, g_i(x) + \sum_{j=1}^{p}\lambda_j\, h_j(x)$$
+$$
+\begin{aligned}
+&
+L(x,\mu,\lambda) = f(x) + \sum_{i=1}^{m}\mu_i\, g_i(x)\\
+&+\,\sum_{j=1}^{p}\lambda_j\, h_j(x)
+
+\end{aligned}
+$$
 
 A point $x^*$ satisfies the KKT conditions if the following four sets of conditions hold simultaneously.
 
-$$\nabla f(x^*) + \sum_{i=1}^{m}\mu_i \nabla g_i(x^*) + \sum_{j=1}^{p}\lambda_j \nabla h_j(x^*) = 0$$
+$$
+
+\nabla f(x^*) + \sum_{i=1}^{m}\mu_i \nabla g_i(x^*) + \sum_{j=1}^{p}\lambda_j \nabla h_j(x^*) = 0
+
+$$
 
 This first condition is called stationarity. It says that at the optimal point, the gradient of the objective function is exactly canceled out by a combination of the constraints' gradients. This is exactly what you saw in the image at the top of this note; the two gradient vectors become aligned at the optimal point.
 
-$$g_i(x^*)\le 0,\qquad h_j(x^*)=0 \qquad \forall i,j$$
+$$
+
+g_i(x^*)\le 0,\qquad h_j(x^*)=0 \qquad \forall i,j
+
+$$
 
 The second condition is primal feasibility. The point must respect all of the problem's original constraints.
 
-$$\mu_i \ge 0 \qquad \forall i$$
+$$
+
+\mu_i \ge 0 \qquad \forall i
+
+$$
 
 The third condition is dual feasibility. Only inequality constraints get non-negative multipliers, since the standard form has already fixed the direction of the inequality.
 
-$$\mu_i\, g_i(x^*) = 0 \qquad \forall i$$
+$$
+
+\mu_i\, g_i(x^*) = 0 \qquad \forall i
+
+$$
 
 The fourth condition is complementary slackness. For every inequality constraint, either the constraint itself is active or its multiplier is zero — never both nonzero at the same time. These exact four conditions are the backbone of the five examples below.
 
@@ -72,25 +96,50 @@ The fourth condition is complementary slackness. For every inequality constraint
 
 Find the closest point to $(3,2)$ subject to $x+y\le4$ and $x,y\ge0$. The unconstrained point $(3,2)$ itself has $x+y=5$, so it isn't feasible.
 
-$$\min_{x,y}\ (x-3)^2+(y-2)^2 \quad \text{s.t.}\quad x+y\le4\ (\mu_1),\quad x\ge0\ (\mu_2),\quad y\ge0\ (\mu_3)$$
+$$
+\begin{aligned}
+\min_{x,y}\ (x-3)^2+(y-2)^2\\
+&\text{s.t.}\quad x+y\le4\ (\mu_1),\quad x\ge0\ (\mu_2),\quad y\ge0\ (\mu_3)
+\end{aligned}
+$$
 
-$$L = (x-3)^2+(y-2)^2+\mu_1(x+y-4)-\mu_2x-\mu_3y$$
+$$
+
+L = (x-3)^2+(y-2)^2+\mu_1(x+y-4)-\mu_2x-\mu_3y
+
+$$
 
 **1. Stationarity:**
 
-$$2(x-3)+\mu_1-\mu_2=0,\qquad 2(y-2)+\mu_1-\mu_3=0$$
+$$
+
+2(x-3)+\mu_1-\mu_2=0,\qquad 2(y-2)+\mu_1-\mu_3=0
+
+$$
 
 **2. Primal feasibility:**
 
-$$x+y\le4,\qquad x\ge0,\qquad y\ge0$$
+$$
+
+x+y\le4,\qquad x\ge0,\qquad y\ge0
+
+$$
 
 **3. Dual feasibility:**
 
-$$\mu_1\ge0,\qquad \mu_2\ge0,\qquad \mu_3\ge0$$
+$$
+
+\mu_1\ge0,\qquad \mu_2\ge0,\qquad \mu_3\ge0
+
+$$
 
 **4. Complementary slackness:**
 
-$$\mu_1(x+y-4)=0,\qquad \mu_2x=0,\qquad \mu_3y=0$$
+$$
+
+\mu_1(x+y-4)=0,\qquad \mu_2x=0,\qquad \mu_3y=0
+
+$$
 
 **How we solve it:** Since the unconstrained point lies in the positive $x,y$ region, we assume $x,y>0$, so $\mu_2=\mu_3=0$. We also assume the constraint $x+y\le4$ is active. With these two assumptions, stationarity gives $x-3=y-2$, i.e. $x=y+1$. Substituting into $x+y=4$ gives $y=1.5$ and $x=2.5$. Then $\mu_1=6-2x=1$.
 
@@ -100,27 +149,61 @@ Now we verify all four conditions with these numbers. Primal feasibility holds s
 
 In a three-node network $S$, $A$, and $T$, the cost of edge $S\to A$ is 2, edge $A\to T$ is 3, and the direct edge $S\to T$ is 7. The goal is to find the shortest path from $S$ to $T$.
 
-$$\min\ 2y_{SA}+3y_{AT}+7y_{ST}$$
+$$
 
-$$\text{s.t.}\quad \underbrace{y_{SA}+y_{ST}=1}_{(\lambda_S)},\quad \underbrace{y_{SA}-y_{AT}=0}_{(\lambda_A)},\quad \underbrace{y_{AT}+y_{ST}=1}_{(\lambda_T)},\quad y\ge0\ (\mu_{SA},\mu_{AT},\mu_{ST})$$
+\min\ 2y_{SA}+3y_{AT}+7y_{ST}
 
-$$L=2y_{SA}+3y_{AT}+7y_{ST}+\lambda_S(1-y_{SA}-y_{ST})+\lambda_A(y_{SA}-y_{AT})+\lambda_T(y_{AT}+y_{ST}-1)-\mu_{SA}y_{SA}-\mu_{AT}y_{AT}-\mu_{ST}y_{ST}$$
+$$
+
+$$
+\begin{aligned}
+&\text{s.t.}\quad \underbrace{y_{SA}+y_{ST}=1}_{(\lambda_S)},\\
+&\underbrace{y_{SA}-y_{AT}=0}_{(\lambda_A)},\\
+&\underbrace{y_{AT}+y_{ST}=1}_{(\lambda_T)},\\
+&y\ge0\ (\mu_{SA},\mu_{AT},\mu_{ST})
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+&
+L=2y_{SA}+3y_{AT}+7y_{ST}+\lambda_S(1-y_{SA}-y_{ST})+\lambda_A(y_{SA}-y_{AT})\\
+&+\,\lambda_T(y_{AT}+y_{ST}-1)-\mu_{SA}y_{SA}-\mu_{AT}y_{AT}-\mu_{ST}y_{ST}
+
+\end{aligned}
+$$
 
 **1. Stationarity** (for each edge $(i,j)$, its multiplier works out to $c_{ij}+\lambda_i-\lambda_j-\mu_{ij}=0$):
 
-$$2+\lambda_S-\lambda_A-\mu_{SA}=0,\qquad 3+\lambda_A-\lambda_T-\mu_{AT}=0,\qquad 7+\lambda_S-\lambda_T-\mu_{ST}=0$$
+$$
+
+2+\lambda_S-\lambda_A-\mu_{SA}=0,\qquad 3+\lambda_A-\lambda_T-\mu_{AT}=0,\qquad 7+\lambda_S-\lambda_T-\mu_{ST}=0
+
+$$
 
 **2. Primal feasibility:**
 
-$$y_{SA}+y_{ST}=1,\qquad y_{SA}-y_{AT}=0,\qquad y_{AT}+y_{ST}=1,\qquad y\ge0$$
+$$
+
+y_{SA}+y_{ST}=1,\qquad y_{SA}-y_{AT}=0,\qquad y_{AT}+y_{ST}=1,\qquad y\ge0
+
+$$
 
 **3. Dual feasibility:**
 
-$$\mu_{SA}\ge0,\qquad \mu_{AT}\ge0,\qquad \mu_{ST}\ge0$$
+$$
+
+\mu_{SA}\ge0,\qquad \mu_{AT}\ge0,\qquad \mu_{ST}\ge0
+
+$$
 
 **4. Complementary slackness:**
 
-$$\mu_{SA}y_{SA}=0,\qquad \mu_{AT}y_{AT}=0,\qquad \mu_{ST}y_{ST}=0$$
+$$
+
+\mu_{SA}y_{SA}=0,\qquad \mu_{AT}y_{AT}=0,\qquad \mu_{ST}y_{ST}=0
+
+$$
 
 **How we solve it:** The three flow-balance equations are linearly dependent, so we take one as a reference: $\lambda_S=0$. We guess that the path $S\to A\to T$ is optimal, i.e. $y_{SA}=y_{AT}=1$ and $y_{ST}=0$. Since $y_{SA}>0$, complementary slackness forces $\mu_{SA}=0$. Substituting into the first equation gives $\lambda_A=2$.
 
@@ -130,25 +213,49 @@ Since $y_{AT}>0$ too, likewise $\mu_{AT}=0$. The second equation with this value
 
 Consider minimizing $x^2+y^2$ subject to the equality constraint $x+2y=6$ and the inequality constraint $x\ge1$.
 
-$$\min_{x,y}\ x^2+y^2\quad\text{s.t.}\quad \underbrace{x+2y=6}_{(\lambda)},\qquad \underbrace{x\ge1}_{(\mu)}$$
+$$
 
-$$L=x^2+y^2+\lambda(x+2y-6)+\mu(1-x)$$
+\min_{x,y}\ x^2+y^2\quad\text{s.t.}\quad \underbrace{x+2y=6}_{(\lambda)},\qquad \underbrace{x\ge1}_{(\mu)}
+
+$$
+
+$$
+
+L=x^2+y^2+\lambda(x+2y-6)+\mu(1-x)
+
+$$
 
 **1. Stationarity:**
 
-$$2x+\lambda-\mu=0,\qquad 2y+2\lambda=0$$
+$$
+
+2x+\lambda-\mu=0,\qquad 2y+2\lambda=0
+
+$$
 
 **2. Primal feasibility:**
 
-$$x+2y=6,\qquad x\ge1$$
+$$
+
+x+2y=6,\qquad x\ge1
+
+$$
 
 **3. Dual feasibility:**
 
-$$\mu\ge0$$
+$$
+
+\mu\ge0
+
+$$
 
 **4. Complementary slackness:**
 
-$$\mu(1-x)=0$$
+$$
+
+\mu(1-x)=0
+
+$$
 
 **How we solve it:** First, assume the inequality constraint is active, i.e. $x=1$. From the equality constraint, $y=2.5$. From the second stationarity equation, $\lambda=-2.5$. Substituting into the first stationarity equation gives $\mu=2(1)+(-2.5)=-0.5$. This number is negative and violates dual feasibility, so this assumption is rejected.
 
@@ -158,25 +265,49 @@ Now assume the inequality constraint is inactive, i.e. $\mu=0$. Stationarity giv
 
 Consider minimizing the distance to the point $(4,4)$ subject to the two constraints $x+y\le4$ and $x\le1$.
 
-$$\min_{x,y}\ (x-4)^2+(y-4)^2\quad\text{s.t.}\quad \underbrace{x+y\le4}_{(\mu_1)},\quad \underbrace{x\le1}_{(\mu_2)}$$
+$$
 
-$$L=(x-4)^2+(y-4)^2+\mu_1(x+y-4)+\mu_2(x-1)$$
+\min_{x,y}\ (x-4)^2+(y-4)^2\quad\text{s.t.}\quad \underbrace{x+y\le4}_{(\mu_1)},\quad \underbrace{x\le1}_{(\mu_2)}
+
+$$
+
+$$
+
+L=(x-4)^2+(y-4)^2+\mu_1(x+y-4)+\mu_2(x-1)
+
+$$
 
 **1. Stationarity:**
 
-$$2(x-4)+\mu_1+\mu_2=0,\qquad 2(y-4)+\mu_1=0$$
+$$
+
+2(x-4)+\mu_1+\mu_2=0,\qquad 2(y-4)+\mu_1=0
+
+$$
 
 **2. Primal feasibility:**
 
-$$x+y\le4,\qquad x\le1$$
+$$
+
+x+y\le4,\qquad x\le1
+
+$$
 
 **3. Dual feasibility:**
 
-$$\mu_1\ge0,\qquad \mu_2\ge0$$
+$$
+
+\mu_1\ge0,\qquad \mu_2\ge0
+
+$$
 
 **4. Complementary slackness:**
 
-$$\mu_1(x+y-4)=0,\qquad \mu_2(x-1)=0$$
+$$
+
+\mu_1(x+y-4)=0,\qquad \mu_2(x-1)=0
+
+$$
 
 **How we solve it:** The unconstrained point $(4,4)$ violates both constraints, so we have to guess which constraint, or constraints, are active. Assuming "neither is active" gives $x=y=4$, which violates primal feasibility. Assuming "only $x+y\le4$ is active" gives $x=y=2$, which violates $x\le1$. Assuming "only $x\le1$ is active" gives $x=1,\,y=4$, which violates $x+y\le4$.
 
@@ -186,25 +317,50 @@ The only remaining assumption is that both constraints are active at once. With 
 
 Consider minimizing $(x-2)^2-(y-1)^2$ subject to $x+y\le3$ and $x,y\ge0$. This objective function is concave in the $y$ direction, so the whole problem is nonconvex.
 
-$$\min_{x,y}\ (x-2)^2-(y-1)^2\quad\text{s.t.}\quad \underbrace{x+y\le3}_{(\mu_1)},\quad \underbrace{x\ge0}_{(\mu_2)},\quad \underbrace{y\ge0}_{(\mu_3)}$$
+$$
+\begin{aligned}
+\min_{x,y}\ (x-2)^2-(y-1)^2\\
+&\text{s.t.}\quad \underbrace{x+y\le3}_{(\mu_1)},\quad \underbrace{x\ge0}_{(\mu_2)},\quad \underbrace{y\ge0}_{(\mu_3)}
+\end{aligned}
+$$
 
-$$L=(x-2)^2-(y-1)^2+\mu_1(x+y-3)-\mu_2x-\mu_3y$$
+$$
+
+L=(x-2)^2-(y-1)^2+\mu_1(x+y-3)-\mu_2x-\mu_3y
+
+$$
 
 **1. Stationarity:**
 
-$$2(x-2)+\mu_1-\mu_2=0,\qquad -2(y-1)+\mu_1-\mu_3=0$$
+$$
+
+2(x-2)+\mu_1-\mu_2=0,\qquad -2(y-1)+\mu_1-\mu_3=0
+
+$$
 
 **2. Primal feasibility:**
 
-$$x+y\le3,\qquad x\ge0,\qquad y\ge0$$
+$$
+
+x+y\le3,\qquad x\ge0,\qquad y\ge0
+
+$$
 
 **3. Dual feasibility:**
 
-$$\mu_1\ge0,\qquad \mu_2\ge0,\qquad \mu_3\ge0$$
+$$
+
+\mu_1\ge0,\qquad \mu_2\ge0,\qquad \mu_3\ge0
+
+$$
 
 **4. Complementary slackness:**
 
-$$\mu_1(x+y-3)=0,\qquad \mu_2x=0,\qquad \mu_3y=0$$
+$$
+
+\mu_1(x+y-3)=0,\qquad \mu_2x=0,\qquad \mu_3y=0
+
+$$
 
 **How we solve it:** First, let's test the point $(2,0)$. Here $y=0$ is active, and $x+y=2<3$ and $x=2>0$ are inactive, so $\mu_1=\mu_2=0$. The first stationarity equation gives $\mu_2=2(0)=0$, which is consistent. The second stationarity equation gives $\mu_3=2-0=2$, which is non-negative. All four conditions hold, and the objective function's value is negative one.
 

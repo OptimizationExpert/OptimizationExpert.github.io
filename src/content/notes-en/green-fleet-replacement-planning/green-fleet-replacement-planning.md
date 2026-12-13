@@ -28,19 +28,34 @@ Consider a fleet of vehicles $i \in I$ over a planning horizon of years $t \in T
 
 The objective minimizes the maintenance cost of the remaining diesel trucks plus the cost of buying new ones.
 
-$$\min \sum_{i \in I}\sum_{t \in T} \Big( m_i(a_{i,t})\, x_{i,t} + C^{EV}\, r_{i,t} \Big)$$
+$$
+\min \sum_{i \in I}\sum_{t \in T} \Big( m_i(a_{i,t})\, x_{i,t} + C^{EV}\, r_{i,t} \Big)
+
+$$
 
 The budget constraint keeps each year's purchases within that year's budget.
 
-$$\sum_{i \in I} r_{i,t}\, C^{EV} \;\leq\; B_t \qquad \forall t \in T$$
+$$
+
+\sum_{i \in I} r_{i,t}\, C^{EV} \;\leq\; B_t \qquad \forall t \in T
+
+$$
 
 The emission constraint keeps total fleet emissions below each year's cap.
 
-$$\sum_{i \in I} \Big(x_{i,t}\, e^{diesel} + (1-x_{i,t})\, e^{EV}\Big) \;\leq\; E_t \qquad \forall t \in T$$
+$$
+
+\sum_{i \in I} \Big(x_{i,t}\, e^{diesel} + (1-x_{i,t})\, e^{EV}\Big) \;\leq\; E_t \qquad \forall t \in T
+
+$$
 
 The last constraint links each truck's status across consecutive years: once a truck has been replaced, it can never go back to diesel.
 
-$$x_{i,t} = x_{i,t-1} - r_{i,t} \qquad \forall i \in I,\ \forall t \in T$$
+$$
+
+x_{i,t} = x_{i,t-1} - r_{i,t} \qquad \forall i \in I,\ \forall t \in T
+
+$$
 
 The model combines the classic **equipment replacement** problem with shared caps across the whole fleet. Replacement for a single truck is easily solved with dynamic programming. But when the budget and emission constraints are shared by all trucks, the decisions are no longer independent: the decision for truck ten affects the options for truck eleven. That is why the whole fleet has to be solved together as one integer program.
 

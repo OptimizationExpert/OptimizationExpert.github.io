@@ -26,12 +26,16 @@ Suppose we have $n$ candidate projects. Project $i$ has a cost $c_i$ and expecte
 
 $$
 \max \sum_{i=1}^{n} v_i x_i \quad \text{s.t.} \quad \sum_{i=1}^{n} c_i x_i \le B, \quad x_i \in \{0,1\}
+
 $$
 
 This is the one-dimensional knapsack. But in the real world we usually have more than one limited resource. Suppose we have $m$ types of resources — budget, engineering person-hours, and a risk ceiling, say. Project $i$ consumes $a_{ir}$ units of resource $r$. The multi-dimensional model generalizes to:
 
 $$
-\max \sum_{i=1}^{n} v_i x_i \quad \text{s.t.} \quad \sum_{i=1}^{n} a_{ir} x_i \le R_r \;\; \forall r \in \{1,\dots,m\}, \quad x_i \in \{0,1\}
+\begin{aligned}
+\max \sum_{i=1}^{n} v_i x_i\\
+&\text{s.t.}\quad \sum_{i=1}^{n} a_{ir} x_i \le R_r \;\; \forall r \in \{1,\dots,m\}, \quad x_i \in \{0,1\}
+\end{aligned}
 $$
 
 If projects have group dependencies, you can add further constraints. For example, project B only makes sense if project A is also selected. A simple logical constraint $x_b \le x_a$ captures exactly that dependency.
