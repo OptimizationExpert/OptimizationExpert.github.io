@@ -1,6 +1,6 @@
 ---
-title: "Operating Room Scheduling: Optimal Surgery Layout"
-description: "How an optimization model and the CP-SAT solver build a hospital's daily operating room schedule with no overlapping surgeries and minimal idle time."
+title: "Operating Room Scheduling Optimization with CP-SAT"
+description: "Operating room scheduling with CP-SAT in Python: build a hospital's daily surgery schedule with no overlapping cases and minimal idle room time."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./operating-room-scheduling_mini.webp"
@@ -10,7 +10,7 @@ imageAlt: "Scheduling three hospital operating rooms on a daily Gantt chart"
 tags: ["Healthcare Optimization", "Scheduling", "Operating Room", "OR-Tools", "CP-SAT", "Hospital Management"]
 ---
 
-Every morning, a hospital's operating-room manager has to decide which surgery starts in which room and at what time. The decision looks simple. But any mistake in it either leaves an expensive operating room idle, or delays a patient's surgery by hours.
+Every morning, a hospital's operating-room manager has to decide which surgery starts in which room and at what time. The decision looks simple. But any mistake in it either leaves an expensive operating room idle, or delays a patient's surgery by hours. Operating room scheduling is the core of hospital operations scheduling, because almost every other plan in the hospital depends on it.
 
 ## Why Operating Room Scheduling Is So Critical
 

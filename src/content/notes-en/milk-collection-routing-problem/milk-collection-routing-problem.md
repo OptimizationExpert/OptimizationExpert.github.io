@@ -94,6 +94,8 @@ After solving, the exact farm visit order and the tanker's full route are known.
 
 If you need [help with an optimization project](/en/services/) of your own, or want to learn [mathematical modeling](/courses/optimization-modeling/) from the ground up, these two pages are a good place to start.
 
+When collection trucks are based at several plants instead of one, the model becomes a [multiple depot vehicle routing problem](/en/notes/multi-depot-vehicle-routing-problem/).
+
 ## Frequently Asked Questions
 
 <h3>Is this model only for large dairy cooperatives?</h3>

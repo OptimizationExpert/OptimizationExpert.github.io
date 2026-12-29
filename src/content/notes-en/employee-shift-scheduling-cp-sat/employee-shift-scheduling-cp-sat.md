@@ -92,6 +92,8 @@ If you write your own model, or just have an idea for formulating the new constr
 
 If you need [help with an optimization project](/en/services/) of your own, or want to learn [mathematical modeling](/courses/optimization-modeling/) from the ground up, these two pages are a good place to start.
 
+For more CP-SAT modeling patterns, from interval variables to performance tuning, see the [CP-SAT scheduling guide](/en/notes/cpsat-scheduling-guide/).
+
 ## Frequently Asked Questions
 
 <h3>How is this different from airline crew pairing?</h3>

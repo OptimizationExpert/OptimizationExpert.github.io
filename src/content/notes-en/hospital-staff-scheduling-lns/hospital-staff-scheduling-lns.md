@@ -67,6 +67,8 @@ This is an active research area. Intelligently choosing which ward or time windo
 
 If you need [help with an optimization project](/en/services/) for your own hospital's workforce scheduling, this page is a good place to start.
 
+Staff rosters and room schedules are usually built together in practice; the note on [operating room scheduling](/en/notes/operating-room-scheduling/) shows the room side of hospital operations scheduling.
+
 ## Frequently Asked Questions
 
 <h3>Is LNS necessary for smaller hospitals too?</h3>

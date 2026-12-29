@@ -77,6 +77,8 @@ Solving this problem doesn't require expensive commercial software. Google's ope
 
 This data can be read directly from an Excel or CSV file, with columns for patient ID, protocol type, duration, and drug-ready time, and fed straight into the model. For centers that view the problem through a more cost-based, linear lens, there's another option: combining [Pyomo](https://www.pyomo.org/) or [PuLP](https://coin-or.github.io/pulp/) with open-source solvers like [HiGHS](https://highs.dev/) or [CBC](https://github.com/coin-or/Cbc). The key point is that even a small chemotherapy unit in a public hospital, with no budget for commercial hospital scheduling software, can build a practical, free scheduling system for itself using these same open-source Python tools.
 
+Chair scheduling is one piece of wider hospital operations scheduling; the same CP-SAT ideas drive [operating room scheduling](/en/notes/operating-room-scheduling/), where surgeries must fit into rooms without overlap.
+
 If you need [help with an optimization project](/en/services/) of your own, or want to learn [mathematical modeling](/courses/optimization-modeling/) from the ground up, these two pages are a good place to start.
 
 ### Frequently Asked Questions

@@ -83,6 +83,8 @@ From here, the capacity constraints, the link between `assign` and `open_hub`, a
 
 If you'd like a structured introduction to building optimization models like this one, the Persian-language course on <a href="/courses/optimization-modeling/" hreflang="fa" style="color:#2563EB; font-weight:bold;">mathematical modeling</a> is a solid starting point. For help applying this model to your own distribution network, the <a href="/en/services/" style="color:#2563EB; font-weight:bold;">services page</a> is a good place to start.
 
+If the trucks themselves leave from several distribution centers, the first echelon turns into a [multi-depot vehicle routing problem (MDVRP)](/en/notes/multi-depot-vehicle-routing-problem/).
+
 ## Frequently Asked Questions
 
 <h3>Why not just use smaller trucks everywhere instead of building micro-hubs?</h3>

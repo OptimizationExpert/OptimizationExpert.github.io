@@ -75,6 +75,8 @@ For work that leans more toward analyzing a real network, the two libraries [pan
 
 If you need [help with an optimization project](/en/services/) of your own, or want to learn <a href="/courses/optimization-modeling/" hreflang="fa" style="color:#2563EB; font-weight:bold;">mathematical modeling</a> from the ground up, these two pages are a good place to start.
 
+DC-OPF is also the network model inside long-term grid planning: [transmission expansion planning (TEP)](/en/notes/transmission-expansion-planning-milp/) adds binary build decisions for candidate lines on top of it.
+
 ## Frequently Asked Questions
 
 <h3>What's the difference between DC-OPF and AC power flow?</h3>

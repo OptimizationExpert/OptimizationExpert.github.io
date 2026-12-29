@@ -160,6 +160,8 @@ Running this code on the sample data above, CP-SAT finds the best resource-usage
 
 If you need [help with an optimization project](/en/services/) of your own, the services page is a good place to start.
 
+For a full reference on interval variables, no-overlap and solver tuning, see the [CP-SAT scheduling guide](/en/notes/cpsat-scheduling-guide/).
+
 ## Frequently Asked Questions
 
 <h3>Is job shop scheduling the same as the vehicle routing problem?</h3>

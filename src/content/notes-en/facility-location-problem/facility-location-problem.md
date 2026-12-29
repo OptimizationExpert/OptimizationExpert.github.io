@@ -1,6 +1,6 @@
 ---
-title: "Warehouse Location: Where Should You Build to Cut Costs?"
-description: "An introduction to the Facility Location Problem in supply chain design, and how to solve it with open-source Python tools."
+title: "Warehouse and Factory Location Optimization in Python"
+description: "Spatial optimization for locating warehouses and factories: the facility location problem in supply chain design and how to solve it with Python tools."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./facility-location-problem-mini.webp"
@@ -11,6 +11,8 @@ tags: ["Supply Chain", "Facility Location", "Constraint Programming", "OR-Tools"
 ---
 
 Imagine you're the supply chain manager at Danone France, and you have to decide where to build your regional warehouses. You have dozens of candidate cities, each with a different construction and upkeep cost, and hundreds of stores across the country that need daily deliveries from one of these warehouses.
+
+The same question applies to factories and plants, and in operations research it is known as the **facility location problem**, a classic form of spatial optimization.
 
 Build too few warehouses, and daily shipping costs to distant stores spiral out of control. Build a warehouse in every city, and fixed construction and maintenance costs multiply without necessarily saving anything on transport.
 

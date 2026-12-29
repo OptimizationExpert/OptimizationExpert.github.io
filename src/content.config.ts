@@ -104,6 +104,7 @@ const coursesCollection = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/courses' }),
   schema: ({ image }) => z.object({
     ...commonContentFields(image),
+    seoTitle: z.string().optional(),
     duration: z.string().optional(),
     level: z.string().optional(),
     minimalImage: imageField(image),

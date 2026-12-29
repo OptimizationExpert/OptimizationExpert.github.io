@@ -107,6 +107,8 @@ One important practical point is validating the model against a few weeks of rea
 
 If you need [help with an optimization project](/en/services/) of your own, the consultation page is a good place to start.
 
+Sterilization capacity only matters because of the surgery plan upstream; see [operating room scheduling](/en/notes/operating-room-scheduling/) for how that daily schedule is built with CP-SAT.
+
 ## Frequently Asked Questions
 
 <h3>Does this model only apply to large hospitals?</h3>

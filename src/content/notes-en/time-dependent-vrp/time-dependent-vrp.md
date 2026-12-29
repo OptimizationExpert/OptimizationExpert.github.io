@@ -91,6 +91,8 @@ After solving the model, you can use [NetworkX](https://networkx.org/) to draw e
 
 If you need [help with an optimization project](/en/services/) of your own, the services page is a good place to start.
 
+When vehicles start from several warehouses rather than one, the problem becomes the [multi-depot vehicle routing problem (MDVRP)](/en/notes/multi-depot-vehicle-routing-problem/), where customer-to-depot assignment and routing are decided together.
+
 ## Frequently Asked Questions
 
 <h3>What's the difference between TDVRP and the regular Vehicle Routing Problem (VRP)?</h3>

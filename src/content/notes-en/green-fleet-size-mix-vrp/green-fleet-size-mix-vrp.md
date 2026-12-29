@@ -118,6 +118,8 @@ This is only the model's skeleton; flow balance, capacity, electric range and th
 
 If you need [help with an optimization project](/en/services/) of your own, or want to learn [mathematical modeling](/courses/optimization-modeling/) from the ground up, these two pages are a good place to start.
 
+With vehicles based at more than one warehouse, the fleet decision is coupled with depot assignment, as in the [multi-depot vehicle routing problem (MDVRP)](/en/notes/multi-depot-vehicle-routing-problem/).
+
 ## Frequently Asked Questions
 
 <h3>How is this problem different from ordinary green routing?</h3>

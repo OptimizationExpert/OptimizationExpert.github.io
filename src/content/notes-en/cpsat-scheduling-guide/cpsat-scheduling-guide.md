@@ -1,6 +1,6 @@
 ---
 title: "The Complete CP-SAT Scheduling Guide in OR-Tools: A Reference with Python"
-seoTitle: "OR-Tools CP-SAT in Python: Scheduling Guide with Examples"
+seoTitle: "CP-SAT Solver in Python: OR-Tools Scheduling Guide"
 description: "A complete CP-SAT scheduling guide in Python: interval variables, no-overlap, job shop, RCPSP and performance tuning, with full OR-Tools code examples."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
@@ -11,9 +11,9 @@ imageAlt: "From modeling to solution with CP-SAT: variables and constraints, the
 tags: ["Optimization", "Constraint Programming", "OR-Tools", "Scheduling", "Python", "CP-SAT"]
 ---
 
-This note is your reference for learning the CP-SAT solver from OR-Tools. CP-SAT is a free, open-source tool for solving discrete scheduling and optimization problems. This module is part of Google's OR-Tools.
+This note is your reference for learning the CP-SAT solver from OR-Tools (often searched as "CP SAT" or "CPSAT"). CP-SAT is a free, open-source tool for solving discrete scheduling and optimization problems. This module is part of Google's OR-Tools.
 
-These same techniques underpin many real-world supply chain and transportation problems. The <a href="/courses/production-planning-scheduling/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Production Planning and Scheduling with Python</a> course teaches these problems with full implementations.
+These same techniques underpin many real-world scheduling problems in manufacturing and services. The <a href="/courses/production-planning-scheduling/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Production Planning and Scheduling with Python</a> course teaches these problems with full implementations.
 
 In healthcare too, nurse and operating-room scheduling is solved with exactly this tool. That's precisely the subject of the <a href="/courses/health-opt/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Healthcare Systems Optimization and Decision-Making with Python</a> course.
 

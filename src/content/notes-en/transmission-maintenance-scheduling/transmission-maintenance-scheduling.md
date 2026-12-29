@@ -104,6 +104,8 @@ for l in assets:
 
 If you need [help with an optimization project](/en/services/) of your own, or want to learn [mathematical modeling](/courses/optimization-modeling/) from the ground up, these two pages are a good place to start.
 
+Maintenance planning works on the existing grid; deciding which new lines to build is the separate [transmission expansion planning (TEP)](/en/notes/transmission-expansion-planning-milp/) problem.
+
 ## Frequently Asked Questions
 
 <h3>How is this different from emergency repairs?</h3>

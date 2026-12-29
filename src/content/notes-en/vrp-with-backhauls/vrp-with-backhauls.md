@@ -93,6 +93,8 @@ From here, the sequencing constraint shown above, the two separate capacity limi
 
 If you'd like a structured walkthrough of building routing models like this one, the Persian-language course on <a href="/courses/vrp-python/" hreflang="fa" style="color:#2563EB; font-weight:bold;">vehicle routing with Python</a> covers it in depth. The note on [the time-dependent vehicle routing problem](/en/notes/time-dependent-vrp/) looks at another real-world complication — travel time that depends on time of day — that can be combined with the backhaul structure covered here.
 
+Backhauls combine naturally with several starting warehouses; that extension is the [multi-depot vehicle routing problem (MDVRP)](/en/notes/multi-depot-vehicle-routing-problem/).
+
 ## Frequently Asked Questions
 
 <h3>Why can't a truck just pick up and deliver in any order?</h3>

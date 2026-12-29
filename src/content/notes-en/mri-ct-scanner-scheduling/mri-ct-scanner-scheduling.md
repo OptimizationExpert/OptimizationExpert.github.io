@@ -97,6 +97,8 @@ The course <a href="/courses/health-opt/" hreflang="fa" style="color:#2563EB; fo
 
 If you need [help with an optimization project](/en/services/) for your own hospital or imaging center's specific problem, you can start from that same page.
 
+Scanner slots compete for the same patients and staff as the surgical plan; [operating room scheduling](/en/notes/operating-room-scheduling/) applies the same interval-variable approach to surgeries.
+
 ## Frequently Asked Questions
 
 <h3>Why can't this schedule just be built with a simple Excel sheet?</h3>

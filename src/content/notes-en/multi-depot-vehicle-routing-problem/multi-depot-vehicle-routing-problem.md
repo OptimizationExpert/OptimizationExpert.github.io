@@ -10,7 +10,7 @@ imageAlt: "Three depots, each shown in a different color, serving its own cluste
 tags: ["Supply Chain", "Vehicle Routing", "OR-Tools", "Python", "Optimization"]
 ---
 
-In the classic Vehicle Routing Problem, every vehicle starts and ends its day at a single, shared depot. Real distribution networks are rarely that simple. A retail chain or a beverage company usually operates several regional warehouses at once, and a vehicle that starts its route from one of them doesn't need to return to any of the others. The **Multi-Depot Vehicle Routing Problem (MDVRP)** builds exactly this reality into the model: multiple depots, each with its own fleet, serving a shared pool of customers.
+In the classic Vehicle Routing Problem, every vehicle starts and ends its day at a single, shared depot. Real distribution networks are rarely that simple. A retail chain or a beverage company usually operates several regional warehouses at once, and a vehicle that starts its route from one of them doesn't need to return to any of the others. The **Multi-Depot Vehicle Routing Problem (MDVRP)**, also called the multiple depot vehicle routing problem, builds exactly this reality into the model: multiple depots, each with its own fleet, serving a shared pool of customers.
 
 ## What's the Real Problem?
 

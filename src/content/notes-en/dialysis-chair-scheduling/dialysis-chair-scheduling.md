@@ -99,6 +99,8 @@ for p in patients:
 
 This is just the model's initial core, not a complete, ready-to-run implementation. Filling in the capacity constraints and the objective depends on each dialysis center's specific data and rules.
 
+For a closely related hospital operations scheduling problem with rooms instead of chairs, see [operating room scheduling with CP-SAT](/en/notes/operating-room-scheduling/).
+
 If you need [help with an optimization project](/en/services/) of your own, or want to learn [mathematical modeling](/courses/optimization-modeling/) from the ground up, these two pages are a good place to start.
 
 ### Frequently Asked Questions
