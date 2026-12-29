@@ -1,6 +1,6 @@
 ---
 title: "The Last-Time-Buy Problem: How Many Spare Parts to Order?"
-description: "The last-time-buy decision for spare parts after production ends: a two-stage stochastic optimization model to size the final order, implemented in Python with Pyomo."
+description: "The last-time-buy decision for spare parts after production ends: a two-stage stochastic model to size the final order, implemented in Python with Pyomo."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./last-time-buy-spare-parts-problem_mini.webp"

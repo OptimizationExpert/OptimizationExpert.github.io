@@ -1,6 +1,6 @@
 ---
-title: "Mathematical Modeling: Why It Matters Before You Write a Line of Code"
-description: "A complete guide to mathematical modeling: the components of a model with a full worked example, LP, MILP, NLP and CP compared, common mistakes, and the path from model to code in Pyomo and OR-Tools."
+title: "Mathematical Modeling: Why It Matters Before You Code"
+description: "A complete guide to mathematical modeling: model components with a worked example, LP, MILP, NLP and CP compared, common mistakes, and Pyomo code."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./modeling-mini.webp"

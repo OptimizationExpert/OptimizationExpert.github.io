@@ -1,6 +1,6 @@
 ---
-title: "Optimal PMU Placement for Full Power Grid Observability with CP-SAT"
-description: "How do you find the minimum number of PMUs for full grid observability? Modeling with constraint programming (CP-SAT) and testing on 66 networks from 4 to 82,000 buses."
+title: "Optimal PMU Placement for Grid Observability with CP-SAT"
+description: "Find the minimum number of PMUs for full grid observability with constraint programming (CP-SAT), tested on 66 networks from 4 to 82,000 buses."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./pmu-allocation-cp-sat-Mini.webp"

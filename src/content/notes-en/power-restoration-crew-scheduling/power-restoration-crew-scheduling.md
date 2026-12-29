@@ -1,5 +1,5 @@
 ---
-title: "Power Grid Restoration After a Disaster: Routing and Scheduling Repair Crews"
+title: "Power Restoration: Routing and Scheduling Repair Crews"
 description: "Combining routing and repair scheduling to dispatch a limited number of repair crews after a storm or earthquake, with critical facilities restored first."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"

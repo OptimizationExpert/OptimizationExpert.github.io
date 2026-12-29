@@ -1,6 +1,6 @@
 ---
-title: "Chemotherapy Chair Scheduling: Waiting Time Is a Clinical Cost Too"
-description: "Looking at the optimization problem behind scheduling chairs and nurses in an outpatient chemotherapy unit, and solving it with open-source Python tools like OR-Tools."
+title: "Chemotherapy Chair Scheduling with Optimization"
+description: "The optimization problem behind scheduling chairs and nurses in an outpatient chemotherapy unit, and how to solve it with OR-Tools and other Python tools."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./chemotherapy-chair-scheduling_mini.webp"

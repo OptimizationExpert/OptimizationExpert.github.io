@@ -1,6 +1,6 @@
 ---
-title: "Demand Response Scheduling: Cheap Consumption Without Stressing the Grid"
-description: "Demand response scheduling in power systems and its MILP formulation, for shifting industrial consumption, cutting electricity costs, and flattening grid peak load."
+title: "Demand Response Scheduling with MILP"
+description: "Demand response scheduling as a MILP: shift industrial consumption to cheaper hours, cut electricity costs and flatten the grid's peak load, in Python."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./demand-response-scheduling-milp_mini.webp"

@@ -1,6 +1,6 @@
 ---
 title: "Why Won't They Give You the Paper's Data?"
-description: "Most optimization papers don't publish their real data, and the reason is usually not confidentiality. A blunt look at this issue, plus a practical alternative strategy."
+description: "Most optimization papers do not publish their real data, and confidentiality is rarely the reason. A blunt look at the issue and a practical alternative."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./paper-data-myth_mini.webp"

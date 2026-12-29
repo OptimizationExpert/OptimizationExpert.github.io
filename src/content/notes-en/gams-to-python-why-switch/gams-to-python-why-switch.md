@@ -1,6 +1,6 @@
 ---
 title: "Why Migrate from GAMS to the Python Optimization Ecosystem"
-description: "A practical look at why teams move optimization models from GAMS to Python: licensing and access constraints, the open-source solver ecosystem, unified data and reporting workflows, and where GAMS still has the edge."
+description: "Why teams migrate optimization models from GAMS to Python: licensing, open-source solvers, unified data and reporting, and where GAMS still has the edge."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./gams-to-python-why-switch_mini.webp"

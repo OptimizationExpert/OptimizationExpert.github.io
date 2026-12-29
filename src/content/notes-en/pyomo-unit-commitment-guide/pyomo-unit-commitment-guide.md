@@ -1,6 +1,6 @@
 ---
 title: "Unit Commitment with Pyomo: Two Modeling Approaches"
-description: "A Unit Commitment reference covering both the classic binary formulation and Generalized Disjunctive Programming (GDP) with the hull transform, with full Pyomo code for each."
+description: "Unit commitment in Pyomo two ways: the classic binary formulation and Generalized Disjunctive Programming with the hull transform, with full code for each."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./pyomo-unit-commitment-guide_mini.webp"

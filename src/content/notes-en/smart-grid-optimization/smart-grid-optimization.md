@@ -1,6 +1,6 @@
 ---
 title: "Optimization and the Smart Grid"
-description: "An introduction to the smart grid, the mathematical formulation of voltage and reactive power control, and its implementation with open-source Python tools."
+description: "An introduction to the smart grid, the formulation of voltage and reactive power control, and its implementation with open-source Python tools."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./smart-grid-optimization-mini.webp"

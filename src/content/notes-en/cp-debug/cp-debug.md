@@ -1,5 +1,5 @@
 ---
-title: "The MODEL_INVALID Error in CP-SAT: From the Solver Log to Finding the Bug"
+title: "CP-SAT MODEL_INVALID Error: Debugging with the Solver Log"
 description: "We run a CP-SAT script with a hidden bug, get a MODEL_INVALID error, turn on the solver log and interpret it line by line, and learn how to prevent it."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"

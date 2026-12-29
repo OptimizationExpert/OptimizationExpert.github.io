@@ -1,6 +1,6 @@
 ---
 title: "Economic-Environmental Dispatch: Trade Cost for Clean Air?"
-description: "Economic dispatch when power-plant pollution matters too; a bi-objective cost-emissions model and tracing the Pareto frontier with the epsilon-constraint technique in Python."
+description: "Economic dispatch when power-plant emissions matter too: a bi-objective cost-emission model and its Pareto frontier with the epsilon-constraint method."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./economic-emission-dispatch_mini.webp"

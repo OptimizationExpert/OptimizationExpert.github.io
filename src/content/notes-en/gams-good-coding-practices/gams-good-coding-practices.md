@@ -1,6 +1,6 @@
 ---
 title: "Six Habits of Good GAMS Code"
-description: "Six concrete habits for writing maintainable GAMS models: descriptive naming, disciplined commenting, raw over processed data, domain checking, smart set definitions, and consistent formatting — with before/after code examples."
+description: "Six habits for maintainable GAMS models: clear naming, disciplined comments, raw data, domain checking, smart set definitions and consistent formatting."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./gams-good-coding-practices_mini.webp"

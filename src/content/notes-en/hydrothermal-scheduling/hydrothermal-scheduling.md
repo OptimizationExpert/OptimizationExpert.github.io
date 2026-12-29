@@ -1,6 +1,6 @@
 ---
-title: "Hydrothermal Coordination: Joint Scheduling of Power Generation"
-description: "Mathematical modeling of hydrothermal coordination for jointly scheduling a hydroelectric dam and a thermal plant, with an optimization formulation and a practical Pyomo implementation."
+title: "Hydrothermal Scheduling: Hydro and Thermal Coordination"
+description: "Hydrothermal coordination for jointly scheduling a hydro reservoir and a thermal plant: the optimization formulation and a practical Pyomo implementation."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./hydrothermal-scheduling_mini.webp"

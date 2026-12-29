@@ -1,6 +1,6 @@
 ---
 title: "The Epsilon-Constraint Method for Bi-Objective Optimization"
-description: "When two objective functions conflict, the epsilon-constraint method traces out the entire Pareto frontier; includes a complete nonlinear example and GAMS code."
+description: "When two objectives conflict, the epsilon-constraint method traces the whole Pareto frontier. A complete nonlinear example with GAMS and Python code."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./epsilon-constraint-mini.webp"

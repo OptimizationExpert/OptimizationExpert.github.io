@@ -9,7 +9,7 @@ image: "./renewable-grid-connection-optimization.webp"
 imageAlt: "نمودار اتصال چند نیروگاه بادی و خورشیدی به یک پست برق با ظرفیت محدود"
 tags: ["سیستم قدرت", "انرژی تجدیدپذیر", "MILP", "برنامه‌ریزی خطی عدد صحیح", "Pyomo"]
 relatedCourses: ["advanced-power-system"]
-relatedNotes: ["dg-placement-sizing-milp", "transmission-expansion-planning-milp", "wind-farm-layout-optimization"]
+relatedNotes: ["capacitor-placement-distribution-milp", "transmission-expansion-planning-milp", "wind-farm-layout-optimization"]
 ---
 
 این روزها صف درخواست اتصال نیروگاه‌های خورشیدی و بادی به شبکه برق طولانی شده است. هر توسعه‌گر می‌خواهد نیروگاهش هرچه زودتر وصل شود. اما ظرفیت ترانسفورماتور و فیدر هر پست برق محدود است. مجموع ظرفیت متقاضیان اغلب از ظرفیت پست بیشتر است. باید تصمیم گرفت کدام پروژه وصل شود. باید تصمیم گرفت کدام با ظرفیت کمتر وصل شود. و باید مشخص شود کدام پروژه باید منتظر بماند. این دقیقاً همان مسئله‌ای است که این یادداشت با یک مدل بهینه‌سازی عدد صحیح مختلط حل می‌کند.
@@ -80,7 +80,7 @@ model.capacity_link = pyo.Constraint(model.I, rule=capacity_link_rule)
 # ادامه قیود و تابع هدف به همین شیوه تعریف می‌شوند
 ```
 
-برای یادگیری قدم‌به‌قدم همین نوع مدل‌سازی، می‌توانید نگاهی به دوره [بهینه‌سازی پیشرفته سیستم قدرت](/courses/advanced-power-system/) بیندازید. مدل بالا را می‌توان به‌سادگی به مسئله [مکان‌یابی و اندازه‌گذاری تولید پراکنده](/notes/dg-placement-sizing-milp/) هم مرتبط کرد. هر دو مسئله حول تخصیص ظرفیت محدود شبکه می‌چرخند.
+برای یادگیری قدم‌به‌قدم همین نوع مدل‌سازی، می‌توانید نگاهی به دوره [بهینه‌سازی پیشرفته سیستم قدرت](/courses/advanced-power-system/) بیندازید. مدل بالا را می‌توان به‌سادگی به مسئله [جایابی خازن در شبکه توزیع](/notes/capacitor-placement-distribution-milp/) هم مرتبط کرد. هر دو مسئله حول تخصیص ظرفیت محدود شبکه می‌چرخند.
 
 ![نمودار میانی مربوط به کوتاه‌سازی ظرفیت اتصال تجدیدپذیر به شبکه](./renewable-grid-connection-optimization-mid.webp)
 

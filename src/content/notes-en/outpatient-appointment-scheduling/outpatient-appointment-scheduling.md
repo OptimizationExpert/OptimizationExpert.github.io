@@ -1,5 +1,5 @@
 ---
-title: "Outpatient Appointment Scheduling: A Smart Booking Math Model"
+title: "Outpatient Appointment Scheduling with Optimization"
 description: "How an optimization model and the CP-SAT solver can design outpatient clinic scheduling so patient no-shows are compensated for while wait times stay low."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"

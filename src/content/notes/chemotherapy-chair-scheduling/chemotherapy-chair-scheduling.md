@@ -9,7 +9,7 @@ image: "./chemotherapy-chair-scheduling.webp"
 imageAlt: "چیدمان بخش شیمی‌درمانی سرپایی با چند صندلی انفوزیون، پمپ سرم، پرستاران و تابلوی زمان‌بندی بیماران"
 tags: ["بهینه‌سازی در حوزه سلامت", "زمان‌بندی شیمی‌درمانی", "برنامه‌ریزی محدودیت", "OR-Tools", "بهینه‌سازی"]
 relatedCourses: ["health-opt"]
-relatedNotes: ["operating-room-scheduling", "nurse-rostering-cp-sat"]
+relatedNotes: ["operating-room-scheduling", "employee-shift-scheduling-cp-sat"]
 hubCluster: health
 ---
 

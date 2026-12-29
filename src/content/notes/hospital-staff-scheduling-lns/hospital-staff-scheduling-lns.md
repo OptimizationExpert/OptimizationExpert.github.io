@@ -9,7 +9,7 @@ image: "./hospital-staff-scheduling-lns.webp"
 imageAlt: "چهار بخش بیمارستان با برنامه شیفت پرستاران و نماد تخریب و بازسازی بخشی از برنامه آی‌سی‌یو"
 tags: ["بهینه‌سازی در حوزه سلامت", "جستجوی همسایگی بزرگ", "زمان‌بندی پرستاران", "CP-SAT", "OR-Tools"]
 relatedCourses: ["health-opt"]
-relatedNotes: ["large-neighborhood-search-guide", "nurse-rostering-cp-sat", "employee-shift-scheduling-cp-sat"]
+relatedNotes: ["large-neighborhood-search-guide", "employee-shift-scheduling-cp-sat"]
 hubCluster: techniques
 ---
 

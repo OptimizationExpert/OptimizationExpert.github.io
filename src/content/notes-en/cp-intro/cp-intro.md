@@ -1,6 +1,6 @@
 ---
 title: "Finding All Solutions with OR-Tools"
-description: "Learn to find all solutions to a model with Constraint Programming in OR-Tools; a simple, runnable Python example for understanding how to enumerate solutions."
+description: "Find all solutions to a constraint programming model in OR-Tools: a simple, runnable Python example that shows how solution enumeration works step by step."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./cp-intro-mini.webp"

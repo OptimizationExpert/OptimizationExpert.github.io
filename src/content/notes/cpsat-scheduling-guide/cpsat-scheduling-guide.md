@@ -10,7 +10,7 @@ imageAlt: "از مدل‌سازی تا جواب با CP-SAT: متغیرها و �
 tags: ["بهینه‌سازی", "برنامه‌ریزی محدودیت", "OR-Tools", "زمان‌بندی", "پایتون", "CP-SAT"]
 hubCluster: "scheduling"
 relatedCourses: ["vrp-python", "health-opt"]
-relatedNotes: ["nurse-rostering-cp-sat"]
+relatedNotes: ["employee-shift-scheduling-cp-sat"]
 ---
 
 این یادداشت، مرجع فارسی‌زبان شما برای یادگیری سالور CP-SAT از OR-Tools است. CP-SAT ابزاری متن‌باز و رایگان برای حل مسائل زمان‌بندی و بهینه‌سازی گسسته است. این ماژول بخشی از OR-Tools گوگل است.

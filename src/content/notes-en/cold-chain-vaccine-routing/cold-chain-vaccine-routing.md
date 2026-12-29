@@ -1,6 +1,6 @@
 ---
-title: "Cold-Chain Routing: When Temperature Becomes an Optimization Constraint Too"
-description: "A look at vehicle routing for vaccines and temperature-sensitive medicines, where the cumulative risk of a cold-chain break has to be modeled alongside time and capacity."
+title: "Cold-Chain Vaccine Routing: Temperature as a Constraint"
+description: "Vehicle routing for vaccines and temperature-sensitive medicines, where the cumulative risk of a cold-chain break is modeled alongside time and capacity."
 pubDate: 2026-12-05
 author: "Alireza Soroudi"
 minimalImage: "./cold-chain-vaccine-routing_mini.webp"

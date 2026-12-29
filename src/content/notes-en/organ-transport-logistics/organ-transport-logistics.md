@@ -1,6 +1,6 @@
 ---
 title: "Organ Transplant Logistics: Routing in a Race Against Time"
-description: "Optimizing the route and vehicle choice for transporting a transplant organ before its viability window closes — modeling a routing problem that races against the clock."
+description: "Optimizing the route and vehicle for transporting a transplant organ before its viability window closes: a routing problem that races against the clock."
 pubDate: 2026-12-05
 author: "Alireza Soroudi"
 minimalImage: "./organ-transport-logistics_mini.webp"

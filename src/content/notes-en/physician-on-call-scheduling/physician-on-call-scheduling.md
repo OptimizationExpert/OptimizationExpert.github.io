@@ -1,6 +1,6 @@
 ---
 title: "Physician On-Call Scheduling: Modeling the Rest Rule"
-description: "Modeling on-call scheduling for physicians and residents while respecting safe-rest constraints and fairly distributing night shifts, implemented with CP-SAT in Python."
+description: "On-call scheduling for physicians and residents with safe-rest rules and fairly shared night shifts, modeled and solved with CP-SAT in Python."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./physician-on-call-scheduling_mini.webp"

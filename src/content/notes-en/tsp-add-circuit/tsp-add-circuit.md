@@ -1,6 +1,6 @@
 ---
 title: "Traveling Salesman: Modeling TSP with add_circuit in CP-SAT"
-description: "Modeling the traveling salesman problem (TSP) with the add_circuit constraint in CP-SAT; no manual subtour elimination needed, with the full math formulation and Python code in OR-Tools."
+description: "Model the traveling salesman problem with CP-SAT's add_circuit constraint, with no manual subtour elimination, plus the formulation and OR-Tools code."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./tsp-add-circuit_mini.webp"

@@ -9,7 +9,7 @@ image: "./wind-farm-layout-optimization.webp"
 imageAlt: "نقشه مفهومی چیدمان توربین‌های بادی روی یک شبکه کاندید همراه با جریان باد و سایه باد پشت هر توربین"
 tags: ["سیستم قدرت", "انرژی تجدیدپذیر", "بهینه‌سازی", "MILP", "Pyomo"]
 relatedCourses: ["advanced-power-system"]
-relatedNotes: ["generation-expansion-planning-milp", "dg-placement-sizing-milp", "smart-grid-optimization"]
+relatedNotes: ["generation-expansion-planning-milp", "capacitor-placement-distribution-milp", "smart-grid-optimization"]
 pyomoCluster: power
 ---
 

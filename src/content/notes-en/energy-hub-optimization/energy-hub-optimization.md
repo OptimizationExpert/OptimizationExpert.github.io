@@ -1,6 +1,6 @@
 ---
 title: "Optimizing Energy Hub Operation with GAMS and Python"
-description: "A linear programming model of a multi-carrier energy hub (electricity, gas, heat, and cold) examined with the complete GAMS code (Gcode10.3) and implemented with Pyomo and HiGHS in Python."
+description: "A linear model of a multi-carrier energy hub (electricity, gas, heat and cooling), walked through in GAMS and rebuilt in Python with Pyomo and HiGHS."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./energy-hub-mini.webp"

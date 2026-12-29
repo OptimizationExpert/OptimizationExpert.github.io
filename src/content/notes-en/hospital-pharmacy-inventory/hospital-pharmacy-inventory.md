@@ -1,6 +1,6 @@
 ---
-title: "Hospital Drug Inventory: Less Shortage and Waste Through Optimization"
-description: "Managing hospital pharmacy inventory with drug criticality, a shared limited budget, and drug substitution — a multi-objective linear model solved with open-source Python tools."
+title: "Hospital Pharmacy Inventory Optimization"
+description: "Hospital pharmacy inventory with drug criticality, a shared budget and substitution: a multi-objective linear model solved with open-source Python tools."
 pubDate: 2026-12-05
 author: "Alireza Soroudi"
 minimalImage: "./hospital-pharmacy-inventory_mini.webp"

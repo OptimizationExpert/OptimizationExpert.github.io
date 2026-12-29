@@ -1,6 +1,6 @@
 ---
-title: "Solving LinkedIn's Patches Puzzle with Constraint Programming"
-description: "Modeling LinkedIn's daily Patches puzzle as a 2D packing problem with CP-SAT's NewIntervalVar and add_no_overlap_2d, with full Python code and a walkthrough of each constraint."
+title: "LinkedIn Patches Puzzle with Constraint Programming"
+description: "Modeling LinkedIn's Patches puzzle as 2D packing with CP-SAT interval variables and add_no_overlap_2d, with full Python code and each constraint explained."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./linkedin-patches-cp-mini.webp"

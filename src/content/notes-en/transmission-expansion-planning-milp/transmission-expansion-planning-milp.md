@@ -1,6 +1,6 @@
 ---
-title: "Transmission Expansion Planning: Where Should the Grid Build Its Next Line?"
-description: "A practical look at the Transmission Expansion Planning (TEP) problem: a MILP formulation built on DC power flow for deciding which candidate transmission lines to build, where, and at what capacity."
+title: "Transmission Expansion Planning (TEP) with MILP"
+description: "Transmission expansion planning (TEP) as a MILP built on DC power flow: deciding which candidate lines to build, where and at what capacity, in Python."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./transmission-expansion-planning-milp-mini.webp"

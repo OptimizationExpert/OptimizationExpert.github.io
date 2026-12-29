@@ -1,5 +1,5 @@
 ---
-title: "Dynamic Ambulance Relocation: Where Should We Wait to Arrive Sooner?"
+title: "Dynamic Ambulance Relocation: Where Should Ambulances Wait?"
 description: "An introduction to the ambulance location and dynamic relocation problem in emergency medical services, and modeling it with open-source Python tools."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"

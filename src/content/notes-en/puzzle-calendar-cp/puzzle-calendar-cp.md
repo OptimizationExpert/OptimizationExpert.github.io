@@ -1,6 +1,6 @@
 ---
 title: "Solving a Calendar Puzzle with OR-Tools"
-description: "Formulating and coding a calendar puzzle with Constraint Programming and OR-Tools; a teaching example of turning a logic puzzle into a solvable mathematical model."
+description: "Formulating and coding a calendar puzzle with constraint programming in OR-Tools: a teaching example of turning a logic puzzle into a solvable model."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./puzzle-calendar-mini.webp"

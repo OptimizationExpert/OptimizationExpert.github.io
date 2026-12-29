@@ -1,6 +1,6 @@
 ---
 title: "Scheduling Radiotherapy: Setting the Treatment Calendar"
-description: "Determining a radiotherapy treatment start date with mathematical optimization, so nurse capacity stays sufficient across every future session, leave included."
+description: "Setting radiotherapy treatment start dates with optimization, so nurse and machine capacity stays sufficient for every future session, leave included."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./radiotherapy-scheduling-optimization_mini.webp"

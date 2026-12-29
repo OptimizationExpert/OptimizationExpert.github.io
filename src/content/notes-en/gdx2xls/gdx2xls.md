@@ -1,6 +1,6 @@
 ---
 title: "GDX2XLS: Sending GAMS Data to Excel"
-description: "A complete walkthrough of the GDX2XLS tool for converting GAMS GDX files to Excel sheets, covering AutoFilter, the INI settings file, and practical examples."
+description: "A complete walkthrough of GDX2XLS for converting GAMS GDX files to Excel: AutoFilter, the INI settings file and practical examples you can reuse."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./gdx2xls_mini.webp"

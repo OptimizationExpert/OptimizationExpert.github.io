@@ -1,5 +1,5 @@
 ---
-title: "Capacitor Placement in Distribution Networks: Where and How Much?"
+title: "Capacitor Placement in Distribution Networks with MILP"
 description: "How mixed-integer programming decides the best location and size for capacitor banks on a power distribution feeder to cut voltage drop and losses."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"

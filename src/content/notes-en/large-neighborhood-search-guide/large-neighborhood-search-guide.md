@@ -1,6 +1,6 @@
 ---
-title: "Large Neighborhood Search: Destroy and Repair Part of the Solution, Not the Whole Problem"
-description: "A practical guide to Large Neighborhood Search (LNS): the destroy-repair cycle, acceptance criteria, when exact solvers become too slow, and a full Python/CP-SAT implementation skeleton."
+title: "Large Neighborhood Search (LNS): A Practical Guide"
+description: "A practical guide to Large Neighborhood Search: the destroy-repair cycle, acceptance criteria, when exact solvers stall, and a Python/CP-SAT skeleton."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./large-neighborhood-search-guide_mini.webp"

@@ -1,6 +1,6 @@
 ---
-title: "Transmission Maintenance Scheduling: Which Line, and Which Week?"
-description: "How to schedule preventive maintenance on transmission lines with a MILP that respects crew limits and N-1 security, so that no two lines whose simultaneous outage would be unsafe are ever taken down in the same period."
+title: "Transmission Line Maintenance Scheduling with MILP"
+description: "Schedule preventive maintenance on transmission lines with a MILP that respects crew limits and N-1 security, so unsafe outage pairs never overlap."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./transmission-maintenance-scheduling_mini.webp"

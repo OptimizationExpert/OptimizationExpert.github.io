@@ -1,6 +1,6 @@
 ---
 title: "Dynamic Economic Dispatch (DED) with GAMS and Python"
-description: "We walk through the Dynamic Economic Dispatch model with ramp-rate constraints using the complete GAMS code (Gcode4.1), then solve it in Python with Pyomo and HiGHS."
+description: "Dynamic economic dispatch with ramp-rate limits: the complete GAMS model explained, then rebuilt and solved in Python with Pyomo and the HiGHS solver."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./ded_mini.webp"

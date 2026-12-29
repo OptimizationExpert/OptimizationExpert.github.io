@@ -1,6 +1,6 @@
 ---
-title: "Generalized Vehicle Routing (GVRP): Visit One Point From Each Cluster"
-description: "An introduction to the Generalized Vehicle Routing Problem (GVRP), where visiting just one point from each cluster is enough — with applications from logistics to vaccine distribution."
+title: "Generalized Vehicle Routing (GVRP): One Stop per Cluster"
+description: "The generalized vehicle routing problem (GVRP), where visiting one point in each cluster is enough, with applications from logistics to vaccine delivery."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./generalized-vehicle-routing-problem_mini.webp"

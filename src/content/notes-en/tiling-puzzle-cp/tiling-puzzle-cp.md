@@ -1,6 +1,6 @@
 ---
 title: "Solving a Tiling Puzzle with OR-Tools"
-description: "Mathematical formulation and implementation of a grid tiling puzzle with Python and CP-SAT in OR-Tools; from defining combinations to coverage constraints and solving the model."
+description: "Formulating and solving a grid tiling puzzle with CP-SAT in OR-Tools: from defining piece placements to coverage constraints and full Python code."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./tiling-puzzle-cp-mini.webp"

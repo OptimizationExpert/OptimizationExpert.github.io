@@ -1,6 +1,6 @@
 ---
-title: "Distribution Network Reconfiguration: Saving Money by Switching"
-description: "An introduction to the distribution network reconfiguration problem, its mathematical formulation for reducing losses and improving the voltage profile, and the methods used to solve it."
+title: "Distribution Network Reconfiguration with Optimization"
+description: "Distribution network reconfiguration: the mathematical formulation for reducing losses and improving the voltage profile, and the main methods to solve it."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./dist-reconfiguration-mini.webp"

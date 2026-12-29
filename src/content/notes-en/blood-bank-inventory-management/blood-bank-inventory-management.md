@@ -1,6 +1,6 @@
 ---
 title: "Blood Bank Inventory Management with Python"
-description: "An introduction to managing blood-product inventory as a perishable-inventory control problem in healthcare, and how to solve it with open-source Python tools."
+description: "Blood product inventory as a perishable-inventory problem in healthcare: the model, its trade-offs and how to solve it with open-source Python tools."
 pubDate: 2026-12-05
 author: "Alireza Soroudi"
 minimalImage: "./blood-bank-inventory-management-mini.webp"

@@ -9,7 +9,7 @@ image: "./nurse-rescheduling-optimization.webp"
 imageAlt: "برنامه‌ی شیفت پرستاران با یک غیبت ناگهانی و بازتخصیص سریع آن شیفت"
 tags: ["بهینه‌سازی در حوزه سلامت", "زمان‌بندی پرستاران", "CP-SAT", "OR-Tools", "بازبرنامه‌ریزی"]
 relatedCourses: ["health-opt"]
-relatedNotes: ["nurse-rostering-cp-sat", "employee-shift-scheduling-cp-sat", "physician-on-call-scheduling"]
+relatedNotes: ["employee-shift-scheduling-cp-sat", "physician-on-call-scheduling"]
 hubCluster: health
 ---
 

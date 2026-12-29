@@ -1,6 +1,6 @@
 ---
 title: "10 Important Lessons in Optimization"
-description: "Ten real lessons from years of working on industrial optimization problems; why formulation matters more than solver tuning, and why the optimal answer isn't always the right decision."
+description: "Ten real lessons from years of industrial optimization: why formulation beats solver tuning, and why the optimal answer is not always the right decision."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./ten-lessons-optimization_mini.webp"

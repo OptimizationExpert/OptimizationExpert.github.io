@@ -1,6 +1,6 @@
 ---
 title: "Medical Oxygen Distribution in Crisis: Which Hospital First?"
-description: "How inventory routing helps decide the daily distribution of medical oxygen between hospitals at the peak of a respiratory crisis, going beyond simple transport-cost minimization."
+description: "How inventory routing decides the daily distribution of medical oxygen between hospitals at the peak of a respiratory crisis, beyond cost minimization."
 pubDate: 2026-12-05
 author: "Alireza Soroudi"
 minimalImage: "./medical-oxygen-crisis-distribution_mini.webp"

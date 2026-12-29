@@ -1,6 +1,6 @@
 ---
-title: "The Cutting Stock Problem: When Every Centimeter of Waste Costs Money"
-description: "An introduction to the Cutting Stock Problem in the paper and steel industries; from mathematical formulation to a Python implementation for reducing raw-material waste."
+title: "Cutting Stock Problem: Reducing Raw-Material Waste in Python"
+description: "The cutting stock problem in the paper and steel industries: from the mathematical formulation to a Python implementation that reduces raw-material waste."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./cutting-stock-problem_mini.webp"

@@ -1,6 +1,6 @@
 ---
 title: "Infeasible Model: How Do You Find the Guilty Constraint?"
-description: "An introduction to techniques for diagnosing the irreducible infeasible subset in infeasible optimization models, implemented with OR-Tools CP-SAT in Python."
+description: "How to diagnose an infeasible optimization model by finding its irreducible infeasible subset (IIS), implemented with OR-Tools CP-SAT in Python."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./infeasible-model-diagnosis_mini.webp"

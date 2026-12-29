@@ -1,6 +1,6 @@
 ---
 title: "From GAMS to Python: Two-Echelon Supply Chain Network Design"
-description: "Translate a plant-to-distribution-center-to-customer network design model from GAMS to Pyomo, with the subtle GAMS-to-Python differences that most often cause bugs."
+description: "Translate a plant-to-DC-to-customer network design model from GAMS to Pyomo, with the subtle GAMS-to-Python differences that most often cause bugs."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./gams-to-python-supply-chain-network_mini.webp"

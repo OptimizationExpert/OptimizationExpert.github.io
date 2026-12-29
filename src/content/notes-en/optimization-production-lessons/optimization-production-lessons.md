@@ -1,5 +1,5 @@
 ---
-title: "Optimization in Production: Six Lessons from a Real Deployment"
+title: "Optimization in Production: Six Lessons from Deployment"
 description: "Why an optimization model that works great on a laptop breaks in production; six real lessons about formulation, solver tuning, and software architecture."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"

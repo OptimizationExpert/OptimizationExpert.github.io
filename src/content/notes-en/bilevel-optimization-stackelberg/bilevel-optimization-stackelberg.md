@@ -1,6 +1,6 @@
 ---
-title: "Bilevel Optimization: A Leader-Follower Example and the KKT Conditions"
-description: "A step-by-step walkthrough of bilevel optimization through a complete leader-follower example, solved both with the reaction function and by substituting in the KKT conditions."
+title: "Bilevel Optimization: Leader-Follower Example with KKT"
+description: "Bilevel optimization step by step: a full leader-follower example solved with the reaction function and by replacing the follower with its KKT conditions."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./bilevel-optimization-stackelberg_mini.webp"

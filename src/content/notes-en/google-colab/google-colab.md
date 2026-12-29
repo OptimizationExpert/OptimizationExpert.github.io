@@ -1,6 +1,6 @@
 ---
-title: "Google Colab: The Honest Pros and Cons"
-description: "A practical look at Google Colab's pros and cons for Python and optimization tools: from zero-setup convenience to compute limits and when to use it."
+title: "Google Colab Best Practices: Pros, Cons and Limits"
+description: "Google Colab best practices for Python and optimization: when zero setup helps, where compute and session limits bite, and when to switch to a local setup."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./colab-mini.webp"

@@ -1,5 +1,5 @@
 ---
-title: "Dialysis Chair Scheduling: Weekly Coordination for Chronic Patients"
+title: "Dialysis Chair Scheduling: Weekly Plans for Patients"
 description: "How optimization can best schedule the chairs, machines, and nurses of a hemodialysis center for patients who need treatment three times a week."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"

@@ -1,6 +1,6 @@
 ---
-title: "Reading and Writing Excel Data for Optimization Models in Python"
-description: "A practical guide to moving data between Excel and Python optimization models: pandas vs. openpyxl vs. XlsxWriter, multi-sheet workflows, cell-level formatting, and common mistakes to avoid."
+title: "Excel Data for Optimization Models in Python"
+description: "Move data between Excel and Python optimization models: pandas vs. openpyxl vs. XlsxWriter, multi-sheet workflows, formatting and common mistakes."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./excel-python-io_mini.webp"

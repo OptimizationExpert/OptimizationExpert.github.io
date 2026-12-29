@@ -1,6 +1,6 @@
 ---
-title: "From GAMS to Python: Multi-Period Production and Inventory Planning"
-description: "Translate a multi-period, multi-product lot-sizing model with a shared production line from GAMS to Pyomo, including the special handling that time-indexed constraints need."
+title: "GAMS to Python: Multi-Period Production and Inventory"
+description: "Translate a multi-period, multi-product lot-sizing model from GAMS to Pyomo, including the special care that time-indexed constraints need in Python."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./gams-to-python-production-inventory_mini.webp"

@@ -1,6 +1,6 @@
 ---
-title: "Two-Echelon Vehicle Routing: Micro-Hubs and Green Urban Delivery"
-description: "An introduction to the Two-Echelon Vehicle Routing Problem (2E-VRP) — routing big trucks to urban micro-hubs, then small vehicles from each hub to the final customer."
+title: "Two-Echelon Vehicle Routing (2E-VRP) with Micro-Hubs"
+description: "The two-echelon vehicle routing problem (2E-VRP): trucks feed urban micro-hubs, then small vehicles deliver from each hub to the final customer."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./two-echelon-vrp-micro-hub_mini.webp"

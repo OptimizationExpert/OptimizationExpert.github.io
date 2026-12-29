@@ -1,6 +1,6 @@
 ---
-title: "Infrastructure Vulnerability Analysis: Which Network Link Is Actually Critical?"
-description: "Use the network interdiction optimization model to find, before disaster strikes, which road, power line, or pipeline is truly the most critical point in the network."
+title: "Network Interdiction: Finding the Most Critical Link"
+description: "Use the network interdiction model to find, before a disaster, which road, power line or pipeline is truly the most critical point in a network."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./network-interdiction-problem_mini.webp"

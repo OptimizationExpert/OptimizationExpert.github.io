@@ -1,6 +1,6 @@
 ---
-title: "The Knapsack Problem: Picking a Project Portfolio on a Fixed Budget"
-description: "The multi-dimensional knapsack problem for picking the optimal project portfolio under budget and resource limits, with a mathematical formulation and an OR-Tools implementation."
+title: "Knapsack Problem: Project Portfolio Selection on a Budget"
+description: "The multi-dimensional knapsack problem for choosing the best project portfolio under budget and resource limits, with the formulation and OR-Tools code."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./knapsack-project-selection_mini.webp"

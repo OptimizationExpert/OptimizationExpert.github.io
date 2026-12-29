@@ -1,6 +1,6 @@
 ---
 title: "only_enforce_if vs. Big-M: Which Is Better?"
-description: "Comparing two ways of expressing a conditional constraint in integer optimization: the classic Big-M technique versus CP-SAT's only_enforce_if, and the hidden danger of picking the wrong M."
+description: "Two ways to write a conditional constraint: classic Big-M versus CP-SAT's only_enforce_if, and the hidden danger of choosing the wrong value of M."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./cpsat-only-enforce-if-vs-big-m_mini.webp"

@@ -1,6 +1,6 @@
 ---
-title: "The Multi-Depot Vehicle Routing Problem (MDVRP): Which Warehouse Should Ship It?"
-description: "An introduction to the Multi-Depot Vehicle Routing Problem (MDVRP) — deciding which depot serves which customer, and how to route vehicles from several warehouses at once — solved with Google OR-Tools."
+title: "MDVRP: Multi-Depot Vehicle Routing in Python"
+description: "The multi-depot vehicle routing problem (MDVRP): which depot serves which customer and how to route vehicles from several warehouses, solved with OR-Tools."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./multi-depot-vehicle-routing-problem_mini.webp"

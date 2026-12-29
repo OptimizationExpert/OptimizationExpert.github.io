@@ -1,5 +1,5 @@
 ---
-title: "Ship Speed Optimization: Cutting Fuel Costs in Liner Shipping"
+title: "Ship Speed Optimization: Cutting Liner Shipping Fuel Costs"
 description: "How optimizing vessel speed on each leg of a liner shipping route can simultaneously cut fuel cost and the fleet size needed to keep the weekly schedule."
 pubDate: 2026-12-06
 author: "dr-soroudi"

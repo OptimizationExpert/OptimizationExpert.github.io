@@ -1,6 +1,6 @@
 ---
 title: "Modeling Uncertainty in Power Systems"
-description: "A practical overview of methods for modeling uncertainty in power system decision-making — from probabilistic and fuzzy approaches to information-gap decision theory and robust optimization."
+description: "Methods for modeling uncertainty in power system decisions: probabilistic and fuzzy approaches, information-gap decision theory and robust optimization."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./uncertainty-modeling-mini.webp"

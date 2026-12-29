@@ -1,6 +1,6 @@
 ---
 title: "Seasonal Commodity Storage: When to Buy, When to Sell?"
-description: "A linear optimization model for seasonal commodity buy/store/sell decisions, balancing harvest-season purchase prices against storage cost and off-season sale prices."
+description: "A linear model for seasonal commodity buy, store and sell decisions, balancing harvest-season prices against storage costs and off-season sale prices."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./seasonal-storage-arbitrage-problem_mini.webp"

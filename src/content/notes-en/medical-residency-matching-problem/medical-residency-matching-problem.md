@@ -1,6 +1,6 @@
 ---
 title: "Stable Matching: Assigning Medical Residents to Hospitals"
-description: "The Gale-Shapley stable matching algorithm for assigning medical residents to hospitals, and the added complexity of matching medical couples with a CP-SAT model in Python."
+description: "The Gale-Shapley stable matching algorithm for assigning medical residents to hospitals, plus matching couples with a CP-SAT model in Python."
 pubDate: 2026-12-05
 author: "Alireza Soroudi"
 minimalImage: "./medical-residency-matching-problem_mini.webp"

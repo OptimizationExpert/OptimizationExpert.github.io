@@ -1,6 +1,6 @@
 ---
 title: "Solving the Domino Fit Puzzle with OR-Tools"
-description: "Solving the Domino Fit puzzle with a mathematical formulation, Constraint Programming, and Python code in OR-Tools; a practical example for learning CP modeling."
+description: "Solving the Domino Fit puzzle with constraint programming: the formulation and full Python code in OR-Tools, as a practical example for learning CP."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./domino-fit-CP-mini.webp"

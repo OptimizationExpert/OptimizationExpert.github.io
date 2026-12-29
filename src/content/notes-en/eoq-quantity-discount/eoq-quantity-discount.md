@@ -1,6 +1,6 @@
 ---
 title: "EOQ with Quantity Discounts: How Much Should You Order?"
-description: "When a supplier offers a discount for larger orders, the simple EOQ formula isn't enough anymore. We look at the quantity discount model and its implementation in Python with Pyomo."
+description: "When suppliers offer discounts for larger orders, the basic EOQ formula is not enough. The quantity discount model explained and implemented in Pyomo."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./eoq-quantity-discount_mini.webp"

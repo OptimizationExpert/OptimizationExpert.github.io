@@ -1,6 +1,6 @@
 ---
 title: "Routing the Collection of Medical and Infectious Waste"
-description: "Why collecting infectious waste from hospitals is a special routing problem with safety constraints and time windows, and how to model and solve it with Python."
+description: "Why collecting infectious waste from hospitals is a special routing problem with safety rules and time windows, and how to model and solve it in Python."
 pubDate: 2026-12-05
 author: "Alireza Soroudi"
 minimalImage: "./medical-waste-collection-routing_mini.webp"

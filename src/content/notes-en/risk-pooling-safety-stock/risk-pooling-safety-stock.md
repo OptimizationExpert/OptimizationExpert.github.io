@@ -1,6 +1,6 @@
 ---
 title: "Risk Pooling: Why One Central Warehouse Is Safer"
-description: "Why pooling inventory into one central warehouse reduces the safety stock you need: the square-root law, the trade-off with transportation cost, and an optimization model for choosing the number of warehouses."
+description: "Why pooling inventory in one central warehouse cuts safety stock: the square-root law, the trade-off with transport cost, and a model for warehouse count."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./risk-pooling-safety-stock_mini.webp"

@@ -1,6 +1,6 @@
 ---
 title: "Siting EV Charging Stations: Where to Build, How Big?"
-description: "How a mixed-integer linear programming model decides the location and capacity of fast EV charging stations at the same time as the distribution feeder capacity behind them."
+description: "A MILP model that chooses the location and capacity of fast EV charging stations together with the distribution feeder capacity needed behind them."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./ev-charging-station-siting-milp_mini.webp"

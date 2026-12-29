@@ -1,6 +1,6 @@
 ---
 title: "Vendor-Managed Inventory (VMI) in Supply Chains"
-description: "An introduction to Vendor-Managed Inventory (VMI): why control of customer stock shifts to the supplier, its MILP formulation, and a Python implementation with PuLP."
+description: "Vendor-managed inventory (VMI): why control of customer stock shifts to the supplier, its MILP formulation, and a Python implementation with PuLP."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./vendor-managed-inventory_mini.webp"

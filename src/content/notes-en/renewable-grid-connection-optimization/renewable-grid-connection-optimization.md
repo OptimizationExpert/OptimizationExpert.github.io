@@ -9,7 +9,7 @@ image: "./renewable-grid-connection-optimization.webp"
 imageAlt: "Diagram of several wind and solar farms connecting to a capacity-limited substation"
 tags: ["Power Systems", "Renewable Energy", "MILP", "Mixed-Integer Programming", "Pyomo"]
 relatedCourses: ["advanced-power-system"]
-relatedNotes: ["dg-placement-sizing-milp", "transmission-expansion-planning-milp", "wind-farm-layout-optimization"]
+relatedNotes: ["capacitor-placement-distribution-milp", "transmission-expansion-planning-milp", "wind-farm-layout-optimization"]
 ---
 
 The queue of solar and wind projects asking to connect to the grid keeps growing. Every developer wants their plant online as soon as possible. But a substation's transformer and feeder capacity is limited. Total requested capacity often exceeds what the substation can carry. Someone has to decide which project connects in full. Someone has to decide which project connects at a reduced level. And someone has to decide which project simply waits. That is exactly the problem this note solves with a mixed-integer linear model.
@@ -80,7 +80,7 @@ model.capacity_link = pyo.Constraint(model.I, rule=capacity_link_rule)
 # the remaining constraints and the objective follow the same pattern
 ```
 
-To learn this kind of modeling step by step, take a look at the [Advanced Power System Optimization](/courses/advanced-power-system/) course. The model above connects naturally to the [distributed generation siting and sizing](/notes/dg-placement-sizing-milp/) problem. Both revolve around allocating scarce grid capacity.
+To learn this kind of modeling step by step, take a look at the [Advanced Power System Optimization](/courses/advanced-power-system/) course. The model above connects naturally to [capacitor placement on distribution feeders](/en/notes/capacitor-placement-distribution-milp/), another siting-and-sizing problem. Both revolve around allocating scarce grid capacity.
 
 ![Mid-article diagram about curtailment in renewable grid connection](./renewable-grid-connection-optimization-mid.webp)
 

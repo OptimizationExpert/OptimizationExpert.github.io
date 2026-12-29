@@ -9,7 +9,7 @@ image: "./airline-crew-planning.webp"
 imageAlt: "برنامه‌ریزی خدمه پرواز و پیچیدگی شبکه پروازها و قوانین کاری"
 tags: ["برنامه‌ریزی خدمه پرواز", "حمل‌ونقل هوایی", "تحقیق در عملیات", "بهینه‌سازی", "زمان‌بندی نیروی کار"]
 relatedCourses: ["vrp-python", "health-opt"]
-relatedNotes: ["crew-pairing-problem", "job-shop-scheduling-cp-sat", "nurse-rostering-cp-sat"]
+relatedNotes: ["crew-pairing-problem", "job-shop-scheduling-cp-sat", "employee-shift-scheduling-cp-sat"]
 ---
 
 وقتی سوار هواپیما می‌شوید، احتمالاً هیچ‌وقت از خودتان نمی‌پرسید چرا همین خلبان‌ها و مهمانداران روی این پرواز هستند. اما این انتخاب تصادفی نیست.

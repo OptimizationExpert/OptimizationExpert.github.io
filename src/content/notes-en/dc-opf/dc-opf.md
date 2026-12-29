@@ -1,6 +1,6 @@
 ---
-title: "DC-OPF: The Linear Optimal Power Flow Behind Grid Planning and Electricity Markets"
-description: "An introduction to the DC-OPF model, the linear approximation of optimal power flow that underpins electricity market analysis and transmission planning, with its mathematical formulation and a Python implementation."
+title: "DC Optimal Power Flow (DC-OPF): Formulation and Python"
+description: "The DC-OPF model, the linear approximation of optimal power flow behind electricity markets and grid planning, with its formulation and Python code."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./dc-opf_mini.webp"

@@ -1,6 +1,6 @@
 ---
 title: "Two-Stage Supply Chain Design Under Demand Uncertainty"
-description: "Modeling two-stage stochastic programming for supply chain network design under demand uncertainty, with a full MILP formulation and implementation in Python with Pyomo."
+description: "Two-stage stochastic programming for supply chain network design under demand uncertainty, with a full MILP formulation and a Pyomo implementation."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./stochastic-supply-chain-design_mini.webp"

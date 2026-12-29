@@ -1,5 +1,5 @@
 ---
-title: "P2P Energy Trading: A Local Electricity Market in the Microgrid"
+title: "P2P Energy Trading: A Local Electricity Market Model"
 description: "Optimizing peer-to-peer energy trading among solar-equipped homes in a microgrid, with a linear programming model and a practical Pyomo implementation."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"

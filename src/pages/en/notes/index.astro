@@ -8,24 +8,57 @@ import { sized, CARD } from '../../../utils/image-sizes';
 const notes = (await getCollection('notesEn', isPublished)).sort(
   (a, b) => (b.data.pubDate?.valueOf() ?? 0) - (a.data.pubDate?.valueOf() ?? 0)
 );
+
+// Topic hubs: each note goes to the first topic whose keywords match one of its tags.
+const TOPICS = [
+  { id: 'disaster', name: 'Disaster Response and Humanitarian Logistics', blurb: 'Relief routing, evacuation, debris clearance and critical-infrastructure models for crisis decisions.', keys: ['humanitarian', 'disaster', 'crisis', 'evacuation'] },
+  { id: 'healthcare', name: 'Healthcare Optimization', blurb: 'Hospital staffing, operating rooms, patient scheduling, blood and drug inventory, and medical logistics.', keys: ['health', 'nurse', 'hospital', 'medical'] },
+  { id: 'energy', name: 'Power Systems and Energy', blurb: 'Optimal power flow, unit commitment, grid planning, storage, demand response and electricity markets.', keys: ['power', 'energy', 'electric', 'grid', 'battery', 'renewable', 'wind'] },
+  { id: 'routing', name: 'Vehicle Routing and Transportation', blurb: 'VRP variants, TSP, last-mile delivery and transport network models solved with OR-Tools and Python.', keys: ['routing', 'vrp', 'tsp', 'transport', 'maritime', 'port'] },
+  { id: 'scheduling', name: 'Scheduling with CP-SAT', blurb: 'Job shop, workforce rostering and production scheduling with interval variables and constraint programming.', keys: ['scheduling', 'roster'] },
+  { id: 'supply-chain', name: 'Supply Chain, Inventory and Location', blurb: 'Network design, facility location, inventory control and green supply chain models.', keys: ['supply chain', 'inventory', 'location', 'logistics', 'production', 'warehouse'] },
+];
+const OTHER = { id: 'techniques', name: 'Modeling Techniques, Solvers and Tools', blurb: 'Pyomo, OR-Tools, GAMS, linearization, multi-objective methods, debugging and modeling practice.' };
+const groups = [...TOPICS, OTHER].map((t) => ({ ...t, notes: [] as typeof notes }));
+for (const note of notes) {
+  const tags = (note.data.tags ?? []).map((t: string) => t.toLowerCase());
+  const idx = TOPICS.findIndex((t) => tags.some((tag) => t.keys.some((k) => tag.includes(k))));
+  groups[idx === -1 ? groups.length - 1 : idx].notes.push(note);
+}
+// Display order differs from matching order: most-searched topics first.
+const ORDER = ['scheduling', 'healthcare', 'energy', 'routing', 'supply-chain', 'disaster', 'techniques'];
+const shown = groups.filter((g) => g.notes.length > 0).sort((x, y) => ORDER.indexOf(x.id) - ORDER.indexOf(y.id));
 ---
 
 <LayoutEn
-  title="Mathematical Optimization and Python Tutorials"
-  description="Technical tutorials on mathematical optimization with Python, Pyomo, OR-Tools and CP-SAT, including formulations and worked examples."
+  title="Optimization Tutorials in Python: Pyomo, OR-Tools, CP-SAT"
+  description="160+ optimization tutorials with Python code: scheduling, vehicle routing, power systems, healthcare and supply chain models in Pyomo, OR-Tools and CP-SAT."
 >
   <main class="flex-grow w-full max-w-6xl mx-auto px-4 sm:px-6 py-16">
     <header class="max-w-3xl mb-12">
-      <h1 class="text-4xl sm:text-5xl font-black text-[var(--site-heading)] tracking-tight mb-5">Notes</h1>
-      <p class="text-lg text-[var(--site-text)] leading-relaxed">
-        A small, hand-picked selection of technical notes, translated from my
-        Persian-language optimization blog. The full archive — 180+ notes — is
-        published in Persian at <a href="/notes/" hreflang="fa" class="text-[var(--site-primary)] font-bold hover:underline">optexpert.org/notes</a>.
+      <h1 class="text-4xl sm:text-5xl font-black text-[var(--site-heading)] tracking-tight mb-5">Optimization Tutorials and Case Notes</h1>
+      <p class="text-lg text-[var(--site-text)] leading-relaxed mb-4">
+        Practical notes on mathematical optimization, each built around a real decision problem:
+        the formulation, the modeling choices that matter, and working Python code in
+        Pyomo, OR-Tools and CP-SAT. They are grouped below by industry and topic.
       </p>
+      <p class="text-base text-[var(--site-muted)] leading-relaxed">
+        Have a similar problem in your organization? See <a href="/en/services/" class="text-[var(--site-primary)] font-bold hover:underline">optimization consulting services</a>.
+        The full archive is also available in Persian at <a href="/notes/" hreflang="fa" class="text-[var(--site-primary)] font-bold hover:underline">optexpert.org/notes</a>.
+      </p>
+      <nav aria-label="Topics" class="flex flex-wrap gap-2 mt-6">
+        {shown.map((g) => (
+          <a href={`#${g.id}`} class="text-sm font-bold px-3 py-1.5 rounded-full border border-[var(--site-border)] bg-[var(--site-card)] text-[var(--site-heading)] hover:text-[var(--site-primary)]">{g.name} ({g.notes.length})</a>
+        ))}
+      </nav>
     </header>
 
-    <div class="grid gap-6 md:grid-cols-2">
-      {notes.map((note) => {
+    {shown.map((g) => (
+      <section id={g.id} class="mb-16 scroll-mt-24">
+        <h2 class="text-2xl sm:text-3xl font-black text-[var(--site-heading)] mb-2">{g.name}</h2>
+        <p class="text-[var(--site-muted)] mb-6">{g.blurb}</p>
+        <div class="grid gap-6 md:grid-cols-2">
+      {g.notes.map((note) => {
         const slug = entrySlug(note);
         const image = note.data.image || note.data.minimalImage;
         return (
@@ -41,9 +74,9 @@ const notes = (await getCollection('notesEn', isPublished)).sort(
               </a>
             )}
             <div class="p-6 flex flex-col flex-1">
-              <h2 class="text-lg font-bold text-[var(--site-heading)] mb-2">
+              <h3 class="text-lg font-bold text-[var(--site-heading)] mb-2">
                 <a href={`/en/notes/${slug}/`} class="hover:text-[var(--site-primary)] transition-colors">{note.data.title}</a>
-              </h2>
+              </h3>
               <p class="text-sm text-[var(--site-muted)] leading-relaxed mb-4 flex-1">{note.data.description}</p>
               <a href={`/en/notes/${slug}/`} class="text-xs font-bold text-[var(--site-primary)] hover:underline self-start">Read note →</a>
             </div>
@@ -51,5 +84,7 @@ const notes = (await getCollection('notesEn', isPublished)).sort(
         );
       })}
     </div>
+      </section>
+    ))}
   </main>
 </LayoutEn>

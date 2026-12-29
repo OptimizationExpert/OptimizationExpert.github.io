@@ -9,7 +9,7 @@ image: "./radiotherapy-scheduling-optimization.webp"
 imageAlt: "نمودار مفهومی ظرفیت روزانه پذیرش پرستاران و جلسات رادیوتراپی چند بیمار روی تقویم"
 tags: ["بهینه‌سازی در حوزه سلامت", "زمان‌بندی رادیوتراپی", "برنامه‌ریزی محدودیت", "زمان‌بندی پرستاران", "CP-SAT"]
 relatedCourses: ["health-opt"]
-relatedNotes: ["nurse-rostering-cp-sat", "icu-bed-admission-control", "chemotherapy-chair-scheduling"]
+relatedNotes: ["employee-shift-scheduling-cp-sat", "icu-bed-admission-control", "chemotherapy-chair-scheduling"]
 ---
 
 بیماری که تشخیص سرطان می‌گیرد، معمولاً یک سوال فوری دارد. «درمانم از کِی شروع می‌شود؟». پاسخ به این سوال، یک تعهد بلندمدت است. فرض کنید دوره درمان هر بیمار دقیقاً دوازده جلسه رادیوتراپی است. هر جلسه هم باید درست پنج روز بعد از جلسه قبلی برگزار شود. وقتی به بیمار می‌گوییم «از امروز شروع کن»، همه دوازده تاریخ او تا دو ماه آینده قطعی می‌شود. هیچ جلسه‌ای را نمی‌توان بعداً کنسل یا جابه‌جا کرد.

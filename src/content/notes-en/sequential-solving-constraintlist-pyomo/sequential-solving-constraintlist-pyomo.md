@@ -1,6 +1,6 @@
 ---
-title: "Sequential Solving in Pyomo: Adding a Constraint Between Each Solve"
-description: "A step-by-step guide to the sequential solving pattern in Pyomo: use ConstraintList to add a constraint to a live model between solves, without rebuilding it from scratch."
+title: "Sequential Solving in Pyomo with ConstraintList"
+description: "The sequential solving pattern in Pyomo: use ConstraintList to add a constraint to a live model between solves, without rebuilding the model from scratch."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./sequential-solving-constraintlist-pyomo_mini.webp"

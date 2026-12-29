@@ -1,7 +1,7 @@
 ---
 title: "The Complete CP-SAT Scheduling Guide in OR-Tools: A Reference with Python"
 seoTitle: "OR-Tools CP-SAT in Python: Scheduling Guide with Examples"
-description: "A complete guide to the CP-SAT solver from OR-Tools for scheduling: from interval variables and the no-overlap constraint to job shop, RCPSP, and solve-performance tuning, with full Python code."
+description: "A complete CP-SAT scheduling guide in Python: interval variables, no-overlap, job shop, RCPSP and performance tuning, with full OR-Tools code examples."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./cpsat-scheduling-guide_mini.webp"

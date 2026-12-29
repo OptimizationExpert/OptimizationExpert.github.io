@@ -1,6 +1,6 @@
 ---
-title: "Laboratory Specimen Courier Routing: A Race Against Biological Decay"
-description: "Why routing couriers who collect laboratory specimens, each with its own biological-decay time window, is a critical and harder variant of the classic vehicle routing problem."
+title: "Lab Specimen Courier Routing Against Biological Decay"
+description: "Routing couriers who collect lab specimens, each with its own decay time window: why it is a critical and harder variant of the vehicle routing problem."
 pubDate: 2026-12-05
 author: "Alireza Soroudi"
 minimalImage: "./lab-specimen-courier-routing_mini.webp"

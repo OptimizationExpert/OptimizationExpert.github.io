@@ -1,5 +1,5 @@
 ---
-title: "Green Lot Sizing: Economic Production Under a Carbon Emission Cap"
+title: "Carbon-Constrained Lot Sizing Under an Emission Cap"
 description: "The Carbon-Constrained Lot Sizing problem and its MILP formulation, modeled with open-source Python tools."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"

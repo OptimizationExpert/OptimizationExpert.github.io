@@ -9,7 +9,7 @@ image: "./hospital-staffing-uncertain-demand.webp"
 imageAlt: "Hospital ward with today's nurse staffing decision and three scenarios for tomorrow's patient volume"
 tags: ["Health Care Optimization", "Nurse Scheduling", "Stochastic Programming", "Uncertainty", "CP-SAT", "OR-Tools"]
 relatedCourses: ["health-opt", "uncertainty-modeling"]
-relatedNotes: ["nurse-rostering-cp-sat", "hospital-staff-scheduling-lns", "icu-bed-admission-control"]
+relatedNotes: ["employee-shift-scheduling-cp-sat", "hospital-staff-scheduling-lns", "icu-bed-admission-control"]
 hubCluster: health
 ---
 
@@ -25,7 +25,7 @@ A health system like Kaiser Permanente in the United States covers dozens of hos
 
 The root of this problem lies in a timing gap between two kinds of decisions. The nurse shift roster must be finalized and posted ahead of time, often a full day in advance. Yet the actual patient volume only becomes clear once the shift has already started. This timing gap is exactly the structure that operations research calls two-stage stochastic programming.
 
-The first stage is a firm, nearly irreversible decision: the fixed nurse count hired and rostered for each shift. The second stage is a recourse decision, taken only after real demand is revealed — calling in overtime nurses or contracted agency staff. If even that recourse falls short, the ward runs understaffed. Such a gap carries both clinical risk and a cost in staff and patient dissatisfaction. A related problem under a certainty assumption appears in [nurse rostering with CP-SAT](/notes/nurse-rostering-cp-sat/); the uncertainty here is the key difference.
+The first stage is a firm, nearly irreversible decision: the fixed nurse count hired and rostered for each shift. The second stage is a recourse decision, taken only after real demand is revealed — calling in overtime nurses or contracted agency staff. If even that recourse falls short, the ward runs understaffed. Such a gap carries both clinical risk and a cost in staff and patient dissatisfaction. A related problem under a certainty assumption appears in [shift scheduling with CP-SAT](/en/notes/employee-shift-scheduling-cp-sat/); the uncertainty here is the key difference.
 
 ## Mathematical Formulation
 

@@ -1,6 +1,6 @@
 ---
 title: "Bin Packing: Minimizing the Number of Trucks Needed"
-description: "An introduction to the Bin Packing Problem in truck loading: mathematical formulation, how it differs from 3D container loading, and implementation with OR-Tools and CP-SAT in Python."
+description: "The bin packing problem in truck loading: the formulation, how it differs from 3D container loading, and a Python implementation with OR-Tools and CP-SAT."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./bin-packing-truck-loading_mini.webp"

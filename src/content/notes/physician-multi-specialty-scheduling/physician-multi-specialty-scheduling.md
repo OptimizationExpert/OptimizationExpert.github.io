@@ -9,7 +9,7 @@ image: "./physician-multi-specialty-scheduling.webp"
 imageAlt: "برنامه شیفت پزشکان در سه بخش تخصصی با یک پزشک چندتخصصی مشترک میان دو بخش"
 tags: ["بهینه‌سازی در حوزه سلامت", "زمان‌بندی پزشکان", "تخصیص چندمهارتی", "CP-SAT", "OR-Tools"]
 relatedCourses: ["health-opt"]
-relatedNotes: ["physician-on-call-scheduling", "hospital-staff-scheduling-lns", "nurse-rostering-cp-sat"]
+relatedNotes: ["physician-on-call-scheduling", "hospital-staff-scheduling-lns", "employee-shift-scheduling-cp-sat"]
 hubCluster: health
 ---
 

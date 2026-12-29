@@ -1,5 +1,5 @@
 ---
-title: "Ambulance Dispatch: Which Station, to Which Incident, in the Least Time?"
+title: "Ambulance Dispatch and Station Location Optimization"
 description: "How optimization and probabilistic coverage models help decide ambulance station location and dispatch under uncertain demand."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"

@@ -1,6 +1,6 @@
 ---
 title: "Operating Room Scheduling: Optimal Surgery Layout"
-description: "How an optimization model and the CP-SAT solver can arrange a hospital's daily operating-room schedule so surgeries never overlap and idle time is minimized."
+description: "How an optimization model and the CP-SAT solver build a hospital's daily operating room schedule with no overlapping surgeries and minimal idle time."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./operating-room-scheduling_mini.webp"

@@ -1,6 +1,6 @@
 ---
 title: "KKT Optimality Conditions: Why and How They Work"
-description: "The Karush-Kuhn-Tucker (KKT) optimality conditions through five worked examples; from a simple quadratic problem to a trap that only occurs in nonconvex problems."
+description: "The Karush-Kuhn-Tucker (KKT) optimality conditions through five worked examples, from a simple quadratic problem to a trap found only in nonconvex models."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./kkt-conditions-examples_mini.webp"

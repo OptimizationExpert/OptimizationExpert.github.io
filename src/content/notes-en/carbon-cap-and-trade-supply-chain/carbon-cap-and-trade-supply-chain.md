@@ -1,6 +1,6 @@
 ---
-title: "Carbon Cap-and-Trade in the Supply Chain: Where and How Much to Produce?"
-description: "How a cap-and-trade carbon system shapes the decision of which plant should produce how much and when to buy or sell emission permits, with a Python implementation."
+title: "Carbon Cap-and-Trade in Supply Chain Optimization"
+description: "How a cap-and-trade carbon market shapes which plant produces how much, and when to buy or sell emission permits, with a Python optimization model."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./carbon-cap-and-trade-supply-chain_mini.webp"

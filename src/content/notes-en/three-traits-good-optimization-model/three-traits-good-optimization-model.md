@@ -1,6 +1,6 @@
 ---
-title: "A Good Optimization Model: Three Traits and the Tension Between Them"
-description: "Why readability, easy error-detection, and solve speed are the three core traits of a good optimization model, with a numerical Presolve example and a Pyomo implementation."
+title: "Three Traits of a Good Optimization Model"
+description: "Why readability, easy error detection and solve speed are the three core traits of a good optimization model, with a presolve example in Pyomo."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./three-traits-good-optimization-model_mini.webp"

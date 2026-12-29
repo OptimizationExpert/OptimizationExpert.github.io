@@ -1,6 +1,6 @@
 ---
-title: "Optimization with Pyomo: A Guide to Linear Programming Modeling"
-description: "A complete guide to Pyomo for optimization modeling; from building a model and solving the transportation problem to sensitivity analysis with dual variables."
+title: "Pyomo Tutorial: Linear Programming Modeling in Python"
+description: "A step-by-step Pyomo tutorial: build a linear model, solve the transportation problem with free solvers, and run sensitivity analysis with dual variables."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./pyomo-optimization-guide_mini.webp"

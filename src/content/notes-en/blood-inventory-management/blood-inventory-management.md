@@ -1,6 +1,6 @@
 ---
-title: "Blood Inventory: Optimizing When the Product Has an Expiry Date"
-description: "An introduction to managing perishable-goods inventory in blood banks and how to solve it with open-source Python tools, to simultaneously reduce shortage and waste."
+title: "Blood Inventory Optimization: Products with an Expiry Date"
+description: "Perishable inventory in blood banks: an optimization model that cuts shortages and expired units at the same time, solved with open-source Python tools."
 pubDate: 2026-12-05
 author: "Alireza Soroudi"
 minimalImage: "./blood-inventory-management_mini.webp"

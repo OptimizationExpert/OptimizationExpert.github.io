@@ -1,6 +1,6 @@
 ---
 title: "Wind Farm Layout: Where Should the Turbines Go?"
-description: "A MILP formulation for optimal wind turbine layout accounting for the wake effect, with the mathematical formulation and a Python implementation using Pyomo and free solvers."
+description: "A MILP for optimal wind turbine layout that accounts for the wake effect, with the mathematical formulation and a Python implementation in Pyomo."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./wind-farm-layout-optimization_mini.webp"

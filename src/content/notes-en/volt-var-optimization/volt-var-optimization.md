@@ -1,6 +1,6 @@
 ---
 title: "Volt/VAR Optimization (VVO) on Distribution Networks"
-description: "An introduction to the Volt/VAR Optimization (VVO) problem on distribution feeders, and how to formulate and solve it with open-source Python optimization tools."
+description: "Volt/VAR optimization (VVO) on distribution feeders: what it controls, how to formulate it and how to solve it with open-source Python tools."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./volt-var-optimization-mini.webp"

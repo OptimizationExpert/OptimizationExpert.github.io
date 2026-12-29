@@ -1,6 +1,6 @@
 ---
 title: "10 Studies in Power Systems That Need AC Power Flow"
-description: "An introduction to 10 important power-system studies that, because they depend on voltage, reactive power, or precise losses, can only be carried out with AC power flow."
+description: "Ten power-system studies that depend on voltage, reactive power or precise losses, and so can only be done with full AC power flow, not DC approximations."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./ac-studies-mini.webp"

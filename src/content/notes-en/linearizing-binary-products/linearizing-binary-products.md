@@ -1,6 +1,6 @@
 ---
 title: "Linearizing Products of Binary Variables: A Complete Guide"
-description: "When the product of two or more binary variables, or a binary times a continuous variable, shows up in a model; standard linearization formulas and a Python implementation."
+description: "How to linearize products of binary variables, and of a binary and a continuous variable: the standard formulas with a Python implementation."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./linearizing-binary-products_mini.webp"

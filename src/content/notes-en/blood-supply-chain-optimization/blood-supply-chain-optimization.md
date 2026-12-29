@@ -1,6 +1,6 @@
 ---
 title: "Blood Supply Chain: When Inventory Has an Expiry Date"
-description: "Optimizing blood collection, storage, and distribution across hospitals while accounting for blood's perishability, expiry dates, and limited voluntary donor supply."
+description: "Optimizing blood collection, storage and distribution across hospitals, accounting for perishability, expiry dates and a limited voluntary donor supply."
 pubDate: 2026-12-05
 author: "Alireza Soroudi"
 minimalImage: "./blood-supply-chain-optimization_mini.webp"

@@ -1,6 +1,6 @@
 ---
-title: "The Vehicle Routing Problem with Backhauls (VRPB): Cutting a Fleet's Empty Kilometers"
-description: "An introduction to the Vehicle Routing Problem with Backhauls (VRPB) — combining deliveries and pickups on the same route to cut empty-truck kilometers — modeled with CP-SAT."
+title: "Vehicle Routing with Backhauls (VRPB) in CP-SAT"
+description: "The vehicle routing problem with backhauls (VRPB): combining deliveries and pickups on one route to cut empty-truck kilometers, modeled with CP-SAT."
 pubDate: 2026-12-04
 author: "Alireza Soroudi"
 minimalImage: "./vrp-with-backhauls_mini.webp"

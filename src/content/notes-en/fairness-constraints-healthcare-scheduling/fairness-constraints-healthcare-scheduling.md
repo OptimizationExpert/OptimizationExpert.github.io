@@ -9,7 +9,7 @@ image: "./fairness-constraints-healthcare-scheduling.webp"
 imageAlt: "A fairness scale for night shifts above, and five nurses with equal workload bars below"
 tags: ["Health Care Optimization", "Nurse Scheduling", "Fairness in Scheduling", "CP-SAT", "OR-Tools", "Workforce Planning"]
 relatedCourses: ["health-opt"]
-relatedNotes: ["nurse-rostering-cp-sat", "hospital-staff-scheduling-lns", "physician-on-call-scheduling"]
+relatedNotes: ["employee-shift-scheduling-cp-sat", "hospital-staff-scheduling-lns", "physician-on-call-scheduling"]
 hubCluster: health
 ---
 
@@ -25,7 +25,7 @@ A health system such as the NHS in the United Kingdom schedules hundreds of thou
 
 A standard scheduling model carries several hard constraints. Each shift needs a specific nurse count. Each shift's skill mix must also be respected. A minimum rest period is required between two consecutive shifts. A roster meeting all of these is called feasible. Yet feasibility gives no guarantee at all about how workload is shared among staff.
 
-This is exactly where fairness constraints enter. The core idea is simple: assign a difficulty weight to each shift type. A night shift usually carries a higher weight than a day shift. A weekend shift gets a weight somewhere between the two. Each nurse's workload is the weighted sum of their assigned shifts. A fairness constraint bounds the gap between the highest and lowest workload. This differs from the base model in [nurse rostering with CP-SAT](/notes/nurse-rostering-cp-sat/), which targets only shift coverage.
+This is exactly where fairness constraints enter. The core idea is simple: assign a difficulty weight to each shift type. A night shift usually carries a higher weight than a day shift. A weekend shift gets a weight somewhere between the two. Each nurse's workload is the weighted sum of their assigned shifts. A fairness constraint bounds the gap between the highest and lowest workload. This differs from the base model in [shift scheduling with CP-SAT](/en/notes/employee-shift-scheduling-cp-sat/), which targets only shift coverage.
 
 ## Mathematical Formulation
 
