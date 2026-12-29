@@ -7,6 +7,7 @@ tags: ["دکتری", "مقاله‌نویسی", "بهینه‌سازی", "شبی
 image: "./featured.webp"
 imageAlt: "سردرگمی در تعریف تز دکتری و نقش ابزار بهینه‌سازی"
 slug: "phd-thesis-optimization-tools"
+relatedCourses: ["advanced-power-system"]
 ---
 
 ## «تز چه تعریف کنم؟»

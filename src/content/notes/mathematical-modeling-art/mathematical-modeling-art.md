@@ -9,7 +9,7 @@ minimalImageAlt: "تصویر مینیمال آیکون بهینه‌سازی"
 image: "./modeling.webp"
 imageAlt: "مدل‌سازی ریاضی؛ چرا برای برنامه‌نویس و پژوهشگر ضروری است؟"
 tags: ["پایتون", "بهینه‌سازی", "Pyomo", "مدل‌سازی ریاضی", "برنامه‌ریزی خطی", "OR-Tools"]
-relatedCourses: ["optimization-modeling", "uncertainty-modeling"]
+relatedCourses: ["optimization-modeling"]
 relatedNotes: ["google-colab", "pyomo-solvers", "pyomo-optimization-guide", "cp-intro", "infeasible-model-diagnosis", "kkt-conditions-examples"]
 ---
 

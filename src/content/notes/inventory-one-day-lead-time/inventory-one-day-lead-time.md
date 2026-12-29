@@ -4,7 +4,7 @@ description: "فرمول‌بندی و حل یک مثال پنج‌روزهٔ ب
 pubDate: 2026-12-12
 author: "dr-soroudi"
 tags: ["بهینه‌سازی", "مدیریت موجودی", "زنجیره تأمین", "پایتون", "MILP"]
-relatedCourses: ["optimization-modeling", "production-planning-scheduling"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["gams-to-python-production-inventory", "multi-item-inventory-budget-allocation", "excel-python-io"]
 ---
 

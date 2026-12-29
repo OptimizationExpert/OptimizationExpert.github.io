@@ -8,7 +8,7 @@ minimalImageAlt: "نماد مینیمال یک ون حمل‌ونقل بیمار
 image: "./dial-a-ride-patient-transport.webp"
 imageAlt: "ون حمل‌ونقل بیماران در حال سوارکردن دو بیمار از خانه‌هایشان و رساندن آن‌ها به کلینیک دیالیز"
 tags: ["بهینه‌سازی در حوزه سلامت", "دایال-ا-راید", "حمل‌ونقل بیماران", "مسیریابی وسایل نقلیه", "OR-Tools"]
-relatedCourses: ["health-opt"]
+relatedCourses: ["health-opt", "vrp-python"]
 relatedNotes: ["home-healthcare-routing", "interhospital-transfer-optimization", "ambulance-relocation-problem"]
 hubCluster: health
 ---

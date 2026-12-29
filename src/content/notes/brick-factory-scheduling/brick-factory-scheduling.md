@@ -8,7 +8,7 @@ minimalImageAlt: "نمودار مینیمال زمان‌بندی چند سفا�
 image: ""
 imageAlt: ""
 tags: ["بهینه‌سازی", "زمان‌بندی تولید", "CP-SAT", "OR-Tools", "Pyomo", "برنامه‌ریزی عدد صحیح", "GAMS"]
-relatedCourses: ["optimization-modeling"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["epsilon-constraint-bi-objective", "mathematical-modeling-art"]
 ---
 

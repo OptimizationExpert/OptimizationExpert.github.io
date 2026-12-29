@@ -10,6 +10,7 @@ imageAlt: "پنجره ترمینال با لاگ سالور CP-SAT که خط خ�
 tags: ["CP-SAT", "OR-Tools", "عیب‌یابی مدل", "برنامه‌ریزی محدودیت", "زمان‌بندی تولید"]
 hubCluster: debugging
 relatedNotes: ["infeasible-model-diagnosis", "job-shop-scheduling-cp-sat", "cp-intro"]
+relatedCourses: ["production-planning-scheduling"]
 ---
 
 کد را اجرا می‌کنید. هیچ خطای پایتونی نمی‌بینید، هیچ traceback قرمزی ظاهر نمی‌شود، ولی خروجی فقط یک خط است:

@@ -49,7 +49,7 @@ This problem opens onto several research directions: modeling price as stochasti
 
 ## Implementation in Python
 
-This is a linear program, solvable directly with [PuLP](https://coin-or.github.io/pulp/) or [Pyomo](https://www.pyomo.org/) and a free solver like HiGHS or CBC. For a broader look at supply-chain and transportation optimization in Python, see the <a href="/courses/vrp-python/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Supply Chain and Transportation Optimization with Python</a> course.
+This is a linear program, solvable directly with [PuLP](https://coin-or.github.io/pulp/) or [Pyomo](https://www.pyomo.org/) and a free solver like HiGHS or CBC. For inventory and production planning models in Python, see the <a href="/courses/production-planning-scheduling/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Production Planning and Scheduling with Python</a> course.
 
 ```python
 import pulp
@@ -107,7 +107,7 @@ If you need [help with an optimization project](/en/services/) of your own, or w
 <p>No — it applies to any storable commodity with seasonal price swings: natural gas, industrial metals, and many other goods follow the same pattern.</p>
 
 <h3>Why solve this problem with linear programming instead of constraint programming?</h3>
-<p>The objective and every constraint here are linear in the decision variables, so a linear program finds the global optimum efficiently and reliably at any practical scale. Constraint programming shines when the problem has combinatorial logic — sequencing, assignment, scheduling rules — which isn't the case here. For a deeper look at when each approach fits, see the <a href="/courses/vrp-python/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Supply Chain and Transportation Optimization with Python</a> course.</p>
+<p>The objective and every constraint here are linear in the decision variables, so a linear program finds the global optimum efficiently and reliably at any practical scale. Constraint programming shines when the problem has combinatorial logic — sequencing, assignment, scheduling rules — which isn't the case here. For a deeper look at when each approach fits, see the <a href="/courses/production-planning-scheduling/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Production Planning and Scheduling with Python</a> course.</p>
 
 <h3>What should I do if future market prices aren't known precisely?</h3>
 <p>This deterministic model can be extended with scenario-based stochastic programming, optimizing expected profit across a set of price scenarios, or with robust optimization, which protects against the worst case within a defined price range. If you'd like help adapting this model to your own uncertain-price setting, you can reach me through <a href="/en/services/" style="color:#2563EB; font-weight:bold;">services</a>.</p>

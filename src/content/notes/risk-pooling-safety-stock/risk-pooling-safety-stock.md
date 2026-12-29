@@ -8,7 +8,7 @@ minimalImageAlt: "نماد مینیمال تجمیع موجودی چند انب�
 image: "./risk-pooling-safety-stock.webp"
 imageAlt: "مقایسه انبارهای منطقه‌ای پراکنده با یک انبار مرکزی تجمیع‌شده"
 tags: ["کنترل موجودی", "زنجیره تأمین", "تجمیع موجودی", "عدم‌قطعیت", "Pyomo"]
-relatedCourses: ["vrp-python", "uncertainty-modeling"]
+relatedCourses: ["production-planning-scheduling", "uncertainty-modeling"]
 relatedNotes: ["newsvendor-safety-stock", "multi-echelon-inventory-optimization", "facility-location-problem"]
 pyomoCluster: milp
 ---
@@ -121,4 +121,4 @@ model.k = Var(domain=NonNegativeReals, bounds=(1, n))
 <p>این قانون با فرض استقلال کامل تقاضای نقاط مختلف دقیق‌ترین حالت را می‌دهد. در دنیای واقعی تقاضاها معمولاً اندکی هم‌بسته‌اند، پس سود واقعی تجمیع کمی کمتر از پیش‌بینی فرمول ساده خواهد بود.</p>
 
 <h3>چطور می‌توانم این مدل را برای شبکه توزیع واقعی شرکتم اجرا کنم؟</h3>
-<p>هر شبکه توزیع واقعی قیدها و داده‌های خاص خودش را دارد؛ برای پیاده‌سازی دقیق روی داده شرکت شما، گرفتن <a href="/consultation/" style="color:#2563EB; font-weight:bold;">مشاوره</a> تخصصی، مسیر مطمئن‌تری نسبت به اجرای فرمول عمومی است. همچنین دوره <a href="/courses/vrp-python/" style="color:#2563EB; font-weight:bold;">بهینه‌سازی زنجیره تأمین و حمل‌ونقل با پایتون</a> این مدل‌ها را با جزئیات بیشتر پوشش می‌دهد.</p>
+<p>هر شبکه توزیع واقعی قیدها و داده‌های خاص خودش را دارد؛ برای پیاده‌سازی دقیق روی داده شرکت شما، گرفتن <a href="/consultation/" style="color:#2563EB; font-weight:bold;">مشاوره</a> تخصصی، مسیر مطمئن‌تری نسبت به اجرای فرمول عمومی است. همچنین دوره <a href="/courses/production-planning-scheduling/" style="color:#2563EB; font-weight:bold;">برنامه‌ریزی و زمان‌بندی تولید با پایتون</a> این مدل‌ها را با جزئیات بیشتر پوشش می‌دهد.</p>

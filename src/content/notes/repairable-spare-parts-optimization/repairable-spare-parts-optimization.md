@@ -8,7 +8,7 @@ minimalImageAlt: "نماد مینیمال چرخه تعمیر قطعه یدکی 
 image: "./repairable-spare-parts-optimization.webp"
 imageAlt: "نمودار چرخه قطعات یدکی تعمیرپذیر بین تجهیز در حال کار، قفسه موجودی و کارگاه تعمیر"
 tags: ["کنترل موجودی", "زنجیره تأمین", "قطعات یدکی", "بهینه‌سازی تصادفی"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["production-planning-scheduling", "uncertainty-modeling"]
 relatedNotes: ["last-time-buy-spare-parts-problem", "spare-parts-lateral-transshipment", "multi-echelon-inventory-optimization"]
 ---
 

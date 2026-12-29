@@ -9,7 +9,7 @@ image: "./parcel-locker-location-allocation.webp"
 imageAlt: "نقشه‌ی مفهومی چند لاکر تحویل بسته در سطح شهر و نواحی مشتریان پوشش‌داده‌شده"
 pyomoCluster: milp
 tags: ["زنجیره تأمین", "مکان‌یابی تسهیلات", "لجستیک", "تجارت الکترونیک", "Pyomo", "MILP"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["optimization-modeling"]
 relatedNotes: ["facility-location-problem", "omnichannel-order-fulfillment-allocation", "warehouse-slotting-optimization"]
 ---
 

@@ -8,7 +8,7 @@ minimalImageAlt: "نمودار گانت زمان‌بندی تولید در چن
 image: "./job-shop-scheduling-cp-sat.webp"
 imageAlt: "شبیه‌سازی خط تولید کارگاهی با چند ماشین و چند سفارش"
 tags: ["زنجیره تأمین", "زمان‌بندی تولید", "برنامه‌ریزی محدودیت", "OR-Tools", "بهینه‌سازی"]
-relatedCourses: ["vrp-python","optimization-modeling"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["cp-intro", "time-dependent-vrp", "domino-fit-cp","mathematical-modeling-art"]
 ---
 

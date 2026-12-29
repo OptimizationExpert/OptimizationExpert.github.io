@@ -122,7 +122,7 @@ Sequence-dependent setup time is one of the most realistic and frequent problems
 <p>Yes. In that case you also need a job-to-machine assignment variable, and the add_circuit constraint must be written separately for each machine.</p>
 
 <h3>Where should I start to go deeper on CP-SAT scheduling?</h3>
-<p>The course <a href="/courses/vrp-python/" style="color:#2563EB; font-weight:bold;">Supply Chain and Transportation Optimization with Python</a> applies these same CP-SAT techniques to real industrial problems.</p>
+<p>The course <a href="/courses/production-planning-scheduling/" style="color:#2563EB; font-weight:bold;">Production Planning and Scheduling with Python</a> applies these same CP-SAT techniques to real industrial problems.</p>
 
 <h3>What if my setup matrix is very large and irregular?</h3>
 <p>In that case your problem's structure needs a closer, dedicated look. For a detailed review of your data and an implementation tailored to your production line, you can book a <a href="/consultation/" style="color:#2563EB; font-weight:bold;">consultation</a>.</p>

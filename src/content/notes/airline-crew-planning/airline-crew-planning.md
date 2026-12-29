@@ -8,7 +8,7 @@ minimalImageAlt: "نمایش مینیمال شبکه پروازی و زنجیر�
 image: "./airline-crew-planning.webp"
 imageAlt: "برنامه‌ریزی خدمه پرواز و پیچیدگی شبکه پروازها و قوانین کاری"
 tags: ["برنامه‌ریزی خدمه پرواز", "حمل‌ونقل هوایی", "تحقیق در عملیات", "بهینه‌سازی", "زمان‌بندی نیروی کار"]
-relatedCourses: ["vrp-python", "health-opt"]
+relatedCourses: ["production-planning-scheduling", "health-opt", "vrp-python"]
 relatedNotes: ["crew-pairing-problem", "job-shop-scheduling-cp-sat", "employee-shift-scheduling-cp-sat"]
 ---
 

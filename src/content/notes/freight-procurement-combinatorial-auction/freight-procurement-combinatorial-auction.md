@@ -8,7 +8,7 @@ minimalImageAlt: "نماد بسته برنده حراج ترکیبی با دو �
 image: "./freight-procurement-combinatorial-auction.webp"
 imageAlt: "شبکه مسیرهای حمل‌ونقل و سه پیشنهاد حمل‌کننده در یک حراج ترکیبی تدارکات"
 tags: ["حراج ترکیبی", "تدارکات حمل‌ونقل", "زنجیره تأمین", "برنامه‌ریزی عدد صحیح", "بهینه‌سازی"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["optimization-modeling"]
 relatedNotes: ["supplier-selection-disruption-risk", "green-supplier-selection-order-allocation"]
 ---
 

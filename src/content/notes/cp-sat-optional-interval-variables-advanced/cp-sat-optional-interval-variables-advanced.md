@@ -8,7 +8,7 @@ minimalImageAlt: "نماد مینیمال یک بازه‌ی زمانی توپر
 image: "./cp-sat-optional-interval-variables-advanced.webp"
 imageAlt: "یک کار که می‌تواند روی ماشین یک، ماشین دو یا مسیر برون‌سپاری اجرا شود"
 tags: ["CP-SAT", "OR-Tools", "زمان‌بندی", "برنامه‌ریزی محدودیت", "بهینه‌سازی تولید"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["job-shop-scheduling-cp-sat", "cp-sat-sequence-dependent-setup-times", "cpsat-scheduling-guide"]
 hubCluster: techniques
 ---
@@ -117,7 +117,7 @@ for task in range(3):
 <p>بله. تعداد ماشین‌ها هیچ محدودیتی ندارد. برای هر ماشین اضافه، فقط یک بازه‌ی اختیاری دیگر و یک قید NoOverlap جدید لازم است.</p>
 
 <h3>برای یادگیری عمیق‌تر مدل‌سازی CP-SAT از کجا شروع کنم؟</h3>
-<p>دوره‌ی <a href="/courses/vrp-python/" style="color:#2563EB; font-weight:bold;">بهینه‌سازی زنجیره تأمین و حمل‌ونقل با پایتون</a> همین تکنیک‌های CP-SAT را روی مسائل زمان‌بندی و تخصیص واقعی پیاده‌سازی می‌کند.</p>
+<p>دوره‌ی <a href="/courses/production-planning-scheduling/" style="color:#2563EB; font-weight:bold;">برنامه‌ریزی و زمان‌بندی تولید با پایتون</a> همین تکنیک‌های CP-SAT را روی مسائل زمان‌بندی و تخصیص واقعی پیاده‌سازی می‌کند.</p>
 
 <h3>اگر مسئله‌ی من چند منبع محدود دیگر هم دارد چه کنم؟</h3>
 <p>در آن صورت، ترکیب بازه‌های اختیاری با قید Cumulative لازم است و نیاز به طراحی دقیق‌تری دارد. برای تحلیل داده‌ی واقعی شما و پیاده‌سازی مدل متناسب، می‌توانید <a href="/consultation/" style="color:#2563EB; font-weight:bold;">مشاوره</a> بگیرید.</p>

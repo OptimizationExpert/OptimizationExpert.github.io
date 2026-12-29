@@ -8,7 +8,7 @@ minimalImageAlt: "آیکون مینیمال تخصیص بودجه موجودی �
 image: "./multi-item-inventory-budget-allocation.webp"
 imageAlt: "تخصیص بودجه محدود بین چند کالا روی قفسه انبار"
 tags: ["زنجیره تأمین", "کنترل موجودی", "Pyomo", "مدل‌سازی ریاضی", "تخصیص بودجه", "EOQ"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["newsvendor-safety-stock", "risk-pooling-safety-stock", "multi-echelon-inventory-optimization"]
 ---
 

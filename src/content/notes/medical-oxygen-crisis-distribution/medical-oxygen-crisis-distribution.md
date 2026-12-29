@@ -8,7 +8,7 @@ minimalImageAlt: "نماد ساده یک تانکر اکسیژن و دو بیم�
 image: "./medical-oxygen-crisis-distribution.webp"
 imageAlt: "کارخانه تولید اکسیژن، تانکر در حال توزیع و چند بیمارستان با نشانگر سطح ذخیره اکسیژن"
 tags: ["بهینه‌سازی در حوزه سلامت", "مسیریابی-موجودی", "زنجیره تأمین", "مدیریت بحران", "اکسیژن پزشکی", "OR-Tools"]
-relatedCourses: ["health-opt"]
+relatedCourses: ["health-opt", "vrp-python"]
 relatedNotes: ["cold-chain-vaccine-routing", "blood-supply-chain-optimization", "inventory-routing-problem"]
 hubCluster: health
 ---

@@ -8,7 +8,7 @@ minimalImageAlt: "نمودار مینیمال چند کامیون ورودی و 
 image: "./cross-docking-truck-scheduling.webp"
 imageAlt: "نمودار پایانه کراس‌داکینگ با کامیون‌های ورودی و خروجی، درب‌های بارگیری و جریان پالت بین آن‌ها به همراه نمودار زمان‌بندی"
 tags: ["زنجیره تأمین", "لجستیک", "زمان‌بندی کراس‌داکینگ", "برنامه‌ریزی محدودیت", "OR-Tools", "بهینه‌سازی"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["job-shop-scheduling-cp-sat", "berth-allocation-problem", "inventory-routing-problem"]
 hubCluster: logistics
 ---

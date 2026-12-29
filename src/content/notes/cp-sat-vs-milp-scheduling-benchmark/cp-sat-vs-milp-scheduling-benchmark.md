@@ -8,7 +8,7 @@ minimalImageAlt: "نماد مینیمال دو گروه کوچک بلوک رنگ
 image: "./cp-sat-vs-milp-scheduling-benchmark.webp"
 imageAlt: "دو پنل زمان‌بندی برای CP-SAT و MILP به همراه نمودار رشد زمان حل بر حسب تعداد کارها"
 tags: ["CP-SAT", "OR-Tools", "MILP", "زمان‌بندی", "بهینه‌سازی"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["cpsat-scheduling-guide", "cp-sat-presolve-explained", "cp-sat-conflicting-constraints"]
 hubCluster: techniques
 ---

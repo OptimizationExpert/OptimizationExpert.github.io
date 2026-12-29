@@ -8,7 +8,7 @@ minimalImageAlt: "نماد مینیمال محموله عضو پیوندی در 
 image: "./organ-transport-logistics.webp"
 imageAlt: "مسیر چندوجهی انتقال عضو پیوندی از بیمارستان اهداکننده تا بیمارستان گیرنده با آمبولانس و هلیکوپتر"
 tags: ["بهینه‌سازی در حوزه سلامت", "لجستیک پزشکی", "مسیریابی چندوجهی", "برنامه‌ریزی خطی عدد صحیح", "OR-Tools"]
-relatedCourses: ["health-opt"]
+relatedCourses: ["health-opt", "vrp-python"]
 relatedNotes: ["ambulance-location-mclp", "time-dependent-vrp"]
 hubCluster: health
 ---

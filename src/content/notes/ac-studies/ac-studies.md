@@ -8,7 +8,7 @@ minimalImageAlt: "تصویر مینیمال آیکون بهینه‌سازی"
 image: "./ac-studies.webp"
 imageAlt: "مطالعات پخش بار AC؛ چه مسائلی به AC Power Flow نیاز دارند؟"
 tags: ["سیستم قدرت", "پخش بار", "AC Power Flow"]
-relatedCourses: ["advanced-power-system"]
+relatedCourses: ["intro-power-system", "advanced-power-system"]
 relatedNotes: ["mathematical-modeling-art", "google-colab", "pyomo-solvers"]
 ---
 

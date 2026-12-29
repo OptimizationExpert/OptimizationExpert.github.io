@@ -9,7 +9,7 @@ image: "./carbon-cap-and-trade-supply-chain.webp"
 imageAlt: "نمودار مفهومی تخصیص تولید بین کارخانه‌ها زیر نظام تجارت کربن"
 pyomoCluster: milp
 tags: ["زنجیره تأمین", "زنجیره تأمین سبز", "بهینه‌سازی", "Pyomo", "تجارت کربن", "MILP"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["optimization-modeling"]
 relatedNotes: ["carbon-constrained-lot-sizing", "green-supply-chain-network-design", "green-supplier-selection-order-allocation"]
 ---
 

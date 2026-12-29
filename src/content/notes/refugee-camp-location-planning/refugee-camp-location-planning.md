@@ -8,7 +8,7 @@ minimalImageAlt: "نماد ساده اردوگاه آوارگان با چادر�
 image: "./refugee-camp-location-planning.webp"
 imageAlt: "نقشه مفهومی مکان‌یابی اردوگاه آوارگان و تخصیص جمعیت از منطقه بحران‌زده به اردوگاه‌ها"
 tags: ["لجستیک بشردوستانه", "مدیریت بحران", "مکان‌یابی تسهیلات", "آوارگان", "برنامه‌ریزی عدد صحیح مختلط", "PuLP"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["optimization-modeling"]
 relatedNotes: ["facility-location-problem", "evacuation-shelter-location-planning", "disaster-relief-prepositioning"]
 ---
 

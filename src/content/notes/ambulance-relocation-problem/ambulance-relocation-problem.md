@@ -8,7 +8,7 @@ minimalImageAlt: "نمادی از دو آمبولانس در دو ایستگاه
 image: "./ambulance-relocation-problem.webp"
 imageAlt: "نقشه شهر با ایستگاه‌های آمبولانس، محدوده‌های پوشش زمان پاسخ، و یک آمبولانس در حال جابه‌جایی بین ایستگاه‌ها"
 tags: ["بهینه‌سازی در حوزه سلامت", "مکان‌یابی تسهیلات", "خدمات اورژانس پزشکی", "برنامه‌ریزی تصادفی", "OR-Tools"]
-relatedCourses: ["health-opt"]
+relatedCourses: ["health-opt", "uncertainty-modeling"]
 relatedNotes: ["disaster-relief-logistics", "home-healthcare-routing", "operating-room-scheduling"]
 hubCluster: health
 ---

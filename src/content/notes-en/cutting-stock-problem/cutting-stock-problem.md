@@ -18,7 +18,7 @@ This problem has a formal name: the Cutting Stock Problem. It's been a subject o
 
 This problem isn't just a math exercise; it directly affects a mill's profitability. A company like International Paper, one of the largest paper producers in the world, cuts thousands of rolls every day. Even a few percentage points of waste reduction, at industrial scale, means tons of raw material saved. That saving directly lowers the finished product's cost.
 
-Reducing raw material waste also has an environmental impact; producing a ton of paper or steel consumes significant energy and water. That's why this topic is also tied to the green supply chain perspective. The Persian-language course on <a href="/courses/vrp-python/" hreflang="fa" style="color:#2563EB; font-weight:bold;">supply chain and transportation optimization with Python</a> covers exactly this kind of allocation and production-planning problem.
+Reducing raw material waste also has an environmental impact; producing a ton of paper or steel consumes significant energy and water. That's why this topic is also tied to the green supply chain perspective. The Persian-language course on <a href="/courses/production-planning-scheduling/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Production Planning and Scheduling with Python</a> covers exactly this kind of allocation and production-planning problem.
 
 ![Comparison of the number of master rolls consumed before and after optimizing the cutting pattern](./cutting-stock-problem-mid.webp)
 
@@ -107,7 +107,7 @@ If you need [help with an optimization project](/en/services/) of your own, or w
 <p>No. Any production unit that cuts raw material from a large roll or sheet benefits from this model. Even a few simple custom widths can create a noticeable reduction in waste.</p>
 
 <h3>Which course is a good fit for learning more about this kind of integer model?</h3>
-<p>The course <a href="/courses/vrp-python/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Supply Chain and Transportation Optimization with Python</a> covers the foundations of modeling allocation and production-planning problems similar to this one.</p>
+<p>The course <a href="/courses/production-planning-scheduling/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Production Planning and Scheduling with Python</a> covers the foundations of modeling allocation and production-planning problems similar to this one.</p>
 
 <h3>Is it possible to design a custom version of this model for our mill?</h3>
 <p>Yes. The master roll's width, the list of orders, and even the blade-change cost can all be tuned to your real data. You can reach out through <a href="/en/services/" style="color:#2563EB; font-weight:bold;">the services page</a> to go over your project's details.</p>

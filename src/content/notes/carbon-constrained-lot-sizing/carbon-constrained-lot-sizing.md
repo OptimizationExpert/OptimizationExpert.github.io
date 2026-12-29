@@ -8,7 +8,7 @@ minimalImageAlt: "نماد ساده یک خط تولید با گیج سقف ان
 image: "./carbon-constrained-lot-sizing.webp"
 imageAlt: "خط تولید مشترک با چند محصول، انبار موجودی کنار خط و گیج سقف انتشار کربن بالای دودکش کارخانه"
 tags: ["زنجیره تأمین سبز", "کنترل موجودی", "برنامه‌ریزی تولید", "محدودیت کربن", "PuLP"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["economic-lot-scheduling-problem", "green-supply-chain-network-design", "joint-replenishment-problem"]
 pyomoCluster: milp
 ---

@@ -8,7 +8,7 @@ minimalImageAlt: "نماد مینیمال چرخه تخریب و بازسازی 
 image: "./large-neighborhood-search-guide.webp"
 imageAlt: "نقشه شهر با چند ده نقطه تحویل که بخشی از مسیر آن‌ها تخریب و با مسیر جدید بازسازی شده است"
 tags: ["بهینه‌سازی", "جستجوی همسایگی بزرگ", "مسیریابی وسایل نقلیه", "متاهیوریستیک", "OR-Tools"]
-relatedCourses: ["vrp-python", "optimization-modeling"]
+relatedCourses: ["vrp-python"]
 relatedNotes: ["electric-vehicle-routing-problem", "milk-collection-routing-problem", "pollution-routing-problem"]
 hubCluster: techniques
 ---

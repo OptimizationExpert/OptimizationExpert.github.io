@@ -8,7 +8,7 @@ minimalImageAlt: "کامیون یخچالی در حال تحویل جعبه وا
 image: "./cold-chain-vaccine-routing.webp"
 imageAlt: "نقشه مسیر یک کامیون زنجیره سرد بین انبار مرکزی و چند کلینیک، همراه با جعبه‌های واکسن و نشانگر دما"
 tags: ["زنجیره سرد", "توزیع واکسن", "مسیریابی وسایل نقلیه", "بهینه‌سازی در حوزه سلامت", "OR-Tools", "CP-SAT"]
-relatedCourses: ["health-opt"]
+relatedCourses: ["health-opt", "vrp-python"]
 relatedNotes: ["home-healthcare-routing", "blood-bank-inventory-management", "electric-vehicle-routing-problem"]
 hubCluster: health
 ---

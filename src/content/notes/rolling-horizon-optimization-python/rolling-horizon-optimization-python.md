@@ -8,7 +8,7 @@ minimalImageAlt: "نماد مینیمال یک پنجره برنامه‌ریز�
 image: "./rolling-horizon-optimization-python.webp"
 imageAlt: "خط زمانی شش‌ماهه تولید با دو پنجره برنامه‌ریزی هم‌پوشان که یک ماه جلوتر می‌رود و ماه اول با تیک اجرا علامت خورده"
 tags: ["افق غلتان", "Rolling Horizon", "Pyomo", "برنامه‌ریزی تولید", "بهینه‌سازی چندمرحله‌ای"]
-relatedCourses: ["optimization-modeling"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["gams-to-python-production-inventory", "pyomo-optimization-guide", "pyomo-solvers"]
 ---
 

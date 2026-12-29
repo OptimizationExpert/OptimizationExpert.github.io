@@ -9,7 +9,7 @@ minimalImageAlt: "تصویر مینیمال آیکون بهینه‌سازی"
 image: "./solvers.webp"
 imageAlt: "سه روش عملی استفاده از Solverها در Pyomo"
 tags: ["پایتون", "بهینه‌سازی", "Pyomo"]
-relatedCourses: ["optimization-modeling", "uncertainty-modeling"]
+relatedCourses: ["optimization-modeling"]
 relatedNotes: ["mathematical-modeling-art", "google-colab", "pyomo-optimization-guide"]
 ---
 

@@ -16,7 +16,7 @@ The key idea in GVRP is exactly this choice. In classic routing, every customer 
 
 ## What Problems Can Be Modeled as GVRP?
 
-The list of GVRP applications is remarkable, because wherever "choosing among several equivalent options" shows up, this model fits. In vaccine and medicine distribution, a health region is made up of several towns. Delivering to one town in that region covers the whole region. The <a href="/courses/health-opt/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Health Systems Optimization and Decision-Making with Python</a> course covers exactly this kind of regional distribution and coverage problem in the health sector.
+The list of GVRP applications is remarkable, because wherever "choosing among several equivalent options" shows up, this model fits. In vaccine and medicine distribution, a health region is made up of several towns. Delivering to one town in that region covers the whole region. The <a href="/courses/vrp-python/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Vehicle Routing with Python</a> course covers exactly this kind of regional distribution and coverage problem in the health sector.
 
 In municipal waste collection, each city block has several collection points. Servicing just one of them usually covers the entire block. Parcel delivery works the same way: a customer may list several possible drop-off locations or lockers, and delivering to any one of them is enough. A company like Amazon, which uses Amazon Lockers across different cities, faces exactly this kind of routing flexibility. Other applications include choosing one school-bus stop out of several candidate locations. Even military planning for targeting one point within a target area falls into the same family of problems.
 

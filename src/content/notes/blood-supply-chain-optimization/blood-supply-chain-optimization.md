@@ -8,7 +8,7 @@ minimalImageAlt: "نماد ساده قطره خون و شبکه توزیع بی�
 image: "./blood-supply-chain-optimization.webp"
 imageAlt: "نمودار مفهومی زنجیره تأمین خون از مراکز اهدا تا بانک خون با طبقه‌بندی سنی موجودی تا بیمارستان‌ها"
 tags: ["بهینه‌سازی در حوزه سلامت", "زنجیره تأمین خون", "زنجیره تأمین فسادپذیر", "برنامه‌ریزی خطی عدد صحیح", "OR-Tools"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["health-opt"]
 relatedNotes: ["facility-location-problem", "operating-room-scheduling", "humanitarian-relief-logistics"]
 hubCluster: health
 ---

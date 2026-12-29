@@ -8,7 +8,7 @@ minimalImageAlt: "نماد ساده ارسال خودکار کالا از تأم
 image: "./vendor-managed-inventory.webp"
 imageAlt: "نمودار مفهومی مدل موجودی مدیریت‌شده توسط فروشنده بین تأمین‌کننده و چند مشتری"
 tags: ["زنجیره تأمین", "کنترل موجودی", "مدیریت زنجیره تأمین", "VMI", "برنامه‌ریزی عدد صحیح مختلط", "PuLP"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["joint-replenishment-problem", "multi-echelon-inventory-optimization", "stochastic-supply-chain-design"]
 pyomoCluster: milp
 ---

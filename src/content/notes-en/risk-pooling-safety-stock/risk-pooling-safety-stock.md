@@ -118,6 +118,6 @@ For the integer-rounding step, you can compute the function $C(k)$ directly in [
 <p>This law is most accurate under full independence of demand across locations. In the real world, demand is usually somewhat correlated, so the actual benefit of pooling is a bit smaller than the simple formula predicts.</p>
 
 <h3>How can I apply this model to my company's actual distribution network?</h3>
-<p>Every real distribution network has its own constraints and data; for an accurate implementation on your company's data, a dedicated <a href="/en/services/" style="color:#2563EB; font-weight:bold;">consulting session</a> is a more reliable path than running the generic formula. A Persian-language course on <a href="/courses/vrp-python/" hreflang="fa" style="color:#2563EB; font-weight:bold;">supply chain and transportation optimization with Python</a> also covers these models in more detail.</p>
+<p>Every real distribution network has its own constraints and data; for an accurate implementation on your company's data, a dedicated <a href="/en/services/" style="color:#2563EB; font-weight:bold;">consulting session</a> is a more reliable path than running the generic formula. A Persian-language course on <a href="/courses/production-planning-scheduling/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Production Planning and Scheduling with Python</a> also covers these models in more detail.</p>
 
 If you need [help with an optimization project](/en/services/) of your own, that's a good place to start.

@@ -9,7 +9,7 @@ minimalImage: "./employee-shift-scheduling-cp-sat_mini.webp"
 minimalImageAlt: "نماد مینیمال یک تقویم شیفت با سه ردیف صبح، عصر و شب"
 tags: ["OR-Tools", "CP-SAT", "زمان‌بندی نیروی کار", "برنامه‌ریزی محدودیت", "زنجیره تأمین"]
 hubCluster: "scheduling"
-relatedCourses: ["vrp-python"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["crew-pairing-problem", "job-shop-scheduling-cp-sat", "cp-intro"]
 relatedProjects: []
 ---

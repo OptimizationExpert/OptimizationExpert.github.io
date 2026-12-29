@@ -9,7 +9,7 @@ image: "./disaster-debris-management-network.webp"
 imageAlt: "شبکه مدیریت نخاله پس از بلایا: از منطقه آسیب‌دیده تا بازیافت یا دفن نهایی"
 pyomoCluster: milp
 tags: ["لجستیک بشردوستانه", "مدیریت بحران", "مکان‌یابی تسهیلات", "زنجیره تأمین", "بهینه‌سازی", "Pyomo"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["optimization-modeling"]
 relatedNotes: ["debris-clearance-arc-routing", "facility-location-problem", "disaster-relief-prepositioning"]
 ---
 

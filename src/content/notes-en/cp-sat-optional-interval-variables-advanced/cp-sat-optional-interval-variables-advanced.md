@@ -117,7 +117,7 @@ The optional interval variable is one of CP-SAT's most powerful tools for combin
 <p>Yes. There's no limit on the number of machines. Each additional machine just needs one more optional interval per task and one new NoOverlap constraint.</p>
 
 <h3>Where should I start to go deeper into CP-SAT modeling?</h3>
-<p>The <a href="/courses/vrp-python/" style="color:#2563EB; font-weight:bold;">Supply Chain and Transportation Optimization with Python</a> course applies these same CP-SAT techniques to real scheduling and assignment problems.</p>
+<p>The <a href="/courses/production-planning-scheduling/" style="color:#2563EB; font-weight:bold;">Production Planning and Scheduling with Python</a> course applies these same CP-SAT techniques to real scheduling and assignment problems.</p>
 
 <h3>What if my problem also has other limited resources?</h3>
 <p>In that case, combining optional intervals with a Cumulative constraint is the way to go, and it needs more careful design. For help analyzing your own data and building a model that fits it, you can request a <a href="/consultation/" style="color:#2563EB; font-weight:bold;">consultation</a>.</p>

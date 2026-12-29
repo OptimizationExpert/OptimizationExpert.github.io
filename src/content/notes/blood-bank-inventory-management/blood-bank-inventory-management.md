@@ -8,7 +8,7 @@ minimalImageAlt: "نماد ساده کیسه خون و نمودار سطح مو�
 image: "./blood-bank-inventory-management.webp"
 imageAlt: "نمودار موجودی فرآورده‌های خونی به تفکیک گروه سنی کیسه، تقاضای روزانه، و کیسه‌های دورریز شده به دلیل انقضا"
 tags: ["بهینه‌سازی در حوزه سلامت", "کنترل موجودی", "موجودی فسادپذیر", "برنامه‌ریزی خطی", "زنجیره تأمین"]
-relatedCourses: ["optimization-modeling", "uncertainty-modeling", "health-opt"]
+relatedCourses: ["health-opt"]
 relatedNotes: ["ambulance-location-mclp", "linkedin-patches-cp", "uncertainty-modeling-note"]
 ---
 

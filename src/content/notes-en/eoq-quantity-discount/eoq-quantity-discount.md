@@ -90,7 +90,7 @@ If you need [help with an optimization project](/en/services/) of your own, or w
 <p>The basic version, yes — it considers only one item. But by adding a warehouse-capacity or shared-budget constraint, it can be generalized to several items at once.</p>
 
 <h3>When should we switch to an explicit optimization model instead of the classic algorithm?</h3>
-<p>When you have just one item and one supplier, the classic three-step algorithm is sufficient and exact. But with multiple items, multiple suppliers, or budget and warehouse constraints, an integer programming model becomes necessary — to learn this path from the ground up, see the <a href="/courses/vrp-python/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Supply Chain Optimization with Python</a> course.</p>
+<p>When you have just one item and one supplier, the classic three-step algorithm is sufficient and exact. But with multiple items, multiple suppliers, or budget and warehouse constraints, an integer programming model becomes necessary — to learn this path from the ground up, see the <a href="/courses/production-planning-scheduling/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Production Planning and Scheduling with Python</a> course.</p>
 
 <h3>What should I do to implement this model on my own company's real data?</h3>
 <p>If you have your company's real price-tier and demand data, it's best to build the model matched to your business's specific constraints. You can request <a href="/en/services/" style="color:#2563EB; font-weight:bold;">services</a> for this.</p>

@@ -58,7 +58,7 @@ The smart grid is one of the most active research areas in power systems enginee
 
 ## Implementation in Python
 
-Implementing these models doesn't require expensive commercial software. The [pandapower](https://www.pandapower.org/) library provides ready-made support for computing power flow and checking voltage constraints. For a more precise formulation of the problem as an MINLP, or its linear approximation, [Pyomo](https://www.pyomo.org/) is a good option. If you want to learn the formulation of power flow and voltage control step by step and hands-on, the <a href="/courses/advanced-power-system/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Advanced Power System Optimization course</a> covers exactly these topics with practical examples.
+Implementing these models doesn't require expensive commercial software. The [pandapower](https://www.pandapower.org/) library provides ready-made support for computing power flow and checking voltage constraints. For a more precise formulation of the problem as an MINLP, or its linear approximation, [Pyomo](https://www.pyomo.org/) is a good option. If you want to learn the formulation of power flow and voltage control step by step and hands-on, the <a href="/courses/intro-power-system/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Introductory Power System Optimization course</a> covers exactly these topics with practical examples.
 
 Open-source solvers like [HiGHS](https://highs.dev/) or [CBC](https://github.com/coin-or/Cbc) are enough for the linearized part of the problem. With these free tools, even a small distribution utility can build its own voltage-control model with no license cost.
 
@@ -73,7 +73,7 @@ If you need [help with an optimization project](/en/services/) of your own, the 
 <p>No. Even a medium-sized distribution feeder with a few switchable capacitors benefits from Volt-VAR optimization. Model size is fully adjustable.</p>
 
 <h3>Where should I start to learn how to model these problems?</h3>
-<p>The <a href="/courses/advanced-power-system/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Advanced Power System</a> course provides a solid foundation for power-flow formulation and voltage control, moving from simple examples to real-world problems.</p>
+<p>The <a href="/courses/intro-power-system/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Introductory Power System Optimization</a> course provides a solid foundation for power-flow formulation and voltage control, moving from simple examples to real-world problems.</p>
 
 <h3>What if I want to implement this model for my own real network?</h3>
 <p>You can share your network details and data through the <a href="/en/services/" style="color:#2563EB; font-weight:bold;">services page</a> so a model tailored to your operational constraints can be designed.</p>

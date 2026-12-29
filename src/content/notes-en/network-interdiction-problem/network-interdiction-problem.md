@@ -69,7 +69,7 @@ Because the node-potential variables in this model are continuous, the CP-SAT mo
 
 Input data can be read from a simple Excel or CSV file containing each arc's source node, destination node, and length. The interdiction budget $K$ can be set separately in the code. With pandas, this data converts easily into dictionaries that feed straight into the OR-Tools model.
 
-Building the model in MPSolver takes only a few lines: one binary variable per arc and one continuous variable per node's potential. The big-$M$ constraint is written once per arc. The <a href="/courses/vrp-python/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Supply Chain and Transportation Optimization with Python</a> course teaches exactly this kind of graph-based modeling with hands-on examples.
+Building the model in MPSolver takes only a few lines: one binary variable per arc and one continuous variable per node's potential. The big-$M$ constraint is written once per arc. The <a href="/courses/optimization-modeling/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Optimization Modeling</a> course teaches exactly this kind of graph-based modeling with hands-on examples.
 
 For networks with a few hundred arcs, this model typically solves in a fraction of a second to a few minutes. The biggest practical challenge is choosing the right value of $M$. Too small, and the model gives a wrong answer; too large, and the solver runs slower. Picking $M$ somewhat larger than the longest possible path in the network is usually a safe choice.
 
@@ -81,7 +81,7 @@ If you need [help with an optimization project](/en/services/) of your own, or w
 <p>The restoration problem runs after damage has occurred and determines repair order. The network interdiction problem runs before a disaster and identifies critical points in advance. The two models are complementary, not competing.</p>
 
 <h3>Where should I start to learn graph-based modeling in practice?</h3>
-<p>The <a href="/courses/vrp-python/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Supply Chain and Transportation Optimization with Python</a> course is a solid foundation for this kind of graph and network modeling in Python. NetworkX and OR-Tools concepts are taught there through hands-on projects.</p>
+<p>The <a href="/courses/optimization-modeling/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Optimization Modeling</a> course (in Persian) is a solid foundation for this kind of network modeling, including the bilevel and min-max structures behind interdiction models.</p>
 
 <h3>Can this model be implemented for our own power or water network?</h3>
 <p>Yes — the mathematical structure is independent of the network type, and only the input data changes. To adapt the model to your organization's real data or research project, you can get help through <a href="/en/services/" style="color:#2563EB; font-weight:bold;">services</a>.</p>

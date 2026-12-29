@@ -8,7 +8,7 @@ minimalImageAlt: "نمایش مینیمال چند کشتی پهلوگرفته �
 image: "./berth-allocation-problem.webp"
 imageAlt: "تصویرسازی بندر با اسکله، جرثقیل و چند کشتی پهلوگرفته و در انتظار پهلوگیری"
 tags: ["زنجیره تأمین", "حمل‌ونقل دریایی", "برنامه ریزی خطی", "OR-Tools", "لجستیک بندری","آموزش بهینه‌سازی","برنامه‌ریزی محدودیت","عدم‌قطعیت"]
-relatedCourses: ["vrp-python","optimization-modeling","uncertainty-modeling"]
+relatedCourses: ["vrp-python", "uncertainty-modeling"]
 relatedNotes: ["job-shop-scheduling-cp-sat", "time-dependent-vrp", "facility-location-problem"]
 ---
 

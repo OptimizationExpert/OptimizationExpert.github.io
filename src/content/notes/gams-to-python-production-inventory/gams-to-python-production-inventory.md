@@ -8,7 +8,7 @@ minimalImageAlt: "نماد ترجمه کد از GAMS به پایتون برای 
 image: "./gams-to-python-production-inventory.webp"
 imageAlt: "مدل برنامه‌ریزی تولید و موجودی چنددوره‌ای؛ ترجمه از GAMS به Pyomo"
 tags: ["GAMS", "Pyomo", "پایتون", "برنامه‌ریزی تولید", "کنترل موجودی", "برنامه‌ریزی عدد صحیح مختلط"]
-relatedCourses: ["optimization-modeling"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["gams-to-python-supplier-selection", "gams-to-python-supply-chain-network", "carbon-constrained-lot-sizing"]
 ---
 

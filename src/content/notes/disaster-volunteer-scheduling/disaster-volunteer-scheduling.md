@@ -8,7 +8,7 @@ minimalImageAlt: "آیکون مینیمال یک داوطلب امدادی کن�
 image: "./disaster-volunteer-scheduling.webp"
 imageAlt: "پایگاه هماهنگی امداد داوطلبان را به چادر پزشکی، توزیع غذا، پاکسازی آوار و اسکان موقت تخصیص می‌دهد"
 tags: ["لجستیک بشردوستانه", "مدیریت بحران", "تخصیص داوطلبان", "زمان‌بندی نیروی انسانی", "برنامه‌ریزی محدودیت", "OR-Tools"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["disaster-relief-logistics", "equitable-relief-allocation", "humanitarian-relief-logistics"]
 hubCluster: humanitarian
 ---

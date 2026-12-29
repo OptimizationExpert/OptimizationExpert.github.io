@@ -9,7 +9,7 @@ minimalImage: "./retail-staff-scheduling-cp-sat_mini.webp"
 minimalImageAlt: "نماد مینیمال یک تقویم شیفت فروشگاهی با دو ردیف نقش"
 tags: ["OR-Tools", "CP-SAT", "زمان‌بندی نیروی کار", "برنامه‌ریزی محدودیت", "پایتون"]
 hubCluster: "scheduling"
-relatedCourses: ["vrp-python"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["employee-shift-scheduling-cp-sat", "cp-intro", "cpsat-scheduling-guide"]
 relatedProjects: []
 ---

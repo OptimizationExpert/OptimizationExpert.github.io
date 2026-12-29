@@ -8,7 +8,7 @@ minimalImageAlt: "آیکون مینیمال هاب انرژی با ورودی ب
 image: "./energy-hub-hero.webp"
 imageAlt: "نمودار شماتیک هاب انرژی با ورودی شبکه برق و گاز طبیعی و خروجی تقاضای برق، گرما و سرما"
 tags: ["از GAMS به پایتون", "GAMS", "Pyomo", "هاب انرژی", "سیستم‌های چندحامل انرژی", "HiGHS"]
-relatedCourses: ["advanced-power-system", "optimization-modeling"]
+relatedCourses: ["advanced-power-system"]
 relatedNotes: ["gams-to-python-dynamic-economic-dispatch", "ac-studies", "smart-grid-optimization"]
 pyomoCluster: gams
 ---

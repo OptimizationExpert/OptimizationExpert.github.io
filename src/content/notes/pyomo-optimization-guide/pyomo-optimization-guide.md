@@ -8,7 +8,7 @@ minimalImageAlt: "نماد مینیمال شبکه حمل‌ونقل با دو �
 image: "./pyomo-optimization-guide.webp"
 imageAlt: "شبکه حمل‌ونقل با دو کارخانه در سمت چپ و سه مشتری در سمت راست، با خطوط جریان کالا بین آن‌ها"
 tags: ["پایتون", "بهینه‌سازی", "Pyomo", "برنامه‌ریزی خطی", "مسئله حمل‌ونقل"]
-relatedCourses: ["optimization-modeling", "vrp-python"]
+relatedCourses: ["optimization-modeling"]
 relatedNotes: ["pyomo-solvers", "mathematical-modeling-art", "cpsat-scheduling-guide"]
 ---
 

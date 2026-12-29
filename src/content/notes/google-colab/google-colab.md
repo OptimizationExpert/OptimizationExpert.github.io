@@ -8,7 +8,7 @@ minimalImageAlt: "تصویر مینیمال آیکون بهینه‌سازی"
 image: "./Colab.webp"
 imageAlt: "Google Colab برای پایتون و بهینه‌سازی | مزایا و معایب"
 tags: ["پایتون", "بهینه‌سازی", "Pyomo"]
-relatedCourses: ["optimization-modeling", "uncertainty-modeling"]
+relatedCourses: ["optimization-modeling"]
 relatedNotes: ["mathematical-modeling-art", "pyomo-solvers"]
 ---
 

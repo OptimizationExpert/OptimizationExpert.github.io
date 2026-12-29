@@ -8,7 +8,7 @@ minimalImageAlt: "تصویر مینیمال آیکون بهینه‌سازی"
 image: "./uncertainty-modeling.webp"
 imageAlt: "مدل‌سازی عدم‌قطعیت در سیستم‌های قدرت | Robust و Stochastic و Fuzzy"
 tags: ["عدم‌قطعیت", "Robust Optimization", "IGDT", "بهینه‌سازی", "روش احتمالاتی "]
-relatedCourses: ["advanced-power-system"]
+relatedCourses: ["uncertainty-modeling", "advanced-power-system"]
 relatedNotes: ["mathematical-modeling-art", "google-colab", "pyomo-solvers"]
 ---
 

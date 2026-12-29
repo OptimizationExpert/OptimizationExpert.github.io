@@ -13,7 +13,7 @@ tags: ["Optimization", "Constraint Programming", "OR-Tools", "Scheduling", "Pyth
 
 This note is your reference for learning the CP-SAT solver from OR-Tools. CP-SAT is a free, open-source tool for solving discrete scheduling and optimization problems. This module is part of Google's OR-Tools.
 
-These same techniques underpin many real-world supply chain and transportation problems. The <a href="/courses/vrp-python/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Transportation and Supply Chain Optimization with Python</a> course teaches these problems with full implementations.
+These same techniques underpin many real-world supply chain and transportation problems. The <a href="/courses/production-planning-scheduling/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Production Planning and Scheduling with Python</a> course teaches these problems with full implementations.
 
 In healthcare too, nurse and operating-room scheduling is solved with exactly this tool. That's precisely the subject of the <a href="/courses/health-opt/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Healthcare Systems Optimization and Decision-Making with Python</a> course.
 
@@ -306,7 +306,7 @@ if status in (cp_model.OPTIMAL, cp_model.FEASIBLE):
 
 Each tuple in `jobs_data` is a (machine number, duration) pair. The order of these tuples in each row determines that row's route.
 
-This is exactly the kind of problem seen in real manufacturing and supply chain industries. The <a href="/courses/vrp-python/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Transportation and Supply Chain Optimization with Python</a> course solves several similar projects with real data.
+This is exactly the kind of problem seen in real manufacturing and supply chain industries. The <a href="/courses/production-planning-scheduling/" hreflang="fa" style="color:#2563EB; font-weight:bold;">Production Planning and Scheduling with Python</a> course solves several similar projects with real data.
 
 ## RCPSP: Resource-Constrained Project Scheduling
 

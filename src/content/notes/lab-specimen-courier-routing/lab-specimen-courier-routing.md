@@ -8,7 +8,7 @@ minimalImageAlt: "نماد مینیمال کیف نمونه پزشکی و مسی
 image: "./lab-specimen-courier-routing.webp"
 imageAlt: "نقشه مفهومی مسیر خودروهای پیک بین کلینیک‌ها، مراکز نمونه‌گیری و آزمایشگاه مرکزی با بازه زمانی فساد نمونه"
 tags: ["بهینه‌سازی در حوزه سلامت", "مسیریابی وسایل نقلیه", "OR-Tools", "زنجیره تأمین پزشکی", "بهینه‌سازی"]
-relatedCourses: ["health-opt"]
+relatedCourses: ["health-opt", "vrp-python"]
 relatedNotes: ["time-dependent-vrp", "home-healthcare-routing", "blood-inventory-management"]
 hubCluster: health
 ---

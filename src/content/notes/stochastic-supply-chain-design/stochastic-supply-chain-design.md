@@ -8,7 +8,7 @@ minimalImageAlt: "نماد ساده یک انبار با سه مسیر شاخه�
 image: "./stochastic-supply-chain-design.webp"
 imageAlt: "شبکه زنجیره تأمین با دو انبار کاندید و سه سناریوی تقاضای متفاوت برای مشتریان"
 tags: ["زنجیره تأمین", "برنامه‌ریزی تصادفی", "عدم‌قطعیت", "مکان‌یابی تسهیلات", "بهینه‌سازی", "MILP", "Pyomo"]
-relatedCourses: ["vrp-python", "uncertainty-modeling"]
+relatedCourses: ["uncertainty-modeling", "optimization-modeling"]
 relatedNotes: ["facility-location-problem", "green-supply-chain-network-design", "newsvendor-safety-stock"]
 pyomoCluster: advanced
 ---

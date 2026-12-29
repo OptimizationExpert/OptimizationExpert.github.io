@@ -9,7 +9,7 @@ minimalImageAlt: "نماد ساده بازگشت محصول از مشتری به
 image: "./closed-loop-supply-chain.webp"
 imageAlt: "نمودار مفهومی تصمیم بازسازی یا بازیافت محصولات برگشتی در زنجیره تأمین حلقه‌بسته"
 tags: ["زنجیره تأمین", "زنجیره تأمین حلقه‌بسته", "لجستیک معکوس", "بازسازی محصول", "بهینه‌سازی", "MILP"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["optimization-modeling"]
 relatedNotes: ["green-closed-loop-supply-chain", "facility-location-problem", "multi-echelon-inventory-optimization"]
 ---
 

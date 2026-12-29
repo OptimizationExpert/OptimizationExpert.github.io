@@ -8,7 +8,7 @@ minimalImageAlt: "نماد ساده کیسه خون و نمودار سطح مو�
 image: "./blood-inventory-management.webp"
 imageAlt: "نمودار مفهومی موجودی کیسه‌های خون به‌تفکیک سن، جریان از اهدا تا مصرف در بیمارستان و بخش دورریز شده در پایان دوره ماندگاری"
 tags: ["بهینه‌سازی در حوزه سلامت", "کنترل موجودی", "موجودی فسادپذیر", "زنجیره تأمین سلامت", "PuLP"]
-relatedCourses: ["vrp-python", "uncertainty-modeling"]
+relatedCourses: ["health-opt"]
 relatedNotes: ["uncertainty_modeling", "facility-location-problem"]
 ---
 

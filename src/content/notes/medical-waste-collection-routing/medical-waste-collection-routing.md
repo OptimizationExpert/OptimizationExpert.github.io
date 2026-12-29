@@ -8,7 +8,7 @@ minimalImageAlt: "نماد مینیمال کامیون ویژه حمل زبال�
 image: "./medical-waste-collection-routing.webp"
 imageAlt: "مسیریابی کامیون جمع‌آوری زباله عفونی میان چند بیمارستان با بازه زمانی مجاز"
 tags: ["زنجیره تأمین", "مسیریابی وسایل نقلیه", "OR-Tools", "بهینه‌سازی در حوزه سلامت", "بهینه‌سازی"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["health-opt", "vrp-python"]
 relatedNotes: ["time-dependent-vrp", "municipal-waste-collection-routing", "cold-chain-vaccine-routing"]
 hubCluster: routing
 ---

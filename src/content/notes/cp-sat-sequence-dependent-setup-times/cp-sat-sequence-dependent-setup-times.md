@@ -8,7 +8,7 @@ minimalImageAlt: "نماد مینیمال دو ظرف رنگ با یک نماد 
 image: "./cp-sat-sequence-dependent-setup-times.webp"
 imageAlt: "سه کار روی خط تولید با زمان راه‌اندازی وابسته به توالی بین هرکدام"
 tags: ["CP-SAT", "OR-Tools", "زمان‌بندی", "برنامه‌ریزی محدودیت", "بهینه‌سازی"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["cpsat-scheduling-guide", "cp-sat-conflicting-constraints", "large-neighborhood-search-guide"]
 hubCluster: scheduling
 ---
@@ -122,7 +122,7 @@ for i in range(n):
 <p>بله. در آن حالت به یک متغیر تخصیص کار به ماشین هم نیاز است و قید add_circuit باید برای هر ماشین جداگانه نوشته شود.</p>
 
 <h3>برای یادگیری عمیق‌تر زمان‌بندی با CP-SAT از کجا شروع کنم؟</h3>
-<p>دوره‌ی <a href="/courses/vrp-python/" style="color:#2563EB; font-weight:bold;">بهینه‌سازی زنجیره تأمین و حمل‌ونقل با پایتون</a> همین تکنیک‌های CP-SAT را روی مسائل واقعی صنعتی پیاده‌سازی می‌کند.</p>
+<p>دوره‌ی <a href="/courses/production-planning-scheduling/" style="color:#2563EB; font-weight:bold;">برنامه‌ریزی و زمان‌بندی تولید با پایتون</a> همین تکنیک‌های CP-SAT را روی مسائل واقعی صنعتی پیاده‌سازی می‌کند.</p>
 
 <h3>اگر ماتریس راه‌اندازی من خیلی بزرگ و نامنظم است چه کنم؟</h3>
 <p>در آن صورت، ساختار مسئله‌ی شما نیاز به بررسی اختصاصی دارد. برای تحلیل دقیق داده و پیاده‌سازی متناسب با خط تولید خودتان، می‌توانید <a href="/consultation/" style="color:#2563EB; font-weight:bold;">مشاوره</a> بگیرید.</p>

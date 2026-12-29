@@ -8,7 +8,7 @@ minimalImageAlt: "نماد مینیمال یک خط تولید با یک ماش�
 image: "./dynamic-production-rescheduling.webp"
 imageAlt: "نمودار گانت برنامه تولید پیش و پس از خرابی یک ماشین، با جابه‌جایی فقط دو عملیات"
 tags: ["زمان‌بندی تولید", "بازبرنامه‌ریزی", "CP-SAT", "OR-Tools", "زنجیره تأمین"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["job-shop-scheduling-cp-sat", "rolling-horizon-optimization-python", "nurse-rescheduling-optimization"]
 hubCluster: scheduling
 ---

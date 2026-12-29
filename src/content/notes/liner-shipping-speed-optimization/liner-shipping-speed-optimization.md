@@ -8,7 +8,7 @@ minimalImageAlt: "کشتی کانتینری با نمادهای سرعت و سو
 image: "./liner-shipping-speed-optimization.webp"
 imageAlt: "مسیر چرخه‌ای یک سرویس دریایی خطی با چند پاره و سرعت‌های متفاوت"
 tags: ["حمل‌ونقل دریایی", "بهینه‌سازی سرعت کشتی", "لجستیک بندری", "زنجیره تأمین", "Pyomo", "برنامه‌ریزی غیرخطی"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["optimization-modeling"]
 relatedNotes: ["berth-allocation-problem", "container-stowage-planning", "quay-crane-scheduling"]
 ---
 

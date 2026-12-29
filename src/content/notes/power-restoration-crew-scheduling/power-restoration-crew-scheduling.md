@@ -8,7 +8,7 @@ minimalImageAlt: "آیکون مینیمال یک خودروی تعمیر برق 
 image: "./power-restoration-crew-scheduling.webp"
 imageAlt: "نقشه مفهومی بازیابی شبکه برق پس از بلایا با مرکز فرماندهی، دو گروه تعمیر در مسیر، تیرهای برق آسیب‌دیده، و بیمارستان با اولویت بازیابی"
 tags: ["بازیابی شبکه برق", "مدیریت بحران", "زمان‌بندی گروه‌های تعمیر", "مسیریابی خودرو", "بهینه‌سازی ترکیبی", "OR-Tools"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["advanced-power-system", "vrp-python"]
 relatedNotes: ["post-disaster-road-network-restoration", "distribution-reliability-switch-placement", "disaster-relief-logistics"]
 hubCluster: humanitarian
 ---

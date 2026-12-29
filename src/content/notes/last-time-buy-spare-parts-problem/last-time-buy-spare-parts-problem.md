@@ -8,7 +8,7 @@ minimalImageAlt: "نماد ساده توقف تولید و انتقال موجو
 image: "./last-time-buy-spare-parts-problem.webp"
 imageAlt: "نمودار تصمیم آخرین خرید قطعات یدکی پس از پایان تولید و دوران پشتیبانی"
 tags: ["زنجیره تأمین", "کنترل موجودی", "مدیریت موجودی قطعات یدکی", "Pyomo", "بهینه‌سازی"]
-relatedCourses: ["vrp-python", "uncertainty-modeling"]
+relatedCourses: ["production-planning-scheduling", "uncertainty-modeling"]
 relatedNotes: ["risk-pooling-safety-stock", "newsvendor-safety-stock", "spare-parts-lateral-transshipment"]
 ---
 

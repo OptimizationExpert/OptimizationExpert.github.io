@@ -8,7 +8,7 @@ minimalImageAlt: "نماد ساده چند خوشه از گره‌ها که در
 image: "./generalized-vehicle-routing-problem.webp"
 imageAlt: "نمودار مفهومی یک مسیر خودرو که از هر خوشه گره‌ها فقط یک نماینده را ویزیت می‌کند"
 tags: ["زنجیره تأمین", "مسیریابی وسایل نقلیه", "GVRP", "بهینه‌سازی ترکیبیاتی", "OR-Tools"]
-relatedCourses: ["vrp-python", "health-opt"]
+relatedCourses: ["vrp-python"]
 relatedNotes: ["municipal-waste-collection-routing", "cold-chain-vaccine-routing", "hub-location-problem"]
 ---
 

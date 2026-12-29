@@ -8,7 +8,7 @@ minimalImageAlt: "تصویر مینیمال خانه آسیب‌دیده در ح
 image: "./post-disaster-reconstruction-scheduling.webp"
 imageAlt: "زمان‌بندی بازسازی مسکن، مدرسه و درمانگاه با دو تیم بازسازی محدود"
 tags: ["لجستیک بشردوستانه", "مدیریت بحران", "زمان‌بندی پروژه", "CP-SAT", "OR-Tools", "بهینه‌سازی"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["post-disaster-road-network-restoration", "power-restoration-crew-scheduling", "job-shop-scheduling-cp-sat"]
 hubCluster: humanitarian
 ---

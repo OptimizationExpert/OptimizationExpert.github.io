@@ -8,7 +8,7 @@ minimalImageAlt: "نماد مینیمال چند قید به‌هم‌گره‌�
 image: "./cp-sat-conflicting-constraints.webp"
 imageAlt: "نمودار چند قید زمان‌بندی که دو تای آن‌ها با هم تناقض دارند و با رنگ قرمز برجسته شده‌اند"
 tags: ["CP-SAT", "OR-Tools", "برنامه‌ریزی محدودیت", "عیب‌یابی مدل", "زمان‌بندی"]
-relatedCourses: ["vrp-python"]
+relatedCourses: ["production-planning-scheduling"]
 relatedNotes: ["cp-debug", "infeasible-model-diagnosis", "job-shop-scheduling-cp-sat"]
 hubCluster: debugging
 ---
