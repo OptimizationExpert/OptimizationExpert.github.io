@@ -28,6 +28,32 @@ function findKey() {
   return key;
 }
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Right after a fresh deploy the live site can be briefly slow to respond
+// (CDN edge still propagating, origin cold). Retry a few times with backoff
+// before giving up, instead of failing the whole Action on one hiccup.
+async function fetchWithRetry(loc, { attempts = 4, baseDelayMs = 3000 } = {}) {
+  let lastErr;
+  for (let i = 0; i < attempts; i++) {
+    try {
+      const res = await fetch(loc);
+      if (res.ok) return res;
+      lastErr = new Error(`Cannot fetch ${loc}: HTTP ${res.status}`);
+      // Don't bother retrying a real client error; it won't fix itself.
+      if (res.status >= 400 && res.status < 500 && res.status !== 429) throw lastErr;
+    } catch (err) {
+      lastErr = err instanceof Error ? err : new Error(String(err));
+    }
+    if (i < attempts - 1) {
+      const delay = baseDelayMs * 2 ** i;
+      console.log(`${loc} not ready yet (${lastErr.message}); retrying in ${delay / 1000}s...`);
+      await sleep(delay);
+    }
+  }
+  throw lastErr;
+}
+
 async function loadSitemapUrls() {
   const read = async (loc) => {
     if (process.env.SITEMAP_FILE) {
@@ -35,8 +61,7 @@ async function loadSitemapUrls() {
       const local = loc.startsWith('http') ? path.join(dir, path.basename(new URL(loc).pathname)) : loc;
       return fs.readFileSync(local, 'utf-8');
     }
-    const res = await fetch(loc);
-    if (!res.ok) throw new Error(`Cannot fetch ${loc}: HTTP ${res.status}`);
+    const res = await fetchWithRetry(loc);
     return res.text();
   };
   const index = await read(process.env.SITEMAP_FILE || `${SITE}/sitemap-index.xml`);
